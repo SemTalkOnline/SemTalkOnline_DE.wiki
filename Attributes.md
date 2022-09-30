@@ -3,7 +3,7 @@
 # Attribute im Eigenschaftendialog pflegen
 
 Attribute werden auf der Registerkarte „Attribute“ im Eigenschaften Dialog angezeigt, können dort angelegt, geändert und mit Werten
-beschrieben werden. Ein Attribute besteht dabei aus einem Namen und einem Wert. Beispielweise können Aufgaben in einem BPMN Prozess über ein Attribut kategorisiert werden oder oder mit ergänzenden Informationen wie Ansprechpartner, Telefonnummer, Url, Zeitwerten versehen werden. SemTalk enthält zwar bereits vordefinierte Attribute(systemdefinierte Attribute), da aber weitere Attribute je nach Modellkontext dynamisch hinzugefügt werden können, ist der Art der Information keinen Grenze gesetzt(benutzerdefinierte Attribute). Über den Eigenschaften Dialog können Attribute jedoch eingeschränkt neu angelegt werden. Alle neuen Attribute werden dort grundsätzlich mit dem Datentyp "String" angelegt und sind somit einfache Textfelder. Wie andere Datentypen verwendet werden können und welche Konfigurationsmöglichkeiten außerdem noch existieren, können Sie weiter unter auf dieser Wiki Seite im Abschnitt "Komplexe Attribute erstellen" erfahren.
+beschrieben werden. Ein Attribute besteht dabei aus einem Namen und einem Wert. Beispielweise können Aufgaben in einem BPMN Prozess über ein Attribut kategorisiert werden oder oder mit ergänzenden Informationen wie Ansprechpartner, Telefonnummer, Url, Zeitwerten versehen werden. SemTalk enthält zwar bereits vordefinierte Attribute(systemdefinierte Attribute), da aber weitere Attribute je nach Modellkontext dynamisch hinzugefügt werden können, ist der Art der Information keinen Grenze gesetzt(benutzerdefinierte Attribute). Über den Eigenschaften Dialog können Attribute jedoch nur eingeschränkt neu angelegt werden. Alle neuen Attribute werden dort grundsätzlich mit dem Datentyp "String" angelegt und sind somit einfache Textfelder. Wie andere Datentypen verwendet werden können und welche Konfigurationsmöglichkeiten außerdem noch existieren, können Sie weiter unter auf dieser Wiki Seite im Abschnitt "Komplexe Attribute erstellen" erfahren.
 ![AttributeTab](https://user-images.githubusercontent.com/105418212/193237443-52d69b74-5774-4ace-b353-350882f889b5.PNG)
 
 Über den "Werte" Button ist es möglich den Attributwert mit einfachen Mittel zu formatieren, um den Wert für den Leser besonders hervorzuheben.
@@ -12,7 +12,7 @@ beschrieben werden. Ein Attribute besteht dabei aus einem Namen und einem Wert. 
 
 # Registerkarte für Attribute Ein/Ausblenden
 
-Ist die Registerkarte "Attribute" bei einem Objekt nicht vorhanden kann dies über den Menüeintrag "Objekt" --> Anpassen geändert werden. Dafür muss zumindest ein Objekt der Klasse selektiert werden, z.B. ein Aufgabenshape wenn Attribute für eine BPMN Aufgabe eingeblendet werden sollen. Im Anpassen Dialog lässt sich anschließend das Aussehen und Verhalten der Objektklasse ändern. Es lässt sich dort auch die Attribute Registerkarte aktivieren oder deaktivieren.
+Ist die Registerkarte "Attribute" bei einem Objekt nicht vorhanden kann dies über den Menüeintrag "Objekt" --> Anpassen geändert werden. Dafür muss zumindest ein Objekt der Klasse selektiert werden, z.B. ein Aufgabenshape wenn die Attribute Registerkarte für BPMN Aufgaben eingeblendet werden soll. Im Anpassen Dialog lässt sich anschließend das Aussehen und Verhalten der Objektklasse ändern. Es lässt sich dort auch die Attribute Registerkarte aktivieren oder deaktivieren.
 Dafür wird jedoch ein Benutzer mit Administratorrolle benötigt.
 
 ![AttributeAnpassen](https://user-images.githubusercontent.com/105418212/193274611-e48d1205-74f3-48dd-ab33-33b8a0e7d2b5.PNG)
@@ -25,15 +25,14 @@ Grundsätzlich wird hier zwischen systemdefinierten Attributen und benutzerdefin
 ![AttributePanel](https://user-images.githubusercontent.com/105418212/193279328-e7b974f4-1761-4447-af48-8818fa4ced18.PNG)
 ![AttributePanel2](https://user-images.githubusercontent.com/105418212/193280113-8840ba1a-6018-47b5-92bd-8e8f21001708.PNG)
 
-Im Beispiel wurde das Attribut "Typ" über den Eigenschaften Dialog angelegt. Dieses soll nun bearbeitet werden. Dafür wird das 3 Punkte Menü geöffnet und Eigenschaften ausgewählt. Es öffnet sich ein Dialog zum bearbeiten von Attributtypen. Im Tab Allgemein lässt sich der Name ändern oder ein Kommentar hinterlassen und im Sprach Tab können Übersetzungen für die Modellsprachen gemacht werden, falls benötigt.
-Der Details Tab enthält Felder zum konfigurieren des Attributes. So ist z.B. der Datentyp änderbar. Eine Vielzahl an Datentypen steht zur Auswahl von Zahlentypen wie Integer oder Float, über Datums. oder Zeitangabefelder, bis hin zur Boolean (Wahr oder Falsch) ist alles möglich. Darüber hinaus kann auch angegeben werden ob das Attribut ein Pflichtfeld sein soll, d.h. befüllt werden muss.
+Im Beispiel wurde das Attribut "Typ" über den Eigenschaften Dialog angelegt. Dieses soll nun bearbeitet werden. Dafür wird das 3 Punkte Menü geöffnet und Eigenschaften ausgewählt. Es öffnet sich ein Dialog zum Bearbeiten von Attributtypen. Im Tab Allgemein lässt sich der Name ändern oder ein Kommentar hinterlassen und im Sprach Tab können Übersetzungen für die Modellsprachen gemacht werden, falls benötigt.
+Der Details Tab enthält Felder zum Konfigurieren des Attributes. So ist z.B. der Datentyp änderbar. Eine Vielzahl an Datentypen steht zur Auswahl bereit - von Texttypen wie String, Url, Mail über Zahlentypen wie Integer oder Float oder über Datums- wie Zeitangabefelder, bis hin zum Boolean Wert (Wahr oder Falsch) ist alles möglich. Darüber hinaus kann auch angegeben werden ob das Attribut ein Pflichtfeld sein soll, d.h. ob es befüllt werden muss.
 
 ![AttributeAdmin](https://user-images.githubusercontent.com/105418212/193284492-0ee7205b-f0ef-4ee9-bfc6-d9276901c553.PNG)
 
-Die Oberfläche zum Eingeben der Attributwerte ändert sich dann automatisch zum Datentyp passen (Boolean bekommt eine Checkbox, Datumsangabe bekommt einen Kalender).
+Die Oberfläche zum Eingeben der Attributwerte ändert sich dann automatisch zum Datentyp passend (Boolean bekommt eine Checkbox, Datumsangabe bekommt einen Kalender).
 
 ![AttributeKalender](https://user-images.githubusercontent.com/105418212/193284794-924f04f7-eac9-40ce-b89e-932a685217f9.PNG)
-
 
 
 # Attribute dauerhaft zu Objektklassen zuweisen
