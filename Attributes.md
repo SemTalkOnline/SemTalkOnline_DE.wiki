@@ -27,9 +27,11 @@ Grundsätzlich wird hier zwischen systemdefinierten Attributen und benutzerdefin
 
 Im Beispiel wurde das Attribut "Typ" über den Eigenschaften Dialog angelegt. Dieses soll nun bearbeitet werden. Dafür wird das 3 Punkte Menü geöffnet und Eigenschaften ausgewählt. Es öffnet sich ein Dialog zum bearbeiten von Attributtypen. Im Tab Allgemein lässt sich der Name ändern oder ein Kommentar hinterlassen und im Sprach Tab können Übersetzungen für die Modellsprachen gemacht werden, falls benötigt.
 Der Details Tab enthält Felder zum konfigurieren des Attributes. So ist z.B. der Datentyp änderbar. Eine Vielzahl an Datentypen steht zur Auswahl von Zahlentypen wie Integer oder Float, über Datums. oder Zeitangabefelder, bis hin zur Boolean (Wahr oder Falsch) ist alles möglich. Darüber hinaus kann auch angegeben werden ob das Attribut ein Pflichtfeld sein soll, d.h. befüllt werden muss.
+
 ![AttributeAdmin](https://user-images.githubusercontent.com/105418212/193284492-0ee7205b-f0ef-4ee9-bfc6-d9276901c553.PNG)
 
 Die Oberfläche zum Eingeben der Attributwerte ändert sich dann automatisch zum Datentyp passen (Boolean bekommt eine Checkbox, Datumsangabe bekommt einen Kalender).
+
 ![AttributeKalender](https://user-images.githubusercontent.com/105418212/193284794-924f04f7-eac9-40ce-b89e-932a685217f9.PNG)
 
 
@@ -41,6 +43,7 @@ Dazu wird im Menüeintrag "Explorer" --> "Objekte" die entsprechende Objektklass
 ![AttributeAdminZurKlasseTree](https://user-images.githubusercontent.com/105418212/193285462-23808577-f248-40c2-9a02-36676f964999.PNG)
 
 Dort findet sich der Tab "Attribute", worin alle Attribute, die dieser Klasse zugeordnet sind aufgelistet werden. In einer BPMN Aufgabe gibt es bereits zahlreiche Attribute, die für die Notation oder die Simulationskomponente als systemdefinierte Attribute existieren. Es kann aber durch klick auf den "Neu" Button ein weiteres Attribut hinzugefügt werden. Dieses kann bereits existieren, wie z.B. das Typ Attribut was auf dieser Wiki Seite bereits exemplarisch angelegt wurde. Es ist aber ebenfalls möglich an dieser Stelle auch ganz neue Attribute zu erstellen und diese so zu konfigurieren wie im Abschnitt "Komplexe Attribute erstellen" beschrieben.
+
 ![AttributeAdminZurKlasse](https://user-images.githubusercontent.com/105418212/193286438-b53e5c5d-8011-430e-a79d-5699a4f188a3.PNG)
 
 Alle Attribute die der Aufgabenklasse hinzugefügt werden, sind anschließend in allen Aufgabenshapes Ihres BPMN Modells vorhanden. Auf dieselbe Art und Weise lassen sich Attribute für alle Objektarten (egal aus welcher Notation) hinzufügen.
