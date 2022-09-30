@@ -40,6 +40,7 @@ Die Oberfläche zum Eingeben der Attributwerte ändert sich dann automatisch zum
 
 Sollen Attribute für alle Elemente einer Klasse dauerhaft verfügbar sein, z.B. für alle Aufgaben in der BPMN Notation, muss dies durch einen Benutzer mit Administrationsrolle eingestellt werden.
 Dazu wird im Menüeintrag "Explorer" --> "Objekte" die entsprechende Objektklasse ausgewählt, z.B. im Beispiel Aufgabe. Über die 3 Punkte können die Eigenschaften der Aufgabenklasse aufgerufen werden.
+
 ![AttributeAdminZurKlasseTree](https://user-images.githubusercontent.com/105418212/193285462-23808577-f248-40c2-9a02-36676f964999.PNG)
 
 Dort findet sich der Tab "Attribute", worin alle Attribute, die dieser Klasse zugeordnet sind aufgelistet werden. In einer BPMN Aufgabe gibt es bereits zahlreiche Attribute, die für die Notation oder die Simulationskomponente als systemdefinierte Attribute existieren. Es kann aber durch klick auf den "Neu" Button ein weiteres Attribut hinzugefügt werden. Dieses kann bereits existieren, wie z.B. das Typ Attribut was auf dieser Wiki Seite bereits exemplarisch angelegt wurde. Es ist aber ebenfalls möglich an dieser Stelle auch ganz neue Attribute zu erstellen und diese so zu konfigurieren wie im Abschnitt "Komplexe Attribute erstellen" beschrieben.
