@@ -43,8 +43,13 @@ Falls das Seiten Tool nicht sichtbar ist muss es über den Menüeintrag "Ansicht
 
 # Diagramme bearbeiten
 
-Auch Diagramme haben Eigenschaften die von einem Administrator bearbeitet werden können.
+Auch Diagramme haben Eigenschaften die von einem Administrator bearbeitet oder Informationen die angezeigt werden können.
+Über den Menüeintrag "Diagramm" --> "Eigenschaften" lässt sich der Dialog öffnen.
 
+![DiagrammEigenschaften](https://user-images.githubusercontent.com/105418212/193831882-fee37553-f103-4b42-8d82-9bd8eac9e8a5.PNG)
 
+Der Diagrammname kann dort geändert werden. Aber auch andere Attribute wie Übersetzungen des Diagrammnamens können angelegt werden. Des Weiteren können Audit Informationen (wer hat das Diagramm angelegt oder bearbeitet) eingesehen werden.
+
+![DiagrammEigenschaften2](https://user-images.githubusercontent.com/105418212/193833205-4c44caa9-fd48-4f87-90af-4dc21e955f81.PNG)
 
 
