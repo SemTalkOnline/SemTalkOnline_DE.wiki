@@ -1,23 +1,28 @@
 **Diagrams**
 
-Every model requires a workspace on which to model. In SemTalk, these workspaces are referred to as Diagrams. SemTalk simplifies the modeling process by creating modeling workspaces that have the rules built into the modeling environment. The number and type of Diagrams, as well as the modeling rules, correspond to each of the standard SemTalk versions.  Each time you open a SemTalk version, whether it is BPMN, EPCs or any customized version type, you are opening a worksheet that comes with a set of Diagram types, each with their own built-in rule-based engine that will only allow the Objects and Associations applicable to the selected version. User-defined Diagrams can also be created but  reporting and other functions may be limited without additional customization.
+Ein Diagramm ist die Arbeitsfläche für die Modellierung. Es kann auch als Zeichenblatt bezeichnet werden.
+Das Diagramm enthält dabei ein in sich geschlossenes Modell entsprechend einer bestimmten Notation bzw. eines bestimmten Diagrammtypes.
+Die prominentesten Beispiele für Notationen in SemTalk sind BPMN und EPK. Diese werden über "Datei" --> "Neu" ausgewählt beim Erstellen einer neuen Modelldatei. Jede Notation bringt eigene Logik, Regeln und Darstellungsarten mit sich, welche sich auch in den verschiedenen Diagrammtypen widerspiegeln.
 
-In the SemTalk GUI, the Diagram is the active modeling space where users add work and information flows; create Object scenarios; and add OrgCharts to show who does what.
+BPMN Diagrammtypen:
+* Objektmodell
+* Ontologie
+* Organigramm
+* Prozessmodell
 
-BPMN Diagram Types:
-* Business Process Diagrams
-* Object Diagram
-* Ontology
-* OrgChart
+EPK Diagrammtypen:
+* Business-Objekt Modell
+* EPK (Ereignisgesteuerte Prozesskette)
+* Informationsträgermodell
+* Organigramm
+* Sachmittelmodell
+* Wertschöpfungskettendiagramm
+* Wissenslandkarte
 
-EPC Diagram Types:
-* Buffer Model
-* eEPC
-* Knowledge Map
-* Object Model
-* OrgChart
-* PhysResource Model
-* Value Chain
+Innerhalb einer Modelldatei kann es mehere Diagramme mit unterschiedlichen Diagrammtypen geben. Jedoch müssen diese alle zur selben Notation gehören. 
 
-![](https://github.com/SemTalkOnline/SemTalkOnline/blob/WebSite/images/SemTalk%20UI.png)
+# Neue Diagramme anlegen
 
+Über den Menüeintrag "Diagramm" --> "Neu" können der Modelldatei weitere Diagramme hinzugefügt werden.
+
+![DiagrammNeu](https://user-images.githubusercontent.com/105418212/193819358-3799c231-c824-4aee-874d-2ccfa99f3b24.PNG)
