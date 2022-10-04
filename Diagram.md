@@ -41,6 +41,10 @@ Um alle existierenden Diagramme zu sehen, kann das Seiten Tool benutzt werden. D
 Falls das Seiten Tool nicht sichtbar ist muss es über den Menüeintrag "Ansicht" --> "Seite" aktiviert werden.
 ![DiagrammSeiteAktivieren](https://user-images.githubusercontent.com/105418212/193828023-10ea026d-c230-4482-9b58-afdf0c093e85.PNG)
 
+# Diagramme bearbeiten
+
+Auch Diagramme haben Eigenschaften die von einem Administrator bearbeitet werden können.
+
 
 
 
