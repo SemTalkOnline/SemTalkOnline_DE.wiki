@@ -1,8 +1,15 @@
 
-**File Open**: Opens a new Model file. Available model types are show related to the SemTalk version chosen.
+Über den Menüeintrag "Datei" --> "Öffnen" können bereits existierende Modelldateien geöffnet werden.
+Vor dem Öffnen sollte ein sich aktuell in Bearbeitung befindliches Modell gespeichert werden, um Datenverlust zu vermeiden.
 
-![](https://github.com/SemTalkOnline/SemTalkOnline/blob/WebSite/images/File_Open1.png)
+![DateiOeffnen2](https://user-images.githubusercontent.com/105418212/194076987-05a1b4d8-67f0-40db-a2e4-d8c612cc0e89.PNG)
 
-Available files are stored locally, on your **Computer** or available online files are located by selecting **Database**. When selecting Database models, SemTalk automatically updates associated data such as the date last **Modified**, the last author in **ModifiedBy** and the **CheckOut** status.
+Der Dialog zeigt alle Modelldateien mit Namen, Bearbeitungsdatum und Bearbeiter sowie ob die Datei aktuell ausgecheckt ist (verdeutlicht auch durch das rote Symbol), d.h. von einem anderen Modellierer bearbeitet wird.
+Per Doppelklick kann eine ausgewählte Datei geöffnet werden. Alternativ kann die Datei selektiert werden und dann der "Öffnen" Button verwendet werden.
+Über den "Computer" Button können Dateien geladen werden die vorher lokal auf dem eigenen Computer abgelegt wurden.
 
-![](https://github.com/SemTalkOnline/SemTalkOnline/blob/main/images/Open.png)
+![DateiOeffnen](https://user-images.githubusercontent.com/105418212/194076742-71392937-2a90-4182-abf0-d22c720d8164.PNG)
+
+
+
+
