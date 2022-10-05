@@ -8,8 +8,5 @@ Der Dialog zeigt alle Modelldateien mit Namen, Bearbeitungsdatum und Bearbeiter 
 Per Doppelklick kann eine ausgewählte Datei geöffnet werden. Alternativ kann die Datei selektiert werden und dann der "Öffnen" Button verwendet werden.
 Über den "Computer" Button können Dateien geladen werden die vorher lokal auf dem eigenen Computer abgelegt wurden.
 
-![DateiOeffnen](https://user-images.githubusercontent.com/105418212/194076742-71392937-2a90-4182-abf0-d22c720d8164.PNG)
-
-
-
+![DateiOeffnen](https://user-images.githubusercontent.com/105418212/194082593-8d32fd5e-ead3-4912-8273-a51eaa7a8cd4.PNG)
 
