@@ -5,6 +5,7 @@ Das Verschiebe- und Zoomfenster kann benutzt werden, um das Prozessdiagramm effe
 Mit der Maus kann der Diagrammausschnitt verschoben, sowie vergrößert und verkleinert werden.
 
 über die Icons in der Werkzeugleiste kann der Zoomfaktor ebenfalls angepasst werden.
+
 ![PanZoomWerkzeug](https://user-images.githubusercontent.com/105418212/195605197-4bb3db80-0192-4858-b540-c5c275df9c6f.PNG)
 
 über das Optionsmenü (Zahnrad oben rechts) lässt sich das Verschiebe- und Zoomfenster vom Rand lösen und kann danach frei bewegt werden. Dafür muss "Dock Verschiebe- und Zoomfenster" deaktiviert werden.
