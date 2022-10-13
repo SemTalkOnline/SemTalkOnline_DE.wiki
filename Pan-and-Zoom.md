@@ -1,7 +1,7 @@
 
 ![PanZoom](https://user-images.githubusercontent.com/105418212/195603363-75adc3b6-b74d-455f-a2a5-805d98e216ab.PNG)
 
-Das Verschiebe- und Zoomfenster kann benutzt werden um das Prozessdiagramm effektiv navigieren zu können.
+Das Verschiebe- und Zoomfenster kann benutzt werden, um das Prozessdiagramm effektiv zu navigieren.
 Mit der Maus kann der Diagrammausschnitt verschoben, sowie vergrößert und verkleinert werden.
 
 über die Icons in der Werkzeugleiste kann der Zoomfaktor ebenfalls angepasst werden.
