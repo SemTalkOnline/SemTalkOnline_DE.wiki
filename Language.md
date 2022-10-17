@@ -2,6 +2,7 @@
 
 SemTalkOnline unterstützt zwei Arten der Spracheinstellungen.
 * GUI Sprache: Die Sprache der Benutzeroberfläche
+
 Diese steht momentan in Deutsch, Englisch, Französisch, Russisch, Japanisch und Chinesisch zur Verfügung. Wird diese Einstellung umgestellt wechseln alle Oberflächenelemente in die gewählte Sprache.
 Um die GUI Sprache zu wechseln Einstellungen (Zahnrad rechts oben) --> Sprach Tab --> GUI Sprache Auswahlbox
 
@@ -10,6 +11,7 @@ _Wichtig: Vor Änderungen im Einstellungsmenü ist es wichtig das geöffnete Mod
 ![SpracheOptionen](https://user-images.githubusercontent.com/105418212/196147742-1293c23d-9a30-4777-9520-e894a42e5ffd.PNG)
 
 * Modellsprache: Die Sprache der Modellinhalte
+
 SemTalk Modelle unterstützen Mehrsprachigkeit bei der Modellierung. Die Sprache, welche in der oberen rechte Ecke sichtbar ist, ist die Sprache, in der momentan modelliert wird, d.h. SemTalkOnline weist alle eingegeben Benennungen der Modellelemente automatisch der eingestellten Sprache zu. Es ist daher empfehlenswert ein Auge darauf zu haben wie die Modellsprache gesetzt ist damit passend zur Spracheinstellung modelliert wird. 
 
 Wird die Modellsprache geändert, stellt SemTalkOnline automatisch alle modellierten Elemente auf die neue Sprache um, sofern für diese Sprache Übersetzungen existieren.
