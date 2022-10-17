@@ -27,7 +27,7 @@ kleines Beispiel: Ein BPMN Modell wird in Deutsch erstellt
 Anschließend wird die Modellsprache auf Englisch umgestellt. Die BPMN Aufgaben können danach so benannt werden wie sie in Englisch heißen sollen.
 ![SpracheEnglisch](https://user-images.githubusercontent.com/105418212/196165805-f14501c9-188d-46bf-bed4-19b31d340d1e.PNG)
 
-SemTalkOnline hat nun für die Modellierungsobjekte beide Übersetzungen angelegt und kann je nach ausgewählter Sprache immer automatisch die passende Übersetzung angezeigen.
+SemTalkOnline hat nun für die Modellierungsobjekte beide Übersetzungen angelegt und kann je nach ausgewählter Sprache immer automatisch die passende Übersetzung anzeigen.
 
 # Objektbasiert mehrsprachig modellieren
 
