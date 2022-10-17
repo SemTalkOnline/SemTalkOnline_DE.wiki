@@ -1,7 +1,7 @@
 # Sprachoptionen
 
 SemTalkOnline unterstützt zwei Arten der Spracheinstellungen.
-* GUI Sprache: Der Sprache der Benutzeroberfläche
+* GUI Sprache: Die Sprache der Benutzeroberfläche
 Diese steht momentan in Deutsch, Englisch, Französisch, Russisch, Japanisch und Chinesisch zur Verfügung. Wird diese Einstellung umgestellt wechseln alle Oberflächenelemente in die gewählte Sprache.
 Um die GUI Sprache zu wechseln Einstellungen (Zahnrad rechts oben) --> Sprach Tab --> GUI Sprache Auswahlbox
 
