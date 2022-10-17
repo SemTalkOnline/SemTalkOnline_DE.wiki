@@ -4,6 +4,7 @@ SemTalkOnline unterstützt zwei Arten der Spracheinstellungen.
 * GUI Sprache: Der Sprache der Benutzeroberfläche
 Diese steht momentan in Deutsch, Englisch, Französisch, Russisch, Japanisch und Chinesisch zur Verfügung. Wird diese Einstellung umgestellt wechseln alle Oberflächenelemente in die gewählte Sprache.
 Um die GUI Sprache zu wechseln Einstellungen (Zahnrad rechts oben) --> Sprach Tab --> GUI Sprache Auswahlbox
+
 _Wichtig: Vor Änderungen im Einstellungsmenü ist es wichtig das geöffnete Modell zu speichern, um Datenverlust zu vermeiden._
 
 ![SpracheOptionen](https://user-images.githubusercontent.com/105418212/196147742-1293c23d-9a30-4777-9520-e894a42e5ffd.PNG)
@@ -17,9 +18,15 @@ Wird die Modellsprache geändert, stellt SemTalkOnline automatisch alle modellie
 
 # Mehrsprachig modellieren
 
-Object Names are always automatically mapped to the currently selected Language setting. If you change Languages, new Objects are mapped to the currently selected Language and existing Object Names will retain the last Name given in the previously selected Language. When you change the Task Name to the Name used in the currently selected Language, the Name will be mapped to the currently selected Language. When you reselect the first language from the Language pull-down menu, the Name will change back to the name that was assigned when the object was named in the that Language setting.
+Der einfachste Weg um mehrsprachige Modelle zu entwickeln, ist es das Modell zuerst in einer Sprache zu entwickeln und dann in eine andere Sprache zu übersetzen.
+kleines Beispiel: Ein BPMN Modell wird in Deutsch erstellt
+![SpracheDeutsch](https://user-images.githubusercontent.com/105418212/196165022-8aae57da-da2d-453d-bfae-b0a8b7f9b25e.PNG)
 
-If you use the Vocabulary naming functionality, it is necessary to create multiple models, each with its own unique language-specific Repository. A higher level model can be created that contains links to each of the language-specific models.
+Anschließend wird die Modellsprache auf Englisch umgestellt. Die BPMN Aufgaben können danach so benannt werden wie sie in Englisch heißen sollen.
+![SpracheEnglisch](https://user-images.githubusercontent.com/105418212/196165805-f14501c9-188d-46bf-bed4-19b31d340d1e.PNG)
 
+SemTalkOnline hat nun für die Modellierungsobjekte beide Übersetzungen angelegt und kann je nach ausgewählter Sprache immer automatisch die passende Übersetzung angezeigen.
 
-**NOTE**: This mapping does also occur if naming was done using Vocabulary naming, but noun and verb are translated separately.
+# Objektbasiert mehrsprachig modellieren
+
+Sollen große Modelle oder auch mehrere Modelle mehrsprachig angelegt werden, bietet es sich an die Vokabular und Repository Funktionalitäten zu nutzen. Schauen Sie dazu in die entsprechenden Seiten dieses Tutorial Wikis.
