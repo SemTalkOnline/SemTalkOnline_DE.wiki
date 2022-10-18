@@ -1,26 +1,32 @@
 **Verfeinerungen** werden genutzt um Prozessaufgaben in detailiertere Teilaufgaben herunterzubrechen (vor allem in der BPMN Notation aber auch EPK). Die Teilaufgaben werden dafür auf einem neuen Zeichenblatt dargestellt und sind somit Teil eines untergordneten Prozessesdiagramms. 
 Dies verbessert die Lesbarkeit von umfangreichen Prozessmodellen und hilft gleichzeitig die Prozessmodelle zu strukturieren.
 
-Verfeinerungen anlegen
+# Verfeinerungen anlegen
 
 Verfeinerungen werden angelegt indem auf eine Prozessaufgabe (welche vorher einen sprechenden Namen erhalten sollte) rechts geklickt wird und aus dem Kontextmenü "Verfeinern" gewählt wird. 
-
+![VerfeinerungKontext](https://user-images.githubusercontent.com/105418212/196462351-95690bdd-67de-4a66-a360-f1bb0784b718.PNG)
 
 Alternativ kann das Aufgabenshape auch selektiert werden und über den Menüeintrag "Prozess" --> "Verfeinern" gewählt werden.
+![VerfeinerungMenü](https://user-images.githubusercontent.com/105418212/196462399-4b9c205c-7ed2-4e0a-867d-80154643e672.PNG)
 
 Daraufhin erzeugt SemTalkOnline ein neues Zeichenblatt mit dem Namen der verfeinerten Aufgabe. Auf diesem Unterprozessdiagramm kann nun weiter modelliert werden.
 
-Verfeinerte Aufgaben werden mit einem + Zeichen im Aufgabenshape symbolisiert. In den SemTalk Optionen (Zahnrad rechts oben) kann dies auf Unterstreichung umgestellt werden.
+Verfeinerte Aufgaben werden mit einem + Zeichen im Aufgabenshape symbolisiert. 
+![VerfeinerungAufgabe](https://user-images.githubusercontent.com/105418212/196462475-12c011c1-8e01-40df-b93e-77b4da6f1b47.PNG)
 
-Refined Tasks are visible because the Task is either underlined or the Task Object has a plus sign depending on the user setting selected in SemTalk Option - General menu setting.
+In den SemTalk Optionen (Zahnrad rechts oben) kann dies auf Unterstreichung umgestellt werden.
+![VerfeinerungOptionen](https://user-images.githubusercontent.com/105418212/196462556-9065cac7-00d6-4633-bbfe-ec4246927e5c.PNG)
 
-![](https://github.com/SemTalkOnline/SemTalkOnline/blob/main/images/Refinement%20Example.png)
+# Verfeinerungen entfernen
 
-Users open the Refined Task Diagram via the Diagram Label menu. 
+Verfeinerungen können wieder entfernt werden, indem das verfeinerte Shape selektiert und dann im MENÜPUNKT "Prozess" --> "Verf. Trennen" ausgewählt wird.
+![VerfeinerungTrennen](https://user-images.githubusercontent.com/105418212/196464151-6fc9eadd-604a-4d37-b143-dc1a4f0df2a9.PNG)
 
-![](https://github.com/SemTalkOnline/SemTalkOnline/blob/main/images/Diagram_Menu_Label.png)
+Das Shape wird nun wieder ohne Verfeinerungssymbol dargestellt. Die Verlinkung zum ehemaligen Unterprozess wurde entfernt. Der Unterprozess existiert jedoch weiterhin. Soll dieser ebenfalls gelöscht werden, muss der Unterprozess geöffnet werden und kann dann über den Menüeintrag "Diagramm" --> "Löschen" entfernt werden.
+![VerfeinerungDiagramLöschen](https://user-images.githubusercontent.com/105418212/196464524-216ce99d-43ff-40ba-bda4-b3f60f8a61ea.PNG)
 
-Detach a Refinement by selecting Detach from the Process pull-down menu.
 
-![](https://github.com/SemTalkOnline/SemTalkOnline/blob/main/images/Process_PullDown_Menu.png)
+# Durch Verfeinerungen navigieren
+
+
 
