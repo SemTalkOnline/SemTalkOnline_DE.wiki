@@ -7,6 +7,7 @@ Verfeinerungen werden angelegt indem auf eine Prozessaufgabe (welche vorher eine
 ![VerfeinerungKontext](https://user-images.githubusercontent.com/105418212/196462351-95690bdd-67de-4a66-a360-f1bb0784b718.PNG)
 
 Alternativ kann das Aufgabenshape auch selektiert und über den Menüeintrag "Prozess" --> "Verfeinern" gewählt werden.
+
 ![VerfeinerungMenü](https://user-images.githubusercontent.com/105418212/196462399-4b9c205c-7ed2-4e0a-867d-80154643e672.PNG)
 
 Daraufhin erzeugt SemTalkOnline ein neues Zeichenblatt mit dem Namen der verfeinerten Aufgabe. Auf diesem Unterprozessdiagramm kann nun weiter modelliert werden.
@@ -30,8 +31,8 @@ Das Shape wird nun wieder ohne Verfeinerungssymbol dargestellt. Die Verlinkung z
 
 Um in Unterprozesse zu springen kann der "Verfeinern" Eintrag im Kontextmenü sowie über den Menüeintrag "Prozess" verwendet werden, analog dazu wie es im Abschnitt "Verfeinerung anlegen" beschrieben ist. 
 Um eine Prozessebene nach oben zu gehen, wenn sich der Benutzer in einem verfeinerten Prozessdiagramm befindet, kann der Menüeintrag "Diagramm" --> "Aufwärts" genutzt werden. SemTalkOnline springt dann auf die Prozessebene, auf der sich die verfeinerte Aufgabe zum Diagramm befindet.
-![VerfeinerungAufwärts](https://user-images.githubusercontent.com/105418212/196466891-2f9ba73b-d141-4a89-8089-33e17353dea7.PNG)
 
+![VerfeinerungAufwärts](https://user-images.githubusercontent.com/105418212/196466891-2f9ba73b-d141-4a89-8089-33e17353dea7.PNG)
 
 Alternativ kann auch das Navigator Tool benutzt werden, welches auf einer separaten Seite in diesem Wiki Tutorial beschrieben wird.
 
