@@ -1,4 +1,5 @@
-**Refine** is used to break **Tasks** into **Sub-Tasks** in **Business Process Diagrams** making it easier to visualize and understand graphical process flows.
+**Verfeinerungen** werden genutzt um Prozessaufgaben in detailiertere Teilaufgaben herunterzubrechen (vor allem in der BPMN Notation aber auch EPK). Die Teilaufgaben werden dafür auf einem neuen Zeichenblatt dargestellt und sind somit Teil eines untergordneten Prozessesdiagramms. 
+Dies verbessert die Lesbarkeit von umfangreichen Prozessmodellen und hilft gleichzeitig die Prozessmodelle zu strukturieren.
 
 Users create Refinements (sub-process workflows) by right-mouse clicking on a Task or by selecting a Task Object and selecting the **Process - Refine** option. Refine opens a new Diagram that is automatically named after the Task that is being Refined. Refined Tasks are visible because the Task is either underlined or the Task Object has a plus sign depending on the user setting selected in SemTalk Option - General menu setting.
 
