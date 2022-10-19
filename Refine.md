@@ -9,6 +9,7 @@ Diese werden angelegt indem auf eine Prozessaufgabe (welche vorher einen spreche
 
 Alternativ kann das Aufgabenshape auch selektiert und **über den Menüeintrag** "Prozess" --> "Verfeinern" gewählt werden.
 
+
 ![VerfeinerungMenü](https://user-images.githubusercontent.com/105418212/196462399-4b9c205c-7ed2-4e0a-867d-80154643e672.PNG)
 
 Daraufhin erzeugt SemTalkOnline ein neues Zeichenblatt mit dem Namen der verfeinerten Aufgabe. Auf diesem Unterprozessdiagramm kann nun weiter modelliert werden.
@@ -19,6 +20,7 @@ Daraufhin erzeugt SemTalkOnline ein neues Zeichenblatt mit dem Namen der verfein
 
 
 Verfeinerte Aufgaben werden mit einem + Zeichen im Aufgabenshape symbolisiert. 
+
 ![VerfeinerungAufgabe](https://user-images.githubusercontent.com/105418212/196462475-12c011c1-8e01-40df-b93e-77b4da6f1b47.PNG)
 
 In den SemTalk Optionen (Zahnrad rechts oben) kann dies auf Unterstreichung umgestellt werden.
