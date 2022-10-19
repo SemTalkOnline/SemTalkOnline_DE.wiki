@@ -1,9 +1,10 @@
 **Verfeinerungen** werden genutzt um Prozessaufgaben in detailiertere Teilaufgaben herunterzubrechen (vor allem in der BPMN Notation aber auch EPK). Die Teilaufgaben werden dafür auf einem neuen Zeichenblatt dargestellt und sind somit Teil eines untergordneten Prozessesdiagramms. 
 Dies verbessert die Lesbarkeit von umfangreichen Prozessmodellen und hilft gleichzeitig die Prozessmodelle zu strukturieren.
 
-# Verfeinerungen anlegen
+# Interne Verfeinerungen anlegen
 
-Verfeinerungen werden angelegt indem auf eine Prozessaufgabe (welche vorher einen sprechenden Namen erhalten sollte) rechts geklickt wird und aus dem Kontextmenü "Verfeinern" gewählt wird. 
+Interne Verfeinerungen sind Verfeinerungen auf ein Zeichenblatt, welches sich in der selben Modelldatei befindet oder dort neu hinzugefügt werden soll.
+Diese werden angelegt indem auf eine Prozessaufgabe (welche vorher einen sprechenden Namen erhalten sollte) rechts geklickt wird und aus dem Kontextmenü "Verfeinern" gewählt wird. 
 ![VerfeinerungKontext](https://user-images.githubusercontent.com/105418212/196462351-95690bdd-67de-4a66-a360-f1bb0784b718.PNG)
 
 Alternativ kann das Aufgabenshape auch selektiert und über den Menüeintrag "Prozess" --> "Verfeinern" gewählt werden.
@@ -17,6 +18,10 @@ Verfeinerte Aufgaben werden mit einem + Zeichen im Aufgabenshape symbolisiert.
 
 In den SemTalk Optionen (Zahnrad rechts oben) kann dies auf Unterstreichung umgestellt werden.
 ![VerfeinerungOptionen](https://user-images.githubusercontent.com/105418212/196462556-9065cac7-00d6-4633-bbfe-ec4246927e5c.PNG)
+
+# Externe Verfeinerungen anlegen
+
+Eine externe Verfeinerung verlinkt eine andere Modelldatei, d.h. wenn es bereits andere Modelle in der SemTalkOnline Datenbank gibt, können diese als externe Verfeinerungen in das aktuell geöffnete Modell eingebunden werden.
 
 # Verfeinerungen entfernen
 
