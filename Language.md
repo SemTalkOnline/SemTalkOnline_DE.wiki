@@ -20,14 +20,17 @@ Wird die Modellsprache geändert, stellt SemTalkOnline automatisch alle modellie
 
 # Mehrsprachig modellieren
 
-Der einfachste Weg um mehrsprachige Modelle zu entwickeln, ist es das Modell zuerst in einer Sprache zu entwickeln und dann in eine andere Sprache zu übersetzen.
+**Der erste und, für einfachste Modelle, schnellste Weg** um mehrsprachige Modelle zu entwickeln, ist es das Modell zuerst in einer Sprache zu entwickeln und dann in eine andere Sprache zu übersetzen.
 kleines Beispiel: Ein BPMN Modell wird in Deutsch erstellt
 ![SpracheDeutsch](https://user-images.githubusercontent.com/105418212/196165022-8aae57da-da2d-453d-bfae-b0a8b7f9b25e.PNG)
 
 Anschließend wird die Modellsprache auf Englisch umgestellt. Die BPMN Aufgaben können danach so benannt werden wie sie in Englisch heißen sollen.
+
 ![SpracheEnglisch](https://user-images.githubusercontent.com/105418212/196165805-f14501c9-188d-46bf-bed4-19b31d340d1e.PNG)
 
 SemTalkOnline hat nun für die Modellierungsobjekte beide Übersetzungen angelegt und kann je nach ausgewählter Sprache immer automatisch die passende Übersetzung anzeigen.
+
+Die **zweite Möglichkeit** Mehrsprachigkeit zu verwalten ist das Übersetzen Tool. Es ermöglicht alle angelegten Übersetzungen für jedes Modellelement einzusehen, neue anzulegen und auch Vokabular-basiert zu übersetzen. Eine detaillierte Beschreibung des Tools ist auf der entsprechenden [Wiki Seite: Übersetzen](https://github.com/SemTalkOnline/SemTalkOnline_DE/wiki/Übersetzen) zu finden.
 
 # Objektbasiert mehrsprachig modellieren
 
