@@ -1,27 +1,24 @@
-**File**: Manages the selection of new and available files that can be accessed or exported.
+**Menü: Datei**: im Dateimenü befinden sich alle Einträge, die zu den grundlegenden Aktionen mit einer Modelldatei gehören.
 
-![](https://github.com/SemTalkOnline/SemTalkOnline/blob/WebSite/images/File_All.png)
+![Dateimenü](https://user-images.githubusercontent.com/105418212/196989768-91782594-98ec-4765-a0e0-ace1e2bd7c70.PNG)
 
-**File New**:
+* **Neu**: Neue Dateien anlegen. Detailliertere Informationen sind hier zu finden: [Wiki Seite: Datei Neu](https://github.com/SemTalkOnline/SemTalkOnline_DE/wiki/File-New)
 
-![](https://github.com/SemTalkOnline/SemTalkOnline/blob/WebSite/images/File_New.png)
+* **Öffnen**: Existierende Datei öffnen. Detailliertere Informationen sind hier zu finden: [Wiki Seite: Datei Öffnen](https://github.com/SemTalkOnline/SemTalkOnline_DE/wiki/File-Open)
 
-**File Open**: Opens a new Model file. Available model types are show related to the SemTalk version chosen.
 
-![](https://github.com/SemTalkOnline/SemTalkOnline/blob/WebSite/images/File_Open1.png)
+* **Speichern oder Speichern unter**: Dateien abspeichern. Detailliertere Informationen sind hier zu finden: [Wiki Seite: Datei Öffnen](https://github.com/SemTalkOnline/SemTalkOnline_DE/wiki/Datei-Öffnen)
 
-**File - Save or Save_As**: 
+* **Löschen**: Öffnet ein Menü zum Löschen von Modelldateien. 
 
-![](https://github.com/SemTalkOnline/SemTalkOnline/blob/WebSite/images/SaveAs.png)
+* **Import**: SemTalk Online bietet verschiedenste Möglichkeiten zum Importieren von Modelldateien. Detailliertere Informationen sind hier zu finden: [Wiki Seite: Datei Öffnen](https://github.com/SemTalkOnline/SemTalkOnline_DE/wiki/Importieren)
 
-**File – Auto**: Selecting this setting will automatically save your file every 3 Minutes. In larger models, this could decrease performance and it is recommended that you manually save regularly.
+* * **Export**: SemTalk Online bietet verschiedenste Möglichkeiten zum Exportieren von Modelldateien. Detailliertere Informationen sind hier zu finden: [Wiki Seite: Datei Öffnen](https://github.com/SemTalkOnline/SemTalkOnline_DE/wiki/Exportieren)
 
-**File – Local**:  This setting will Upload / Download your file directly onto your computer.
+* **Auschecken / Einchecken**:  Benutzer können geöffnete Dateien auschecken und somit für die Bearbeitung durch andere Benutzer sperren. Um die Datei wieder freizugeben muss diese wieder eingecheckt werden. Im Datei Öffnen Dialog sind ausgecheckte  Dateien mit einem roten Icon versehen und eingecheckt mit einem grünen.
 
-**File – Import / Export**: SemTalk Online is able to save models into different modeling formats, depending on the SemTalk Online modules you have downloaded.
+* **Bild Datei**: Speichert das aktive Diagramn als SVG Datei lokal ab.
 
-**File – Check In / Check Out**:  Allows users to control model access to minimize model inconsistencies
+* **Drucken**: Öffnete das aktive Diagramm in einer Druckansicht.
 
-**File – Image File**: Exports the active diagram as a SVG file.
-
-**File – Print Preview**: Shows the layout of print pages.
+* **Schließen**: Schließt die Modelldatei.
