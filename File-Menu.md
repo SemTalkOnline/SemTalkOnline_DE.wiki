@@ -1,4 +1,4 @@
-**Menü: Datei**: im Dateimenü befinden sich alle Einträge, die zu den grundlegenden Aktionen mit einer Modelldatei gehören.
+**Menüeintrag Datei**: Im Dateimenü befinden sich alle Einträge, die zu den grundlegenden Aktionen mit einer Modelldatei gehören.
 
 ![Dateimenü](https://user-images.githubusercontent.com/105418212/196989768-91782594-98ec-4765-a0e0-ace1e2bd7c70.PNG)
 
