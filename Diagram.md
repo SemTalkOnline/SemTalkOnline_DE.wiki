@@ -1,4 +1,4 @@
-**Diagrams**
+# Das Diagramm
 
 Ein Diagramm ist die Arbeitsfläche für die Modellierung. Es kann auch als Zeichenblatt bezeichnet werden.
 Das Diagramm enthält dabei ein in sich geschlossenes Modell entsprechend einer bestimmten Notation bzw. eines bestimmten Diagrammtypes.
