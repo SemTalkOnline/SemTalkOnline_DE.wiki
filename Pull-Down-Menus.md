@@ -1,18 +1,21 @@
+Das Hauptmenü besteht aus mehreren Einträgen, die alle jeweils weitere Unterpunkt haben, und befindet sich immer am oberen Rand von SemTalk Online. Alle relevanten Funktionalitäten von SemTalk Online sind über dieses Hauptmenü erreichbar. Auf dieser Wiki Seite wird das Standardmenü für einen Benutzer mit Administratorrolle gezeigt und beschrieben. Es Menü kann jedoch für bestimmte Anforderungen spezifisch angepasst werden und kann sich daher je nach Modellierungsnotation oder Auslieferungsversion unterscheiden.
 
-![](https://github.com/SemTalkOnline/SemTalkOnline/blob/WebSite/images/Pull-Down%20Menu.png)
+![Hauptmenü](https://user-images.githubusercontent.com/105418212/196998835-350f4b9e-74f2-4403-9ef3-1e09ccc5d944.PNG)
 
-All standard SemTalk commands can be found in the pull-down menu shown above (top of the SemTalk window). Detailed pull-down menu information is available under the menu type names.
+* **Datei**: Fasst alle Funktionalitäten rund um Modelldateien zusammen. Siehe [Wiki Seite: Dateimenü](https://github.com/SemTalkOnline/SemTalkOnline_DE/wiki/File-Menu)
 
-**File**: Manages the selection of new and available files that can be accessed or exported.
+* **Ansicht**: Enthält verschiedene Tools und Funktionalitäten um Modellinhalte zu konsumieren oder deren Aussehen zu bearbeiten. Siehe [Wiki Seite: Ansicht](https://github.com/SemTalkOnline/SemTalkOnline_DE/wiki/View)
 
-**Home**: Standard commands related to Window pane formatting and general settings.
+* **Symbol**: Enthält Möglichkeiten zur graphischen Bearbeitung eines oder mehrerer selektierter Shapes (Gruppierung, Formatierung etc.) Siehe [Wiki Seite: Menüeintrag Symbol](https://github.com/SemTalkOnline/SemTalkOnline_DE/wiki/Men%C3%BCeintrag-Symbol)
 
-**Object**: SemTalk commands related to the Object selected on the current Diagram.
+* **Prozess**: Hier dreht sich alles um die allgemeine Hintergrundarbeit für einen Prozess. Siehe [Wiki Seite: Menüeintrag Prozess](https://github.com/SemTalkOnline/SemTalkOnline_DE/wiki/Men%C3%BCeintrag-Prozess)
 
-**Diagram**: Diagrams are the modeling work pages. The Diagrams available depend on the SemTalk version being used and the currently selected Diagram Type.
+* **Diagramm**: Hier können diagrammbezogene Aktionen durchgeführt werden  (Neu, Löschen, Eigenschaften etc.)
 
-**Explorer**: Navigation tool to go to all SemTalk Objects, Diagrams, Associations and associated information such as Methods, States, Attributes and Diagram Types.
+* **Explorer**: Enthält Einträge die es dem Benutzer erlauben die Inhalte der Modelldatei zu erkunden, die nicht auf den ersten Blick auf dem Zeichenblatt sichtbar sind. Dabei handelt es sich hauptsächlich um das Metamodell der jeweiligen Notation und die dazugehörigen Modellierungsobjekte, die der Modellierer angelegt hat. Di Einträge dieses Menüpunktes sind hauptsächlich für Benutzer mit Administratorrolle sichtbar. Siehe [Wiki Seite: Explorer](https://github.com/SemTalkOnline/SemTalkOnline_DE/wiki/Explorer)
 
-**Tools**: Links to SemTalk tools such as the connected repository and databases; and general SemTalk Options
+* **Extras**: Hier sind verschiedenste Funktionalitäten zu finden, z.B. Login/Logout, Benutzerverwaltung für Administratoren
 
-**Language**: SemTalk allows users to select both the GUI language and the modeling language. GUI language settings are found in general SemTalk Options under Tools. The language pull-down menu contains the settings for the modeling language. 
+* **Sprache**: Hier wird die Modellsprache umgestellt. Siehe [Wiki Seite: Sprache](https://github.com/SemTalkOnline/SemTalkOnline_DE/wiki/Language)
+
+* **Semtalk Optionen**: Das Zahnrad recht oben am Rand öffnet ein allgemeines Optionsmenü, worin sich verschiedenste Einstellungen zum Verhalten und Aussehen von SemTalk Online ändern lassen. Siehe [Wiki Seite: SemTalk Optionen](https://github.com/SemTalkOnline/SemTalkOnline_DE/wiki/SemTalk-Optionen)
