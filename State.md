@@ -1,19 +1,14 @@
-![](https://github.com/SemTalkOnline/SemTalkOnline/blob/main/images/State4.png)
+**Zustände** sind besonders in der BPMN Notation bei Gateways und Ereignissen relevant. Zustände beschreiben den aktuellen Zustand eines Objektes, z.B. Antrag eingetroffen als Startereignis. Wobei Antrag des Objekt ist und dieses hat den Zustand eingetroffen, was zur Folge haben kann dass ein Prozess zur Bearbeitung des Antrag durchgeführt wird.
 
-**Business Process Gateway - Vocabulary - State**: Business Process Diagrams **Gateways** are branches in Task flows that determine what happens based on the State of the Object in the Gateway. For example a **Denied** (State = Denied) Offer (an Object) is sent to the Task 'Send Offer Denial Letter'. If the offer is **Approved** (State = Approved), it is sent further along in the workflow. 
+Zum Setzen des Zustandes wird die Vokabularfunktionalität genutzt. (rechtsklick auf ein Shape --> Vokabular. Details: [Wiki Seite: Vokabular](https://github.com/SemTalkOnline/SemTalkOnline_DE/wiki/Vocabulary)) Sind Zustände einmal angelegt können sie innerhalb der Modelldatei mehrfach verwendet werden. Alle existierenden zustände werden in der Auswahlbox angeboten. Neue Zustände können aber auch direkt eingegeben werden.
 
-**Example of States**:
-* Approved
-* Complete
-* Denied
-* In Process
+![Zustand](https://user-images.githubusercontent.com/105418212/196995887-db7ea128-0b22-44c3-ad64-46652819eb5a.PNG)
+
+
+**Beispiele für Zuständen können sein**:
+* Bearbeitet
+* Abgelehnt
+* Eingetroffen
+* In Bearbeitung
 * In Review
-* Invoice necessary
-* Delivered
-* Found
-* Invoiced
-* in Process
-* Received
-* Draft
-* New
 * Reviewed
