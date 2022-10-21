@@ -1,21 +1,23 @@
 
-![](https://github.com/SemTalkOnline/SemTalkOnline/blob/main/images/Process_PullDown_Menu.png)
+![ProzessMenü](https://user-images.githubusercontent.com/105418212/197216721-eb36119f-fef8-40df-8d50-fb3ddffa6553.PNG)
 
-The Process pull-down menu allows you to manage key process-related model components:
 
-Vocabulary: Almost all processes (work-steps) have names that consist of a verb and a noun. For example, the process step 'Send Invoice' is the verb 'Send' and the noun 'Invoice'. SemTalk allows users to create libraries of these verbs and nouns so that modeling projects remain consistent; interfaces that define information flows remain consistent; and so that central repositories of terms can be created that allow modelers to import/ export/ share key data terms to and from these libraries.
+Der Prozess Menüeintrag erlaubt grundsätzliche Arbeiten am Prozess durchzuführen.
+
+* **Vocabulary**: Verwendung der Vokabular Funktionalität. Nachzulesen hier: [Wiki Seite: Vokabular](https://github.com/SemTalkOnline/SemTalkOnline_DE/wiki/Vocabulary)
   
-Uncompose/ Refine and Detach: 
+* **Uncompose**: Besteht ein Objekt aus Vokabularobjekten lässt sich dies mit Uncompose rückgängig machen.
+ 
+* **Übersetzen**: Das Übersetzen Tool kann hier geöffnet werden. Siehe für weitere Informationen [Wiki Seite: Übersetzen](https://github.com/SemTalkOnline/SemTalkOnline_DE/wiki/%C3%9Cbersetzen)
 
-Swimlane: Swimlanes are used to show how workflows flow through different organizational or technical channels. Each Swimlane represents a different person, group, technology or location. Tasks and resources in those Swimlanes represent the work and resources of that unit. 
+* **Planner**: Hier gibt es die Möglichkeit eine Verbindung zu Microsoft Planner herzustellen. Dafür muss sich jedoch mit einem bestehenden Microsoft Account welcher eine Planner Lizenz besitzt angemeldet werden. Siehe [Wiki Seite: Microsoft Planner](https://github.com/SemTalkOnline/SemTalkOnline_DE/wiki/Planner)
 
-The Process - Swimlane
-* New
-* Vertical
-* Expand
-* Collapse
-* Plus/Minus button: 
+* **Quick Edit**: Quick Edit öffnet eine Prozesstabelle, in der sehr schnell grundlegende Modellstrukturen textuell eingegeben und am Ende in ein graphisches Modell umgewandelt werden können. Dies kann sehr hilfreich sein wenn viele Prozessschritte schnell mit einem Mal angelegt werden sollen.
 
-Renumber: SemTalk automatically adds an Index number to a Task. Renumber allows users to reset the Indexing number.
+* **Verfeinerung und Verfeinerung Trennen**: Für selektierte Objekte kann verfeinert werden, in die Verfeinerung gesprungen werden und die Verfeinerung wieder entfernt werden. Zum Thema Verfeinerung gibt es hier detaillierte Informationen: [Wiki Seite: Verfeinerungen](https://github.com/SemTalkOnline/SemTalkOnline_DE/wiki/Refine)
+
+* **Swimlane**: Swimlanes sind Elemente aus der BPMN Notation, die Prozessteilnehmer symbolisieren. Über das Menü können Swimlanes erzeugt werden.
+
+* **Indizierung**: SemTalk vergibt Prozessobjekten automatisch Gliederungsnummern, die sich durch die Modellierungsreihenfolge ergeben. Mit der Indizierungsfunktionalität kann eine Neuindizierung vorgenommen werden, falls die Gliederungsnummern im Laufe der Modellierung nicht mehr in der richtigen Reihenfolge sind.
 
 
