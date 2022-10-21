@@ -1,8 +1,7 @@
-Themes are used to format SemTalk's GUI.
+Themes werden benutzt um das farbliche Aussehen der Benutzeroberfläche anzupassen. Einstellbar ist das Theme in den SemTalk Optionen (Zahnrad rechts oben) im Tab "Thema". 
+Dort kann die Schriftart der Oberfläche, die Farbe der Menü Icons und die Hintergrundfarbe gesetzt werden.
 
-![](https://github.com/SemTalkOnline/SemTalkOnline_EN/blob/main/images/Themes2.png)
+![Theme](https://user-images.githubusercontent.com/105418212/197171607-4042a866-4e6e-4209-8177-3f7c20d161c2.PNG)
 
-Themes are based on: 
-
-[Fluent UI Theme Designer](https://fluentuipr.z22.web.core.windows.net/heads/master/theming-designer/index.html)
+Das Farbschema basiert auf dem Fluent UI Theme Designer. SemTalk liefert bereits Auswahlmöglichkeiten mit, falls diese aber nicht ausreichen, können auch eigene Farbschemen integriert werden. Dafür ist es notwendig mit dem Designer ein neues Schema zu erstellen und dies dann nach SemTalk in das Eingabefeld zu kopieren. [Fluent UI Theme Designer](https://fluentuipr.z22.web.core.windows.net/heads/master/theming-designer/index.html)
 
