@@ -19,6 +19,7 @@ Geöffnete werden die Optionen rechts oben über das Zahnrad.
 
 
 Im Detail sind die Einstellungsmöglichkeiten auf den Wiki Seiten beschrieben, die sich genauer mit den Themen der jeweiligen Option befassen.
+
 ![OptionenAllgemein](https://user-images.githubusercontent.com/105418212/197195459-4556c9ff-3f68-41b7-8b9a-25cea72cfcd4.PNG)
 
 
