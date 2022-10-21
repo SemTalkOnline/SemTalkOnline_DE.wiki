@@ -1,5 +1,5 @@
 Themes werden benutzt um das farbliche Aussehen der Benutzeroberfläche anzupassen. Einstellbar ist das Theme in den SemTalk Optionen (Zahnrad rechts oben) im Tab "Thema". 
-Dort kann die Schriftart der Oberfläche, die Farbe der Menü Icons und die Hintergrundfarbe gesetzt werden.
+Dort kann die Schriftart der Oberfläche, die Farbe der Menü Icons und der allgemeine Farbstil gesetzt werden.
 
 ![Theme](https://user-images.githubusercontent.com/105418212/197171607-4042a866-4e6e-4209-8177-3f7c20d161c2.PNG)
 
