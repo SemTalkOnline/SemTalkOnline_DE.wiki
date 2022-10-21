@@ -3,5 +3,5 @@ Dort kann die Schriftart der Oberfläche, die Farbe der Menü Icons und der allg
 
 ![Theme](https://user-images.githubusercontent.com/105418212/197171607-4042a866-4e6e-4209-8177-3f7c20d161c2.PNG)
 
-Das Farbschema basiert auf dem Fluent UI Theme Designer. SemTalk liefert bereits Auswahlmöglichkeiten mit, falls diese aber nicht ausreichen, können auch eigene Farbschemen integriert werden. Dafür ist es notwendig mit dem Designer ein neues Schema zu erstellen und dies dann nach SemTalk in das Eingabefeld zu kopieren. [Fluent UI Theme Designer](https://fluentuipr.z22.web.core.windows.net/heads/master/theming-designer/index.html)
+Das Farbschema basiert auf dem Fluent UI Theme Designer. SemTalk liefert bereits Auswahlmöglichkeiten mit, falls diese aber nicht ausreichen, können auch eigene Farbschemen integriert werden. Dafür ist es notwendig mit dem Designer ein neues Schema zu erstellen und dies dann nach SemTalk als JSON Format in das Eingabefeld zu kopieren. [Fluent UI Theme Designer](https://fluentuipr.z22.web.core.windows.net/heads/master/theming-designer/index.html)
 
