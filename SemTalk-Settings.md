@@ -24,16 +24,18 @@ Im Detail sind die Einstellungsmöglichkeiten auf den Wiki Seiten beschrieben, d
 
 
 
-**SemTalk Option Types**:
+* **Thema**: Möglichkeit die Benutzeroberfläche farblich zu verändern. Siehe [Wiki Seite: Thema](https://github.com/SemTalkOnline/SemTalkOnline_DE/wiki/Theme)
+
+* **Sprache**: Spracheinstellung für die Oberfläche und das Modell
+![SpracheOptionen](https://user-images.githubusercontent.com/105418212/197212308-095408c1-51f0-4777-ac65-38a5499fcced.PNG)
+
+* **MongoDB**: Verbindungseinstellung für die Datenhaltung in einer MongoDB
+
+* **Microsoft 365**: Integration mit Microsoft 365 Komponenten
+
+* **Similarity Server**: Verbindungseinstellung für einen Ontology Server
 
 
-* Theme: Default layouts for text and objects
-* Language: Selects the GUI and Model Language settings
-* MongoDB API: Integrates SemTalk with MongoDB databases
-* Microsoft Graph: Integrates SemTalk with MS Graph
-* Similarity Server: TBA Semantic Settings such as Domain-Specific Word Embedding
-
-![](https://github.com/SemTalkOnline/SemTalkOnline/blob/WebSite/images/SemTalk_Options_All.png)
 
 
 
