@@ -4,7 +4,7 @@
 
 Der Prozess Menüeintrag erlaubt grundsätzliche Arbeiten am Prozess durchzuführen.
 
-* **Vocabulary**: Verwendung der Vokabular Funktionalität. Nachzulesen hier: [Wiki Seite: Vokabular](https://github.com/SemTalkOnline/SemTalkOnline_DE/wiki/Vocabulary)
+* **Vokabular**: Verwendung der Vokabular Funktionalität. Nachzulesen hier: [Wiki Seite: Vokabular](https://github.com/SemTalkOnline/SemTalkOnline_DE/wiki/Vocabulary)
   
 * **Uncompose**: Besteht ein Objekt aus Vokabularobjekten lässt sich dies mit Uncompose rückgängig machen.
  
