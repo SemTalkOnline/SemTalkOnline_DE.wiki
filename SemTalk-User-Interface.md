@@ -1,13 +1,15 @@
-![](https://github.com/SemTalkOnline/SemTalkOnline/blob/WebSite/images/SemTalk%20UI.png)
 
-The SemTalk user interface is comprised of:
+![SemTalkOberfläche](https://user-images.githubusercontent.com/105418212/197500542-0c0553e0-3ff0-406b-98ea-c5ab06317e40.PNG)
 
-**Pull-down menu bar**: Contains all available SemTalk Commands 
 
-**Zoom Window**: Navigation tool for each Diagram
+Die SemTalk Online Benutzeroberfläche besteht aus:
 
-Diagram window: Diagrams are SemTalk's modeling workspaces where Objects and their relationships are drawn. Available Diagram types are determined by the methodology associated with the Model type selected.  There are different types of available Diagrams for each SemTalk version. For example, if BPMN is selected, Business Process Diagram, Object, Ontology and Org Chart diagrams are available.
+**Hauptmenü**: Enthält alle relevanten Funktionalitäten 
 
-Object Panel: This panel has all the available objects for the currently selected diagram. 
+**Verschiebe- und Zoomfenster**: Ermöglicht übersichtlichere Arbeit
 
-Swimlanes are generally included as a default when modeling using the BPMN template. This helps to visualize who does what and the handoffs between groups.
+**Diagramm**: Das Zeichenblatt auf dem modelliert wird
+
+Schablone: Alle nutzbaren Shapes zur Modellierung werden angezeigt. 
+
+**Swimlanes und Modellobjekte**: Shapes die zum erstellten Modell gehören. Werden auf dem Diagramm angeordnet via drag and drop.
