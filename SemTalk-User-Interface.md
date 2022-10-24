@@ -12,4 +12,4 @@ Die SemTalk Online Benutzeroberfläche besteht aus:
 
 Schablone: Alle nutzbaren Shapes zur Modellierung werden angezeigt. 
 
-**Swimlanes und Modellobjekte**: Shapes die zum erstellten Modell gehören. Werden auf dem Diagramm angeordnet via drag and drop.
+**Swimlanes und Prozesselemente**: Shapes die zum erstellten Modell gehören. Werden auf dem Diagramm angeordnet via drag and drop.
