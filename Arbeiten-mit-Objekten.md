@@ -40,7 +40,7 @@ Es gibt nun 2 mal die Datenbank1 auf dem Zeichenblatt. Wenn sich herausstellt, d
 Beim Löschen von Objekten muss zwischen 2 Varianten unterschieden werden.
 
 1. **Löschen des Shapes**
-Soll nur das Datenbank Shape vom Zeichenblatt entfernt werden, lässt sich das durch selektieren das Shapes und klicken der "Entf" Taste oder durch Rechtklick --> "Löschen" erledigen. Dies hat keine Auswirkungen auch andere Shapes die mit dem selben Objekt angelegt wurden. Das Objekt existiert weiterhin in der Modelldatei und kann an anderer Stelle erneut verwendet werden.
+Soll nur das Datenbank Shape vom Zeichenblatt entfernt werden, lässt sich das durch selektieren das Shapes und klicken der "Entf" Taste oder durch Rechtklick --> "Löschen" erledigen. Dies hat keine Auswirkungen auf andere Shapes, die mit dem selben Objekt angelegt wurden. Das Objekt existiert weiterhin in der Modelldatei und kann an anderer Stelle erneut verwendet werden.
 2. **Löschen des Objektes**
 Wenn das Objekt aus der Modelldatei entfernt werden soll, kann ein Shape, welches das Objekt verwendet, selektiert werden und dann im Menüpunkt "Objekt" --> Löschen gewählt werden. Das Objekt wird nun aus der Modelldatei entfernt. Hierbei ist Vorsicht geboten, da damit natürlich auch alle Shapes vom Zeichenblatt verschwinden, die das Objekt verwenden.
 
