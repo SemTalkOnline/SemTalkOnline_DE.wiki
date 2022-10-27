@@ -31,7 +31,7 @@ Der Auswahldialog existiert für alle Modellelemente in SemTalk, die objektbasie
 
 ![objekt2](https://user-images.githubusercontent.com/85345351/198292906-d2755190-a354-4677-a186-dca9badf957c.PNG)
 
-Es gibt nun 2 mal die Datenbank1 auf dem Zeichenblatt. Wenn sich herausstellt, dass die Benennung nicht korrekt ist, weil es sich bei der verwendeten Datenbank eigentlich um Datenbank3 handelt, vlt. weil die IT die Datenbank umbenannt hat, lassen sich beide Shapes mit einem Schritt umbenennen. Dafür muss ein Shape rechts angeklickt und aus dem Kontextmenü "Eigenschaften" geöffnet werden. Dort kann der Name abgeändert werden. Dieser wird dann für beide Instanzen des Datenbank1 Objektes übernommen und das Objekt Datenbank1 heißt nun Datenbank3.
+Es gibt nun 2 mal die Datenbank1 auf dem Zeichenblatt. Wenn sich herausstellt, dass die Benennung nicht korrekt ist, weil es sich bei der verwendeten Datenbank eigentlich um Datenbank3 handelt, vlt. weil die IT Abteilung die Datenbank umbenannt hat, lassen sich beide Shapes in einem Schritt umbenennen. Dafür muss ein Shape rechts angeklickt und aus dem Kontextmenü "Eigenschaften" geöffnet werden. Dort kann der Name abgeändert werden. Dieser wird dann für beide Instanzen des Datenbank1 Objektes übernommen und das Objekt Datenbank1 heißt nun Datenbank3.
 
 ![Objekt3](https://user-images.githubusercontent.com/85345351/198295130-ca3caa98-cc67-43ad-98be-93bda1b46455.PNG)
 
