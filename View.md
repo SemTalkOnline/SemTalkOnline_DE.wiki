@@ -1,9 +1,15 @@
-**View**:  The View menu allows users to: 
-* Customize their GUI, 
-* Access key functions such as Search, 
-* View the underlying Repository
-* Access special tools such as SemTalk Worksheet
-* Refresh Menus
-* Customize layout for export to other applications by inserting page breaks.
+**Menüpunkt: Ansicht**:  Das Ansicht Menü enthält Funktionalitäten um die Oberfläche und die Modellelemente graphisch und Funktional anzupassen: 
+* Mausmodus ändern (Hand, Zeigertool), 
+* Einblenden/Ausblenden von Funktionstools (Seite, Verschiebe- und Zoomfenster, Schablone, Navigator), 
+* Übersichts- und Bearbeitungswerkzeuge (Suchen, Arbeitsblatt, Repository)
+* Rückgängig machen/Wiederholen
+* Zeichnung zentrieren
+* Zoom Einstellungen
+* Menüs neu Zeichnen
+* Seitenrand anzeigen
 
-![](https://github.com/SemTalkOnline/SemTalkOnline/blob/WebSite/images/View2.png)
+![Menü_Ansicht](https://user-images.githubusercontent.com/105418212/198328540-0258ba19-83b4-4e64-8414-423966bc5014.PNG)
+
+
+
+
