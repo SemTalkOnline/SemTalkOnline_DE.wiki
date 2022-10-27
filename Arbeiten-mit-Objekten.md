@@ -26,7 +26,8 @@ SemTalk Online benennt nicht nur das Systemshape in Datenbank1, sondern legt auc
 Um das Objekt erneut verwenden zu können, wird ein weiteres Systemshape auf das Zeichenblatt geschoben. Nun gibt es 2 Möglichkeiten Datenbank1 erneut zu verwenden. 
 1. Das neue Shape wird ebenfalls über die Doppelklick-Methode benannt. Semtalk erkennt automatisch dass Datenbank1 bereits existiert und nutzt das bestehende Objekt auch für das neue Shape.
 2. _(Empfohlen)_ Der Auswahldialog wird verwendet. Dafür wird rechts auf das Systemshape geklickt um im Kontextmenü "Auswählen" gewählt. Es öffnet sich ein Dialog, welcher alle bereits existierenden System-Objekte enthält. Der Benutzer kann durch diese Objekte scrolen und anklicken und das Benötigte aussuchen oder in der Eingabebox einen Namen eingeben. Existiert dieser noch nicht wird er als Objekt neu angelegt. Falls er schon vorhanden ist, wie beim Beispiel Datenbank1, macht SemTalk Online automatisch Vorschläge die zur Eingabe passen. Der Benutzer kann also Datenbank eingeben und bekommt Datenbank1 vorgeschlagen. Mit der Enter Taste lässt sich der Vorschlag übernehmen und das Systemshape hat nun ebenfalls den Namen Datenbank1.
-Der Auswahldialog existiert für alle Modellelemente in SemTalk, die objektbasiert verwendet werden können, so also auch für alle oben genannten Elemente. 
+
+Der Auswahldialog existiert für alle Modellelemente in SemTalk, die objektbasiert verwendet werden können, so also auch für alle weiter oben genannten Elemente. 
 
 ![objekt2](https://user-images.githubusercontent.com/85345351/198292906-d2755190-a354-4677-a186-dca9badf957c.PNG)
 
