@@ -22,6 +22,7 @@ Ein System wird auf das Zeichenblatt gezogen. Es ist daraufhin möglich einen Do
 
 ![objekt1](https://user-images.githubusercontent.com/85345351/198288458-0eaff2e7-e10c-4895-8588-667d84b9479a.PNG)
 SemTalk Online benennt nicht nur das Systemshape in Datenbank1, sondern legt auch im Hintergrund ein System-Objekt namens Datenbank1 an, welches an anderer Stelle in der Modelldatei wiederverwendet werden kann.
+
 Um das Objekt erneut verwenden zu können, wird ein weiteres Systemshape auf das Zeichenblatt geschoben. Nun gibt es 2 Möglichkeiten Datenbank1 erneut zu verwenden. 
 1. Das neue Shape wird ebenfalls über die Doppelklick-Methode benannt. Semtalk erkennt automatisch dass Datenbank1 bereits existiert und nutzt das bestehende Objekt auch für das neue Shape.
 2. Der Auswahldialog wird verwendet. Dafür wird rechts auf das Systemshape geklickt um im Kontextmenü "Auswählen" gewählt. Es öffnet sich ein Dialog, welcher alle bereits existierenden System-Objekte enthält. Der Benutzer kann durch diese Objekte scrolen und anklicken und das Benötigte aussuchen oder in der Eingabebox einen Namen eingeben. Existiert dieser noch nicht wird er als Objekt neu angelegt. Falls er schon vorhanden ist, wie beim Beispiel Datenbank1, macht SemTalk Online automatisch Vorschläge die zur Eingabe passen. Der Benutzer kann also Datenbank eingeben und bekommt Datenbank1 vorgeschlagen. Mit der Enter Taste lässt sich der Vorschlag übernehmen und das Systemshape hat nun ebenfalls den Namen Datenbank1.
