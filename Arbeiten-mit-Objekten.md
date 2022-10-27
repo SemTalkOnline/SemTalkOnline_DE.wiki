@@ -42,11 +42,11 @@ Beim Löschen von Objekten muss zwischen 2 Varianten unterschieden werden.
 1. **Löschen des Shapes**
 Soll nur das Datenbank Shape vom Zeichenblatt entfernt werden, lässt sich das durch selektieren das Shapes und klicken der "Entf" Taste oder durch Rechtklick --> "Löschen" erledigen. Dies hat keine Auswirkungen auf andere Shapes, die mit dem selben Objekt angelegt wurden. Das Objekt existiert weiterhin in der Modelldatei und kann an anderer Stelle erneut verwendet werden.
 2. **Löschen des Objektes**
-Wenn das Objekt aus der Modelldatei entfernt werden soll, kann ein Shape, welches das Objekt verwendet, selektiert werden und dann im Menüpunkt "Objekt" --> Löschen gewählt werden. Das Objekt wird nun aus der Modelldatei entfernt. Hierbei ist Vorsicht geboten, da damit natürlich auch alle Shapes vom Zeichenblatt verschwinden, die das Objekt verwenden.
+Wenn das Objekt aus der Modelldatei entfernt werden soll, kann ein Shape, welches das Objekt verwendet, selektiert und dann im Menüpunkt "Objekt" --> Löschen gewählt werden. Das Objekt wird nun aus der Modelldatei entfernt. Hierbei ist Vorsicht geboten, da damit natürlich auch alle Shapes vom Zeichenblatt verschwinden, die das Objekt verwenden.
 
 ![Objekt6](https://user-images.githubusercontent.com/85345351/198297607-039765d6-d3ac-4742-a55a-70a507012d91.PNG)
 
-Gibt es Objekte, die nicht auf einem Zeichenblatt zu finden sind, kann der Menüpunkt "Explorer" --> "Objekte" genutzt werden. Dieser ist jedoch nur für Benutzer mit Administrationsrolle zugänglich. Dort lassen sich alle Objekte des Modells mittels einer Baumstruktur einsehen. Systeme beispielsweise unter Teilnehmer zu finden. Wird das aufgeklappt werden alle Systemobjekte angezeigt und können über das 3-Punkte Menü gelöscht werden.
+Gibt es Objekte, die nicht auf einem Zeichenblatt zu finden sind, kann der Menüpunkt "Explorer" --> "Objekte" genutzt werden. Dieser ist jedoch nur für Benutzer mit Administrationsrolle zugänglich. Dort lassen sich alle Objekte des Modells mittels einer Baumstruktur einsehen. Systeme sind beispielsweise unter Teilnehmer zu finden. Wird Teilnehmer-->Systeme aufgeklappt werden alle System-Objekte angezeigt und können über das 3-Punkte Menü gelöscht werden.
 
 ![Objekt7](https://user-images.githubusercontent.com/85345351/198297855-6de1273a-6f83-4b85-ab34-3a9b7bb9a77f.PNG)
 
