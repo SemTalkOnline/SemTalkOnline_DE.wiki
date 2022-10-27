@@ -19,6 +19,7 @@ Beim Umgang mit Objekten gilt es einiges zu beachten:
 Beispielhaft wird das Thema Objektbenennung mit einem BPMN System nachfolgend genauer erklärt.
 
 Ein System wird auf das Zeichenblatt gezogen. Es ist daraufhin möglich einen Doppelklick auf das System zu machen und diesem einen Namen zu geben, z.B. Datenbank1.
+
 ![objekt1](https://user-images.githubusercontent.com/85345351/198288458-0eaff2e7-e10c-4895-8588-667d84b9479a.PNG)
 SemTalk Online benennt nicht nur das Systemshape in Datenbank1, sondern legt auch im Hintergrund ein System-Objekt namens Datenbank1 an, welches an anderer Stelle in der Modelldatei wiederverwendet werden kann.
 Um das Objekt erneut verwenden zu können, wird ein weiteres Systemshape auf das Zeichenblatt geschoben. Nun gibt es 2 Möglichkeiten Datenbank1 erneut zu verwenden. 
