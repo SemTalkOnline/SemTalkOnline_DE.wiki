@@ -28,3 +28,5 @@ Swimlanes lassen sich zu- und aufklappen:
 * Im Hauptmenüeintrag "Prozess" --> Swimlane --> Expandieren oder Zuklappen
 
 _**Achtung:**_ Wenn eine Swimlane gelöscht wird, werden automatisch alle Shapes mit entfernt, die sich in der Swimlane befunden haben. 
+
+![SwimlaneMenü](https://user-images.githubusercontent.com/105418212/198686241-a4b28f94-9901-4b96-84a4-9de3015c5f91.PNG)
