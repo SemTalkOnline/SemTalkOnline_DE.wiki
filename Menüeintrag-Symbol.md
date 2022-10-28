@@ -1,1 +1,23 @@
-Symbol
+**Der Menüeintrag Symbol** enthält Funktionalitäten zum Bearbeiten Darstellungsweise der Shapes.
+ 
+![Menü_Symbol](https://user-images.githubusercontent.com/105418212/198648851-e2071594-990a-4cba-8df0-655c5e9ac252.PNG)
+
+Grundsätzlich ist es notwendig ein Shape zu selektieren bevor die Funktionalitäten des Symbol Menüs genutzt werden können.
+
+**Neu**: Das Neu-Menü schlägt verfügbare Shapes vor, die im Prozessablauf zum selektierten Shape passen. Durch Anklicken eines dieser Vorschläge wird automatisch ein Shape auf dem Zeichenblatt angelegt und mit den selektieren Shape verbunden.
+
+**Formatierung**: Öffnet den Formatierungsdialog zum Ändern des Aussehens des Shapes. Siehe [Formatierung](https://github.com/SemTalkOnline/SemTalkOnline_DE/wiki/Style)
+
+**Symbole verbinden**: Es können zwei oder mehr Shapes selektiert werden. Symbole verbinden zieht dann automatisch Verbinder zwischen den Shapes.
+
+**Symbole gruppieren/Gruppierung auflösen**: Elemente auf dem Zeichenplatz können sich zu Gruppen zusammenfassen lassen.
+
+**In den Vordergrund/ In den Hintergrund**: Elemente können in ihrer Ebene verschoben werden sodass bei eventuellen graphischen Überlappungen von Symbolen, ausgewählt werden kann welches Symbol im Vordergrund angezeigt wird.
+
+**Ausrichten/ Symbole verteilen/ Anordnung**: Diese Funktionalitäten können dabei helfen eine Vielzahl von selektierten Shapes einfacher auszurichten und das Prozessmodell zu strukturieren.
+
+**Verbindungspunkte**: Macht Verbindungspunkte an den Shapes sichtbar.
+
+**Löschen (Symbole)**: Löscht das ausgewählte Symbol von Zeichenblatt.
+
+
