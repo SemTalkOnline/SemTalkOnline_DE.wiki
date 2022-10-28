@@ -1,6 +1,21 @@
-**Swimlane**: **Swimlanes** are used to show how workflows flow through different organizational or technical channels. Each **Swimlane** represents a different person, group, technology or location. Tasks and resources located in those **Swimlanes** represents the organizational or technical channel's work and resources. 
+**Swimlanes und Pooles** werden verwendet um Prozesse strukturiert nach Bearbeitereinheiten darzustellen. Dies kommt ursprünglich aus der BPMN Notation und findet dort in der Regel auch meist Anwendung.
+In SemTalk Online sind Swimlanes jedoch auch für andere Notationen verfügbar, z.B. EPK.
+
+Unterschieden wird weiterhin in:
+**Pool**: repräsentieren größere Organisationen, z.B. Unternehmen oder eine ganze Abteilung. Ein Pool umfasst mehrere Swimlanes.
+**Swimlanes**: Repräsentieren Bearbeiter. Das können, je nach Detailgrad Personen, Rollen oder auch kleinere Organisationseinheiten sein.
+
+Ein Pool mit der Organisation Semtation umfasst zwei Swimlanes.
+![Pool](https://user-images.githubusercontent.com/105418212/198684477-335367ec-7ba1-4fe0-9cb3-aedea3bdc506.PNG)
+
+Eine alleinstehende Swimlane.
+![Swimlane](https://user-images.githubusercontent.com/105418212/198684682-7d5961ac-384e-4e98-a95c-a3626451085f.PNG)
+
+
+
 
 **Swimlanes** can be created by:
+
 * Dragging and dropping a Swimlane object from your stencil icons, 
 * Right mouse clicking on an existing Swimlane and selecting New or by,
 * Selecting New from the Process - Swimlane - New pull-down menu.
