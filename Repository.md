@@ -9,6 +9,8 @@ Geöffnet wird das Repository über den Menüeintrag "Ansicht" --> "Repository"
 ![RepositoryMenü](https://user-images.githubusercontent.com/105418212/200635201-6aa248e1-8c35-4230-b172-d80aa22b0b46.PNG)
 
 Der so geöffnete Dialog zeigt alle existierenden Objekte.
+![RepositoryDialog](https://user-images.githubusercontent.com/105418212/200637233-8c480d9d-bfbd-4635-b208-0a7603da1c17.PNG)
+
 
 # Repository konfigurieren
 Eingebunden wird ein Repository in den SemTalk Optionen im MongoDB Tab. Die default Datenbank besitzt ein Repository, das in der Datenbank "repository" abgelegt ist.
