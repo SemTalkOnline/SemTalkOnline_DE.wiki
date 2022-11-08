@@ -11,7 +11,11 @@ Zusätzlich gibt es unterschiedliche Rollen, die der Benutzer einnehmen kann.
 * MetaModell Editor: Hat die Rechte des Editors und zusätzlich die Berechtigung das Metamodell anzupassen. Diese Rolle sollten nur Benutzer bekommen, die SemTalk Metamodelle und die Bestandteile der Notationen verstanden haben.
 
 
-Wenn noch kein Account vorhanden ist, muss zuerst eine Registrierung durchgeführt werden. Siehe [Wiki Seite: Registrierung](https://github.com/SemTalkOnline/SemTalkOnline_DE/wiki/SemTalk-Registrierung)
+Wenn noch kein Account vorhanden ist, muss zuerst eine **Registrierung** durchgeführt werden. Siehe [Wiki Seite: Registrierung](https://github.com/SemTalkOnline/SemTalkOnline_DE/wiki/SemTalk-Registrierung)
+
+In den **Optionen** lassen sich zahlreiche Einstellungen treffen. Für den Login spielt hauptsächlich der Tab MongoDB und Microsoft365 eine Rolle. Siehe [Wiki Seite: SemTalk Optionen](https://github.com/SemTalkOnline/SemTalkOnline_DE/wiki/SemTalk-Settings)
+
+
 
 
 
