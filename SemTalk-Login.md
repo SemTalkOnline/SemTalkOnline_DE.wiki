@@ -1,22 +1,17 @@
-![](https://github.com/SemTalkOnline/SemTalkOnline/blob/main/images/SemTalk_Registration2.png)
 
-****Registration****: First time users must complete the Registration form. 
+![LoginBildschirm](https://user-images.githubusercontent.com/105418212/200587586-2a57ae29-3d59-42d2-a6df-4d9490a21bac.PNG)
 
-The Database option selects the LogIn account type for SemTalk Online. 
+Um eine Anmeldung bei SemTalk Online durchführen zu können, wird eine UserID (die E-Mail Adresse) und ein Passwort benötigt.
+Weiterhin muss die richtige Datenbank gewählt werden, falls mehrere zu Auswahl stehen. Für die kostenlose Variante ist immer die default Datenbank zu wählen.
 
-Databases types are:
-* Default - General accounts via SemTalk Online, 
-* Existing accounts, such as their Microsoft account, or they can 
-* Access a their personalized accounts via their MongoDB Database. 
+Zusätzlich gibt es unterschiedliche Rollen, die der Benutzer einnehmen kann.
+* Leser: Diese Rolle ist in der Regel für jeden verfügbar. Sie lässt keine Bearbeitung der Modelle zu und öffnete SemTalk Online nur im Leser Modus.
+* Editor: Normale Modellierer sollten die Editor Rolle verwenden. Sie bietet alle Funktionalitäten, die benötigt werden um Prozessmodelle zu zu erstellen und zu formatieren.
+* Administrator: Diese Rolle hat alle Berechtigungen, die der Editor hat aber zusätzlich noch Funktionalitäten des MetaModell anzupassen und auch einige administratorische Möglichkeiten, wie du Benutzerverwaltung (u.a. das Zuweisen von Rollen). Administratoren können nur durch andere Administratoren ernannt werden.
+* MetaModell Editor: Hat die Rechte des Editors und zusätzlich die Berechtigung das Metamodell anzupassen. Diese Rolle sollten nur Benutzer bekommen, die SemTalk Metamodelle und die Bestandteile der Notationen verstanden haben.
 
-A Repository contains the library of existing SemTalk Objects available for you to use in your models. As you model, new objects will be added to your Repository. Unless instructed to access a specific Repository, leave ‘Default’  as your Repository.  If you have been instructed to access a particular Repository, select the Repository from the Repository pull-down menu.
 
-**Role**: Select your modeling role
+Wenn noch kein Account vorhanden ist, muss zuerst eine Registrierung durchgeführt werden. Siehe [Wiki Seite: Registrierung](https://github.com/SemTalkOnline/SemTalkOnline_DE/wiki/SemTalk-Registrierung)
 
-*  **Viewer**: Users are able to view, but not edit or create models. 
 
-*  **Editor**: Users are able to create and edit new and existing models.
 
-*  **Administrator**: Users are able to create and edit new and existing models and they are able to customize the SemTalk GUI.
-
-**[Options](https://github.com/SemTalkOnline/SemTalkOnline/wiki/SemTalk-Options)**:  Options are used to select general settings, GUI and modeling languages and to manage interfaces. 
