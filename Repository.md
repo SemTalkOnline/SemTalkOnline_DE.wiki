@@ -24,6 +24,13 @@ Weitere Funktionalitäten:
 
 # Mit Repository modellieren
 
+Für alle Modellelemente, die die Repositorybegriffe verwenden können, gibt es den Auswählen Dialog. Dieser findet sich im Kontextmenü (Rechtsklick auf ein Element). So führt der Auswählendialog einer Swimlane zur Liste der Bearbeiter oder der eines Systems zur Liste der Systeme. Aus der geöffneten Liste kann dann ein Element ausgewählt werden. Es wird visualisiert ob das Element lokal aus dem Modell stammt oder ob es aus dem MongoDB Repository kommt.
+
+![RepositoryAuswählen](https://user-images.githubusercontent.com/105418212/200839703-d7f73b0a-c09b-477f-9c0b-372af03d3435.PNG)
+
+Für Aufgaben in der EPK oder BPMN Notation gibt es die Vokabularfunktionalität. Diese setzt ebenfalls auf die Begriffe des Repositories.
+Näheres dazu kann unter [Wiki Seite: Vokabular](https://github.com/SemTalkOnline/SemTalkOnline_DE/wiki/Vokabular) nachgelesen werden.
+
 
 # Repository konfigurieren
 Eingebunden wird ein Repository in den SemTalk Optionen im MongoDB Tab. Die default Datenbank besitzt ein Repository, das in der Datenbank "repository" abgelegt ist.
