@@ -11,6 +11,17 @@ Geöffnet wird das Repository über den Menüeintrag "Ansicht" --> "Repository"
 Der so geöffnete Dialog zeigt alle existierenden Objekte.
 ![RepositoryDialog](https://user-images.githubusercontent.com/105418212/200637233-8c480d9d-bfbd-4635-b208-0a7603da1c17.PNG)
 
+Über das Auswahlfeld in der linken oberen Ecke kann die Art des angezeigten Repository Elements ausgewählt werden. Objekte ist voreingestellt, aber auch Bearbeiter, Systeme, Methoden, Zustände können dargestellt und geändert werden.
+
+![RepositoryAuswahl](https://user-images.githubusercontent.com/105418212/200812995-ea86cfdb-129a-4840-952d-db9872b4841b.PNG)
+
+Weitere Funktionalitäten:
+* Neues Objekt: So können neue Objekte eingefügt werden.
+* Löschen: Objekte können aus dem Repository entfernt werden.
+* Neu Liste:
+* Neu Spalte: Es kann den Objekten eine weitere Spalte hinzugefügt werden, die ergänzende Inhalte enthält.
+* Export Excel/ Import Excel: Das Repository kann nach Excel ausgeleitet werden und so u.a. auch zwischen Datenbank ausgetauscht werden. Ein weitere Anwendungsfall wäre das pflegen aller Objekte außerhalb von SemTalk Online in Excel und dann der Import eines solchen Repositories in die Modelldatenbank.
+
 
 # Repository konfigurieren
 Eingebunden wird ein Repository in den SemTalk Optionen im MongoDB Tab. Die default Datenbank besitzt ein Repository, das in der Datenbank "repository" abgelegt ist.
