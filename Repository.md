@@ -17,10 +17,12 @@ Der so geöffnete Dialog zeigt alle existierenden Objekte.
 
 Weitere Funktionalitäten:
 * Neues Objekt: So können neue Objekte eingefügt werden.
-* Löschen: Objekte können aus dem Repository entfernt werden.
+* Löschen: Objekte können aus dem Repository entfernt werden. Es ist zu beachten dass das Löschen eines Objektes aus dem Repository nicht aus den Modelldateien löscht. Diese speichern eine lokale Kopie, damit die Modelle nicht durch Änderungen am Repository beschädigt werden können.
 * Neue Liste:
 * Neue Spalte: Es kann den Objekten eine weitere Spalte hinzugefügt werden, die ergänzende Inhalte enthält.
 * Export Excel/ Import Excel: Das Repository kann nach Excel ausgeleitet werden und so u.a. auch zwischen Datenbank ausgetauscht werden. Ein weitere Anwendungsfall wäre das pflegen aller Objekte außerhalb von SemTalk Online in Excel und dann der Import eines solchen Repositories in die Modelldatenbank.
+
+# Mit Repository modellieren
 
 
 # Repository konfigurieren
