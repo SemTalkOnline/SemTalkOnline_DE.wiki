@@ -1,17 +1,23 @@
-Right-click on an **Object** to select **Properties**.
+Alle Modellelemente in SemTalk Online haben Eigenschaften, mit denen sie näher beschrieben werden können.
 
-![](https://github.com/SemTalkOnline/SemTalkOnline/blob/main/images/Properties1.png)
+# Den Eigenschaften Dialog öffnen
 
-Default settings for **Properties** tags are based on:
-* SemTalk version selected, 
-* **Object** type selected, and 
-* Modeling rules set by the modeling project team (tab menues are customizable and tabs can be turned on an off depending on modeling requirements). 
+Es gibt 2 Möglichkeiten den Eigenschaften Dialog zu öffnen:
+* Rechtklick auf ein Element --> "Eigenschaften"
+![EigenschaftenKontext](https://user-images.githubusercontent.com/105418212/201144908-992ea01b-d0d4-43f8-aeb3-6f323b2e7ce9.PNG)
+* Ein Elemente selektieren --> Menüeintrag "Objekt" --> "Eigenschaften"
+![EigenschaftenMenü](https://user-images.githubusercontent.com/105418212/201144992-f8d57dd5-e152-4749-960d-95c742d67db2.PNG)
 
-The following example is for standard **Properties** for a Task. Regardless of the SemTalk modeling environment being used, or the **Diagram** type selected, general principles for **Properties** remain the same.
+# Inhalt vom Eigenschaften Dialog
 
-**Properties - General** (Default settings for a **BPMN version** **Task** in a **Business Process Diagram**):
+Grundsätzlich besteht der Dialog aus mehreren Tabs. Diese können sich jedoch je nach selektiertem Element unterscheiden.
+**Der Tab "Allgemein"** ist allerdings immer vorhanden.
+Er beinhaltet immer wenigstens ein Feld zur Benennung und ein Kommentarfeld. Elemente die zu einem Prozessfluss gehören, habe außerdem noch eine Gliederungsnummer und, wenn es sich um Prozessaufgaben handelt, gibt es auch die Möglichkeit Hyperlinks anzuhängen oder Verfeinerung zu erstellen. (Siehe Screenshot einer BPMN Aufgabe)
 
-![](https://github.com/SemTalkOnline/SemTalkOnline/blob/main/images/Properties3.png)
+![EigenschaftenDialog](https://user-images.githubusercontent.com/105418212/201147020-480429b5-8360-4b69-8d7a-11a00dfb925a.PNG)
+
+
+
 
 **General - Name**: **Object** names must consist of letters and numbers. Other characters (e.g. periods, slashes, underscores, colons, etc.) are not allowed. 
 When you name an **Object**, after dragging and dropping it onto a **Diagram**, the name you gave the Object will automatically be added to the **Properties** Name.
