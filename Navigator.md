@@ -1,0 +1,1 @@
+Das Navigatortool kann genutzt werden um durch die Prozesstrukturen zu navigieren.
