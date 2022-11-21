@@ -1,23 +1,22 @@
+Die Vokabularfunktionalität erlaubt es Prozessaufgaben konsistent und objektbasiert zu benennen.
 
-***
-In addition to the two Object naming options:
-1.  Double-click on the Object,
-2.  Right mouse click on the Object and select Properties and enter the Object name in the Task dialog, 
+Per Rechtsklick auf eine Aufgabe kann das Vokabular aus dem Kontextmenü geöffnet werden.
 
-SemTalk is also able to create structured naming conventions using the Vocabulary function found in the object's right-click menu. Almost all processes (work-steps) have names that consist of a verb and a noun. For example, the process step 'Send Invoice' is the verb 'Send' and the noun 'Invoice'. 
+![Vokabular](https://user-images.githubusercontent.com/105418212/203094456-6a63cd56-1ba6-487b-aaac-91e9ca5fb40d.PNG)
 
-[States](https://github.com/SemTalkOnline/SemTalkOnline/wiki/State) are used when naming Gateways using Vocabulary. Here the State of an Object is relavant when determining what the next step is in a workflow. SemTalk allows users to create libraries of these verbs, nouns and States so that modeling projects remain consistent; interfaces that define information flows remain consistent; and so that central repositories of terms can be created that allow modelers to import/ export/ share key data terms to and from these libraries.
+Wird mit Vokabular gearbeitet, schreibt der Modellierer nicht den Titel einer Aufgabe, eines Ereignisses oder eines Gateways einfach direkt in die Aufgabe, sondern geht strukturierter vor, indem Geschäftsobjekte, Methoden und Zustände genutzt werden, um den Titel aus mehreren Begriffen zusammenzusetzen.
+Diese einzelnen Begriffe können mehrfach verwendet werden (über das [Repository](https://github.com/SemTalkOnline/SemTalkOnline_DE/wiki/Repository) auch dateiübergreifend), damit alle Prozessmodelle auf dieselbe Begriffswelt zurückgreifen. So kann vermieden werden dass unterschiedliche Modellierer unterschiedliche Begriffe für dasselbe Objekt verwenden. Ebenso können Objekte auch zentral übersetzt werden und somit auch Mehrsprachigkeit leichter und schneller in mehrere Dateien gebracht werden (siehe [Sprache in SemTalk](https://github.com/SemTalkOnline/SemTalkOnline_DE/wiki/Sprache-in-SemTalk)). 
 
-Right-mouse click on a new Task and select Vocabulary.
+Der Vokabulardialog enthält 3 Felder:
+* Objekt: Hier wird das Geschäftsobjekt angegeben auf dem die Aufgabe durchgeführt wird, z.B. ein Antrag.
+* Methode/Zustand: Je nach Prozesselement kann eine Methode (bei einer Aufgabe) oder ein Zustand (bei Ereignissen und Gateways) angegeben werden. Dies beschreibt dann entweder was mit dem Geschäftsobjekt gemacht wird oder in welchem Zustand es sich befindet.
+* Attribut: Attribute können in die Objekt Methode/Zustand Beschreibung integriert werden. Beispielsweise kann ein Antrag das Attribut Sprache haben. Zusammen mit der Methode "festlegen" könnte das "Antrag Sprache festlegen" ergeben.
 
-![](https://github.com/SemTalkOnline/SemTalkOnline/blob/WebSite/images/Properties_Vocabulary.png)
+Unter den 3 Eingabefelder werden bereits verwendete Zusammensetzungen des ausgewählten Objekts angezeigt.
 
-A Vocabulary Window will open. Available Objects (Nouns) and Methods (Verbs) names from the associated [Repository](https://github.com/SemTalkOnline/SemTalkOnline/wiki/Repository) will be shown in pull-down menu. As you add new Object and Method names, they will be automatically added to the [Repository](https://github.com/SemTalkOnline/SemTalkOnline/wiki/Repository). 
+![VokabularDialog](https://user-images.githubusercontent.com/105418212/203107588-8fb7ec39-a8a2-4c6c-bf41-3ed3f7c5669a.PNG)
 
-![](https://github.com/SemTalkOnline/SemTalkOnline/blob/WebSite/images/Vocabulary_5.png)
+Die 3 Eingabefelder sind auch Auswahlfelder, d.h. es ist möglich neue Begriffe einzugeben aber es werden auch alle vorhandenen Begriffe in diesen Feldern angezeigt, welche zur erneuten Nutzung gewählt werden. Wird ein vorhandenes Objekt gewählt, wird die Auswahl in den Methoden/Zustands- oder Attributsfeldern bereits so gefiltert dass nur die Begriffe angezeigt werden, die bereits an anderer Stelle mit dem Objekt verknüft sind oder wo eine Verknüpfung im Repository vor konfiguriert ist. So wird im Screenshot für den Antrag nur noch eine Unterauswahl aller Methoden angezeigt.
 
-Users can also directly create names in the Repository by clicking on an blank space and choosing from the existing Objects or Methods.
-
-![](https://github.com/SemTalkOnline/SemTalkOnline/blob/WebSite/images/Repository_Assign_Method.png)
-
+![VokabularAuswahl](https://user-images.githubusercontent.com/105418212/203112280-95fcf9d3-7ca4-4c78-aedc-821733b03200.PNG)
 
