@@ -6,6 +6,7 @@ Im Menüeintrag "Extras" finden sich 2 Einträge:
 ![BenutzerMenü](https://user-images.githubusercontent.com/105418212/203302653-80ddf482-a890-40d7-9b37-ea5b1f7efa48.PNG)
 
 Die Benutzerverwaltung zeigt alle existierenden Benutzer an. Es können neue Benutzer angelegt, vorhandene gelöscht und bearbeitet werden.
+
 ![BenutzerDialog](https://user-images.githubusercontent.com/105418212/203317714-4588f440-1212-47ea-b7ff-2b0406a560e0.PNG)
 
 Wird ein Benutzer selektiert und der Bearbeiten Button geklickt, öffnete sich eine Detailansicht zu diesem Benutzeraccount. Darin kann der Name angepasst oder das Kennwort gesetzt werden. 
