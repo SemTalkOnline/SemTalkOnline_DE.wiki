@@ -15,4 +15,4 @@ Wird das Startereignis selektiert, kann mit dem Pfeil nach rechts dem Prozessflu
 
 Mit dem Pfeil nach unten springt man in eine Verfeinerung, natürlich nur wenn das aktuell selektierte Element eine besitzt. In einer Verfeinerung kann dann ebenfalls wieder der Prozessverlauf gefolgt werden. Mit dem Pfeil nach oben springt das Navigatortool wieder eine Stufe nach oben auf den übergeordneten Prozess.
 
-
+Der Button in der Mitte ließt den Namen des selektierten Elements vor.
