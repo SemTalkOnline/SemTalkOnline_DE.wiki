@@ -36,6 +36,11 @@ Es gilt zu beachten dass SemTalk Online keinen Abgleich mit den Aufgaben vornimm
 
 ![PlannerImportBPMN](https://user-images.githubusercontent.com/105418212/203808587-f1f29e87-1e6b-40da-8146-413611e48bc1.PNG)
 
+Sind bei einer Planner Aufgabe bereits Attribute wie Fälligkeitsdatum, Startdatum, Status etc. gesetzt werden diese von SemTalk automatisch mit importiert. Sobald ein Import durchgeführt wurde, wird im Eigenschaften Dialog der Aufgaben ein "Planner" Tab sichtbar, in welchem die Attribute eingesehen werden können. Durch den Aktualisieren Button im Planner Dialog können die Attributewerte auch nach Import weiter aktualisiert werden, wenn sich im Planner Board die Werte geändert haben. So kann der Prozess zum Planner Board auch immer die aktuellen Werte widerspiegeln und anzeigen.
+
+![PlannerTab](https://user-images.githubusercontent.com/105418212/203831717-c73da25f-f490-4e01-86ac-4b2cfc49d63b.PNG)
+
+
 Ein User Case für den Import könnte der Fall sein dass aus Planner Boards strukturierte und übersichtliche BPMN Prozesse abgeleitet werden sollen, um beispielsweise nach Projektabschluss den Ablauf der Aufgaben zu formalisieren.
 
 # Verlinkung nach Planner
