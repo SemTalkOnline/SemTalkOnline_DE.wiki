@@ -9,6 +9,35 @@ Leeres Planner Board:
 
 ![PlannerDialog](https://user-images.githubusercontent.com/105418212/203802875-e6685567-6a58-4c2f-9134-133e838dee48.PNG)
 
+# Export von Aufgaben
+
+Als Beispiel dient ein kleiner BPMN Prozess, dessen Aufgaben in ein Planner Board transferiert werden sollen.
+
+![PlannerProzess](https://user-images.githubusercontent.com/105418212/203805158-2f263ef8-0cb7-4324-a0c7-25ec36c1ecd7.PNG)
+
+Dazu werden erst alle Aufgaben selektiert und dann der Planner Dialog geöffnet. Dort muss nun der Export Button betätigt werden und SemTalk Online exportiert die Aufgaben in das gewählte Board (und den gewählten Bucket).
+
+![PlannerCreated](https://user-images.githubusercontent.com/105418212/203805627-346e1414-8131-45e1-8d97-7281926b8aa2.PNG)
+
+Im Planner Board in Team sieht das wie folgt aus:
+
+![PlannerTeams](https://user-images.githubusercontent.com/105418212/203805724-062911fa-d162-4b7f-855d-a0f2e36e1b6f.PNG)
+
+Auf diese Art und Weise können Planner Boards sehr schnell grundlegend befüllt werden. Detaillierte Konfigurationen wie Zuweisung von Bearbeitern, Bezeichnungen, Kommentaren oder Datumsangaben müssen dann in Planner direkt gemacht werden. Angedachter Anwendungsfall ist hier z.B. ein Szenario wo Projektteams zu ähnlichen oder gleichen Themen regelmäßig angelegt werden müssen, welche unter anderem Planner Boards beinhalten sollen. Mit SemTalk Online können alle Aufgaben als Projektprozess einmalig modelliert und dann immer wieder exportiert werden. Grundlegende Anpassungen lassen sich ebenfalls an zentraler Stelle in SemTalk Online machen.
+
+# Import von Aufgaben
+
+Gefüllte Planner Boards können nach SemTalk Online importiert werden.
+zur Demonstration wird eine leere BPMN Datei geöffnet. Die Aufgaben, die im Export Abschnitt nach Team geschrieben worden, sollen nun wieder in das neue Modell importiert werden. Dafür wird der Planner Dialog geöffnet, das Team mit Planner Board und der entsprechende Bucket ausgewählt. SemTalk Online zeigt wieder die vorhandenen Aufgaben an. Werden diese selektiert und dann der Import Button betätigt, erstellt SemTalk Online einen neuen Pool mit Swimlane auf der Zeichenfläche und positioniert die Aufgaben darin.
+
+![PlannerImport](https://user-images.githubusercontent.com/105418212/203808305-047bf7f1-bd29-437e-9110-0b3b58b3da23.PNG)
+
+Es gilt zu beachten dass SemTalk Online keinen Abgleich mit den Aufgaben vornimmt, die evtl. bereits auf dem Zeichenblatt vorhanden sind. Auch werden keine vorhanden Swimlanes genutzt. Der vorhandene Prozess wird daher nicht verändert, sondern nur um einen weiteren Pool mitsamt den Aufgaben ergänzt.
+
+![PlannerImportBPMN](https://user-images.githubusercontent.com/105418212/203808587-f1f29e87-1e6b-40da-8146-413611e48bc1.PNG)
+
+
+
 
 
 
