@@ -36,6 +36,18 @@ Es gilt zu beachten dass SemTalk Online keinen Abgleich mit den Aufgaben vornimm
 
 ![PlannerImportBPMN](https://user-images.githubusercontent.com/105418212/203808587-f1f29e87-1e6b-40da-8146-413611e48bc1.PNG)
 
+Ein User Case für den Import könnte der Fall sein dass aus Planner Boards strukturierte und übersichtliche BPMN Prozesse abgeleitet werden sollen, um beispielsweise nach Projektabschluss den Ablauf der Aufgaben zu formalisieren.
+
+# Verlinkung nach Planner
+
+Wenn Aufgaben in einem Planner Board vorhanden sind, kann Semtalk Online einen direkten Link dorthin in einem neuen Tab öffnen. Dafür muss eine Aufgabe selektiert sein und und der Planner Button betätigt werden.
+
+![PlannerGoTo](https://user-images.githubusercontent.com/105418212/203809676-2257d87a-50f9-45b7-9eea-28a186b8ca2f.PNG)
+
+SemTalk Online öffnet daraufhin die gewählte Aufgabe in der Planner Applikation wo der Benutzer schnell detailliertere Konfiguration vornehmen kann.
+
+![PlannerGoToPlanner](https://user-images.githubusercontent.com/105418212/203810248-7446a98e-d868-4a3a-8a55-d84124ad9c6d.PNG)
+
 
 
 
