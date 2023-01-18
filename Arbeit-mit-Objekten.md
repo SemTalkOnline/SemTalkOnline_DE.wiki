@@ -1,5 +1,5 @@
 SemTalk Online setzt auf ein objektorientiertes Modellierungskonzept, d.h. viele der Modellelemente werden als Objekt angelegt und können an verschiedensten Stellen mehrfach verwendet aber auch zentral bearbeitet werden.
-Das hat viele Vorteile. Denn alle Eigenschaften die ein Objekt erhält sind bei allen verwendeten Instanzen des Objektes zu finden. Dies können Kommentare sein, Attribute oder Übersetzungen. Auch lässt es sich durch das objektbasierte Konzert verhindern, dass gleiche Dinge mit unterschiedlichen Namen modelliert werden, da alle Modellierer auf bereits existierendes zurückgreifen können. 
+Das hat viele Vorteile. Denn alle Eigenschaften, die ein Objekt erhält, sind bei allen verwendeten Instanzen des Objektes zu finden. Dies können Kommentare sein, Attribute oder Übersetzungen. Auch lässt es sich durch das objektbasierte Konzept verhindern, dass gleiche Dinge mit unterschiedlichen Namen modelliert werden, da alle Modellierer auf bereits existierendes zurückgreifen können. 
 
 Zu diesen objekt-basierten Elementen gehören u.a.:
 
