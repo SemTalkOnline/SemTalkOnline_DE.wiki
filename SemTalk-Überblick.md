@@ -1,4 +1,4 @@
-<object data="[Drawing1.svg](http://localhost/Drawing1.svg)" type="image/svg+xml"></object>
+<object data="http://localhost/Drawing1.svg" type="image/svg+xml"></object>
 
 
 # SemTalk Online - Kurzeinführung
