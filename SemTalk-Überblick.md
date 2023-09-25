@@ -1,5 +1,5 @@
+<object data="[Drawing1.svg](http://localhost/Drawing1.svg)" type="image/svg+xml"></object>
 
-  <img src="http://localhost/Drawing1.svg" width="600">
 
 # SemTalk Online - Kurzeinführung
 Stand: April 2022
