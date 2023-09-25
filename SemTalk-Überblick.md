@@ -1,3 +1,4 @@
+![](http://localhost/Drawing1.svg)
 # SemTalk Online - Kurzeinführung
 Stand: April 2022
 
