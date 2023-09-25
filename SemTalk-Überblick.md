@@ -1,6 +1,3 @@
-<object data="http://localhost/Drawing1.svg" type="image/svg+xml"></object>
-
-
 # SemTalk Online - Kurzeinführung
 Stand: April 2022
 
