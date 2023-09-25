@@ -14,7 +14,7 @@ Das Hauptmenü besteht aus mehreren Einträgen, die alle jeweils weitere Unterpu
 
 * **Diagramm**: Hier können diagrammbezogene Aktionen durchgeführt werden  (Neu, Löschen, Eigenschaften etc.)
 
-* **Explorer**: Enthält Einträge die es dem Benutzer erlauben die Inhalte der Modelldatei zu erkunden, die nicht auf den ersten Blick auf dem Zeichenblatt sichtbar sind. Dabei handelt es sich hauptsächlich um das Metamodell der jeweiligen Notation und die dazugehörigen Modellierungsobjekte, die der Modellierer angelegt hat. Di Einträge dieses Menüpunktes sind hauptsächlich für Benutzer mit Administratorrolle sichtbar. Siehe [Wiki Seite: Explorer](https://github.com/SemTalkOnline/SemTalkOnline_DE/wiki/Explorer)
+* **Explorer**: Enthält Einträge die es dem Benutzer erlauben die Inhalte der Modelldatei zu erkunden, die nicht auf den ersten Blick auf dem Zeichenblatt sichtbar sind. Dabei handelt es sich hauptsächlich um das Metamodell der jeweiligen Notation und die dazugehörigen Modellierungsobjekte, die der Modellierer angelegt hat. Die Einträge dieses Menüpunktes sind hauptsächlich für Benutzer mit Administratorrolle sichtbar. Siehe [Wiki Seite: Explorer](https://github.com/SemTalkOnline/SemTalkOnline_DE/wiki/Explorer)
 
 * **Extras**: Hier sind verschiedenste Funktionalitäten zu finden, z.B. Kopf- und Fußzeileneinstellungen, Auswertungstools, Menüeditor, ChatGPT Werkzeug, Benutzerverwaltung für Administratoren
 
