@@ -1,6 +1,6 @@
 Das Hauptmenü besteht aus mehreren Einträgen, die alle jeweils weitere Unterpunkt haben, und befindet sich immer am oberen Rand von SemTalk Online. Alle relevanten Funktionalitäten von SemTalk Online sind über dieses Hauptmenü erreichbar. Auf dieser Wiki Seite wird das Standardmenü für einen Benutzer mit Administratorrolle gezeigt und beschrieben. Es Menü kann jedoch für bestimmte Anforderungen spezifisch angepasst werden und kann sich daher je nach Modellierungsnotation oder Auslieferungsversion unterscheiden.
 
-![Hauptmenü](https://user-images.githubusercontent.com/105418212/196998835-350f4b9e-74f2-4403-9ef3-1e09ccc5d944.PNG)
+![Hauptmenü](https://github.com/SemTalkOnline/SemTalkOnline_DE/assets/105418212/d450bddc-ad49-4609-b63c-fc3d1d165468)
 
 * **Datei**: Fasst alle Funktionalitäten rund um Modelldateien zusammen. Siehe [Wiki Seite: Dateimenü](https://github.com/SemTalkOnline/SemTalkOnline_DE/wiki/File-Menu)
 
