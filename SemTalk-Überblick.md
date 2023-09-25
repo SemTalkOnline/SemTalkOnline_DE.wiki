@@ -1,6 +1,6 @@
-<picture>
+
   <img src="http://localhost/Drawing1.svg" width="600">
-</picture>
+
 # SemTalk Online - Kurzeinführung
 Stand: April 2022
 
