@@ -2,6 +2,8 @@ Das Hauptmenü besteht aus mehreren Einträgen, die alle jeweils weitere Unterpu
 
 ![Hauptmenü](https://github.com/SemTalkOnline/SemTalkOnline_DE/assets/105418212/d450bddc-ad49-4609-b63c-fc3d1d165468)
 
+### Allgemeines Menü (linksausgerichtet):
+
 * **Datei**: Fasst alle Funktionalitäten rund um Modelldateien zusammen. Siehe [Wiki Seite: Dateimenü](https://github.com/SemTalkOnline/SemTalkOnline_DE/wiki/File-Menu)
 
 * **Ansicht**: Enthält verschiedene Tools und Funktionalitäten um Modellinhalte zu konsumieren oder deren Aussehen zu bearbeiten. Siehe [Wiki Seite: Ansicht](https://github.com/SemTalkOnline/SemTalkOnline_DE/wiki/View)
@@ -14,8 +16,14 @@ Das Hauptmenü besteht aus mehreren Einträgen, die alle jeweils weitere Unterpu
 
 * **Explorer**: Enthält Einträge die es dem Benutzer erlauben die Inhalte der Modelldatei zu erkunden, die nicht auf den ersten Blick auf dem Zeichenblatt sichtbar sind. Dabei handelt es sich hauptsächlich um das Metamodell der jeweiligen Notation und die dazugehörigen Modellierungsobjekte, die der Modellierer angelegt hat. Di Einträge dieses Menüpunktes sind hauptsächlich für Benutzer mit Administratorrolle sichtbar. Siehe [Wiki Seite: Explorer](https://github.com/SemTalkOnline/SemTalkOnline_DE/wiki/Explorer)
 
-* **Extras**: Hier sind verschiedenste Funktionalitäten zu finden, z.B. Login/Logout, Benutzerverwaltung für Administratoren
+* **Extras**: Hier sind verschiedenste Funktionalitäten zu finden, z.B. Kopf- und Fußzeileneinstellungen, Auswertungstools, Menüeditor, ChatGPT Werkzeug, Benutzerverwaltung für Administratoren
 
 * **Sprache**: Hier wird die Modellsprache umgestellt. Siehe [Wiki Seite: Sprache](https://github.com/SemTalkOnline/SemTalkOnline_DE/wiki/Language)
 
+### Account und Optionen (rechtsausgerichtet):
+
+* **Benutzermenü**: Hier kann der eigene Account eingesehen, sowie die An- und Abmeldung für SemTalk Online oder Microsoft 365 durchgeführt werden.
+
 * **Semtalk Optionen**: Das Zahnrad recht oben am Rand öffnet ein allgemeines Optionsmenü, worin sich verschiedenste Einstellungen zum Verhalten und Aussehen von SemTalk Online ändern lassen. Siehe [Wiki Seite: SemTalk Optionen](https://github.com/SemTalkOnline/SemTalkOnline_DE/wiki/SemTalk-Optionen)
+
+* **Hilfe**: Verlinkung auf das allgemeine Hilfe Wiki von SemTalkOnline.
