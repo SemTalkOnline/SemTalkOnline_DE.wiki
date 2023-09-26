@@ -1,6 +1,6 @@
 **Menüeintrag Datei**: Im Dateimenü befinden sich alle Einträge, die zu den grundlegenden Aktionen mit einer Modelldatei gehören.
 
-![Dateimenü](https://user-images.githubusercontent.com/105418212/196989768-91782594-98ec-4765-a0e0-ace1e2bd7c70.PNG)
+![Dateimenü](https://github.com/SemTalkOnline/SemTalkOnline_DE/assets/105418212/7f92d6f5-edc1-4d67-b5c1-e5bf041a79de)
 
 * **Neu**: Neue Dateien anlegen. Detailliertere Informationen sind hier zu finden: [Wiki Seite: Datei Neu](https://github.com/SemTalkOnline/SemTalkOnline_DE/wiki/File-New)
 
