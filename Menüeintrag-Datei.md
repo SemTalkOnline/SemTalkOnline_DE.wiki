@@ -15,6 +15,8 @@
 
 * **Import**: SemTalk Online bietet verschiedenste Möglichkeiten zum Importieren von Modelldateien. Detailliertere Informationen sind hier zu finden: [Wiki Seite: Datei Öffnen](https://github.com/SemTalkOnline/SemTalkOnline_DE/wiki/Importieren)
 
+* **Portal**: Für Administratoren und Publikatoren steht die Funktionalität zum Veröffentlichen der Modelle in einem Prozessportal zur Verfügung. Wenn es aktiviert ist lässt sich auch ein mehrstufiger Publikationsprozess mittels einer Veröffentlichungsdatenbank abbilden. [Wiki Seite: Modelle veröffentlichen](https://github.com/SemTalkOnline/SemTalkOnline_DE/wiki/Modelle-veröffentlichen)
+
 * **Export**: SemTalk Online bietet verschiedenste Möglichkeiten zum Exportieren von Modelldateien. Detailliertere Informationen sind hier zu finden: [Wiki Seite: Datei Öffnen](https://github.com/SemTalkOnline/SemTalkOnline_DE/wiki/Exportieren)
 
 * **Auschecken / Einchecken**:  Benutzer können geöffnete Dateien auschecken und somit für die Bearbeitung durch andere Benutzer sperren. Um die Datei wieder freizugeben muss diese wieder eingecheckt werden. Im Datei Öffnen Dialog sind ausgecheckte  Dateien mit einem roten Icon versehen und eingecheckt mit einem grünen.
