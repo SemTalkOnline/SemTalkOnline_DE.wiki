@@ -11,9 +11,11 @@
 
 * **Löschen**: Öffnet ein Menü zum Löschen von Modelldateien. 
 
+* **Versionskontrolle**: SemTalk Online speichert mindestens 5 (je nach Konfiguration auch mehr) alte Versionen der Modelldateien. Immer wenn eine Datei gespeichert wird, wird die alte Version in der Versionskontrolle hinterlegt. Somit können  alte Versionen schnell wiederhergestellt werden. [Wiki Seite: Versionskontrolle](https://github.com/SemTalkOnline/SemTalkOnline_DE/wiki/Versionskontrolle)
+
 * **Import**: SemTalk Online bietet verschiedenste Möglichkeiten zum Importieren von Modelldateien. Detailliertere Informationen sind hier zu finden: [Wiki Seite: Datei Öffnen](https://github.com/SemTalkOnline/SemTalkOnline_DE/wiki/Importieren)
 
-* * **Export**: SemTalk Online bietet verschiedenste Möglichkeiten zum Exportieren von Modelldateien. Detailliertere Informationen sind hier zu finden: [Wiki Seite: Datei Öffnen](https://github.com/SemTalkOnline/SemTalkOnline_DE/wiki/Exportieren)
+* **Export**: SemTalk Online bietet verschiedenste Möglichkeiten zum Exportieren von Modelldateien. Detailliertere Informationen sind hier zu finden: [Wiki Seite: Datei Öffnen](https://github.com/SemTalkOnline/SemTalkOnline_DE/wiki/Exportieren)
 
 * **Auschecken / Einchecken**:  Benutzer können geöffnete Dateien auschecken und somit für die Bearbeitung durch andere Benutzer sperren. Um die Datei wieder freizugeben muss diese wieder eingecheckt werden. Im Datei Öffnen Dialog sind ausgecheckte  Dateien mit einem roten Icon versehen und eingecheckt mit einem grünen.
 
