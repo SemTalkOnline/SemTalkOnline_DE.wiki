@@ -1,9 +1,8 @@
 # SemTalk Online - Kurzeinführung
-Stand: April 2022
 
 ## Allgemeine Informationen
 
-SemTalk online ist die browser-basierte Variante des Modellierungswerkzeugs SemTalk. Im Gegensatz zum Visio-basierten SemTalk Editor stellen wir Ihnen hier eine Modellierungsanwendung zur Verfügung, mit der Sie auf einem modernen Technologie-Stack Ihre Modelle von Geschäftsprozessen, Wissensmodelle und andere komplexe Strukturen grafisch bearbeiten und verwalten können. Modelle, die mit SemTalk online erstellt wurden, zeichnen sich durch verschiedene Verwendungsmöglichkeiten aus: angefangen von der Präsentation in unserem Portal SemTalk Services über die Kompatibilität und Austauschmöglichkeit mit anderen Werkzeugen bis hin zur Integration in die Plattform Microsoft Office 365 mit ihren Komponenten Microsoft SharePoint und Microsoft Teams. Hier ergeben sich vielfältige Anwendungsmöglichkeiten im Kontext Automatisierung und Wissensmanagement. Gerne tauschen wir uns mit Ihnen zu diesen Themen aus und besprechen mögliche Einsatzszenarien im Rahmen Ihrer Digitalisierungsprojekte. Sprechen Sie uns an unter sales@semtalk.com .
+SemTalk Online ist die browser-basierte Variante des Modellierungswerkzeugs SemTalk. Im Gegensatz zum Visio-basierten SemTalk Editor stellen wir Ihnen hier eine Modellierungsanwendung zur Verfügung, mit der Sie auf einem modernen Technologie-Stack Ihre Modelle von Geschäftsprozessen, Wissensmodelle und andere komplexe Strukturen grafisch bearbeiten und verwalten können. Modelle, die mit SemTalk Online erstellt wurden, zeichnen sich durch verschiedene Verwendungsmöglichkeiten aus: angefangen von der Präsentation in unserem SemTalk Portal über die Kompatibilität und Austauschmöglichkeit mit anderen Werkzeugen bis hin zur Integration in die Plattform Microsoft Office 365 mit ihren Komponenten Microsoft SharePoint und Microsoft Teams. Hier ergeben sich vielfältige Anwendungsmöglichkeiten im Kontext Automatisierung und Wissensmanagement. Gerne tauschen wir uns mit Ihnen zu diesen Themen aus und besprechen mögliche Einsatzszenarien im Rahmen Ihrer Digitalisierungsprojekte. Sprechen Sie uns an unter sales@semtalk.com .
 
 ## Login/Registrierung
 <picture>
@@ -41,9 +40,9 @@ SemTalk online ist die browser-basierte Variante des Modellierungswerkzeugs SemT
   <img src="https://raw.githubusercontent.com/SemTalkOnline/SemTalkOnline_DE/main/images/Bild3.png" width="600">
 </picture>
 
-- Mit dem Login in der Rolle "Leser" können Modelle auch für andere im "Nur-Lese-Modus" zur Verfügung gestellt werden.
+- Mit dem Login in der Rolle "Leser" können Modelle auch für andere Anwender im "Nur-Lese-Modus" zur Verfügung gestellt werden.
 - Ansicht von Modellen und Eigenschaften von Objekten
-- Export als Word, HTML, PNG und JPG
+- Export als Word, HTML, PNG oder JPG Datei
 - Für mehr Funktionalitäten im Rahmen der Präsentation von Modellen bieten wir zusätzlich die SemTalk Services als Portal-Oberfläche an. Gerne diskutieren wir Ihre möglichen Einsatzszenarien. Kontaktieren Sie uns unter sales@semtalk.com
 
 <hr>
@@ -55,7 +54,7 @@ SemTalk online ist die browser-basierte Variante des Modellierungswerkzeugs SemT
 </picture>
 
 - File = Modelle öffnen oder exportieren
-- Open = Modelle können von der Festplatte oder aus der Datenbank geöffnet werden. Standardmäßig werden Modelle aus der Datenbank angezeigt. 
+- Open = Modelle können von der lokalen Festplatte oder aus der Datenbank geöffnet werden. Standardmäßig werden Modelle aus der Datenbank angezeigt. 
   - Modellauswahl mit Statusinformationen (Änderungsdatum, Wer, aktuell im Edit-Modus)
 
 - Export: Word, HTML, PNG, JPG, Image File (SVG)
@@ -91,7 +90,7 @@ SemTalk online ist die browser-basierte Variante des Modellierungswerkzeugs SemT
   - Weiterführende Navigation über den Pfeil neben dem Button
 
 - Explorer 
-  - Diagrams = Darstellung des Navigationsbaums des Modells, Anzeige aller Diagramme innerhalb des Modells incl. Navigationsmöglichkeit
+  - Diagrams = Darstellung des Navigationsbaums des Modells, Anzeige aller Diagramme innerhalb des Modells inkl. Navigationsmöglichkeit
   - Objects = Darstellung der Modellinhalte, welche Objektarten sind im Modell enthalten und Anzeige der Eigenschaften zu den Objekten bzw. der Position im Modell
 
 - Tools = Modellinformationen, SemTalk Optionen (Darstellung, Sprache, Login zu externen Systemen)
@@ -108,7 +107,7 @@ SemTalk online ist die browser-basierte Variante des Modellierungswerkzeugs SemT
   <img src="https://raw.githubusercontent.com/SemTalkOnline/SemTalkOnline_DE/main/images/Bild10.png" width="600">
 </picture>
 
-- Unter dem “Pan & Zoom” Fenster, Objektvorlage (Stencil), diese können mit Hilfe von Drag & Drop aufs Zeichenblatt gezogen werden.
+- Unter dem “Pan & Zoom” Fenster, Objektvorlage (Stencil/Schablone), diese können mit Hilfe von Drag & Drop aufs Zeichenblatt gezogen werden.
 - Objektausrichtung, Layout und Modellierungsfunktionen können über das neue Menü-Band oder über die weiteren Funktionen im Menü-Band angepasst werden.
 
 <hr>
@@ -120,12 +119,12 @@ SemTalk online ist die browser-basierte Variante des Modellierungswerkzeugs SemT
 </picture>
 
 - New = Neues Modell auf Basis eines Standard-Templates
-- Open = Bestehende Modell öffnen, analog zum Viewer
+- Open = Bestehendes Modell öffnen, analog zum Viewer
 - Save = Speichert ein Modell
 - SaveAs = Modell kann neu gespeichert werden, analog zu Office
 - Import = Import bestimmter Formate z.B. SemTalk Editor, BPMN etc.
 - Export = Export in bestimmte Formate und Funktionen aus dem Viewer
-- Check Out und Check In = Modell für andere Benutzer sperren.
+- Check Out und Check In = Modell für andere Benutzer sperren und wieder freigeben.
 
 <hr>
 
@@ -135,10 +134,10 @@ SemTalk online ist die browser-basierte Variante des Modellierungswerkzeugs SemT
   <img src="https://raw.githubusercontent.com/SemTalkOnline/SemTalkOnline_DE/main/images/Bild12.png" width="600">
 </picture>
 
-- Durch Doppelklick auf ein Objekt kann ein Name schnell verändert warden, alternativ über die Objekteigenschaften
-- Objekteigenschaften können über das Kontext Menü (Rechtsklick) angepasst werden. Z.B. Attachments, Kommentare, Bearbeiter und weitere Attribute.
+- Durch Doppelklick auf ein Objekt kann ein Name schnell verändert werden, alternativ über die Objekteigenschaften
+- Objekteigenschaften können über das Kontext Menü (Rechtsklick) angepasst werden. z.B. Attachments, Kommentare, Bearbeiter und weitere Attribute.
   - Alternativ über “Object” im Menü-Band
-- Kannten können durch gedrücke-linke Maustaste von der Mitte des Objektes aus auf weitere Objekte gezogen werden.
+- Kanten können durch gedrückte-Linke Maustaste von der Mitte des Objektes aus auf weitere Objekte gezogen werden.
 
 <hr>
 
@@ -153,7 +152,7 @@ SemTalk online ist die browser-basierte Variante des Modellierungswerkzeugs SemT
 
 <hr>
 
-Weitere Funktionen können Sie über das Menü-Band entsprechend aufgerufen und Objekte angepasst werden. 
+Weitere Funktionen können Sie über das Menü-Band entsprechend aufrufen und somit Objekte angepassen. 
 Hierzu empfehlen wir Ihnen eine Schulung oder Einführungsveranstaltung.
 
 <hr>
