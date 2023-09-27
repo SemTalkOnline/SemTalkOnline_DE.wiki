@@ -1,0 +1,1 @@
+SemTalk Online erlaubt das individuelle Gestalten von Kopf- und Fußzeilen für die Modellseiten.
