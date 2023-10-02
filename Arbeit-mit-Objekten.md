@@ -21,17 +21,17 @@ Beispielhaft wird das Thema Objektbenennung mit einem BPMN System nachfolgend ge
 Ein System wird auf das Zeichenblatt gezogen. Es ist daraufhin möglich, einen Doppelklick auf das System zu machen und diesem einen Namen zu geben, z.B. Datenbank1.
 
 ![objekt1](https://user-images.githubusercontent.com/85345351/198288458-0eaff2e7-e10c-4895-8588-667d84b9479a.PNG)
-SemTalk Online benennt nicht nur das Systemshape in Datenbank1, sondern legt auch im Hintergrund ein System-Objekt namens Datenbank1 an, welches an anderer Stelle in der Modelldatei wiederverwendet werden kann.
+SemTalk Online benennt nicht nur das Systemshape in "Datenbank1", sondern legt auch im Hintergrund ein System-Objekt namens "Datenbank1" an, welches an anderer Stelle in der Modelldatei wiederverwendet werden kann.
 
-Um das Objekt erneut verwenden zu können, wird ein weiteres Systemshape auf das Zeichenblatt geschoben. Nun gibt es 2 Möglichkeiten Datenbank1 erneut zu verwenden. 
-1. Das neue Shape wird ebenfalls über die Doppelklick-Methode benannt. Semtalk erkennt automatisch, dass Datenbank1 bereits existiert und nutzt das bestehende Objekt auch für das neue Shape.
-2. _(Empfohlen)_ Der Auswahldialog wird verwendet. Dafür wird rechts auf das Systemshape geklickt, um im Kontextmenü "Auswählen" zu verwenden. Es öffnet sich ein Dialog, welcher alle bereits existierenden System-Objekte enthält. Der Benutzer kann durch diese Objekte scrollen und durch Anklicken das benötigte Objekt aussuchen, oder in der Eingabebox einen Namen eingeben. Existiert dieser noch nicht, wird er als Objekt neu angelegt. Falls er schon vorhanden ist, wie beim Beispiel Datenbank1, macht SemTalk Online automatisch Vorschläge, die zur Eingabe passen. Der Benutzer kann also "Datenbank" eingeben und bekommt "Datenbank1" vorgeschlagen. Mit der Enter-Taste lässt sich der Vorschlag übernehmen, so dass das Systemshape nun ebenfalls den Namen "Datenbank1" besitzt.
+Um das Objekt erneut verwenden zu können, wird ein weiteres Systemshape auf das Zeichenblatt geschoben. Nun gibt es zwei Möglichkeiten, "Datenbank1" erneut zu verwenden. 
+1. Das neue Shape wird ebenfalls über die Doppelklick-Methode benannt. Semtalk erkennt automatisch, dass "Datenbank1" bereits existiert, und nutzt das bestehende Objekt auch für das neue Shape.
+2. _(Empfohlen)_ Der Auswahldialog wird verwendet. Dafür wird rechts auf das Systemshape geklickt, um im Kontextmenü "Auswählen" zu verwenden. Es öffnet sich ein Dialog, welcher alle bereits existierenden System-Objekte enthält. Der Benutzer kann durch diese Objekte scrollen und durch Anklicken das benötigte Objekt aussuchen, oder in der Eingabebox einen Namen eingeben. Existiert dieser noch nicht, wird er als Objekt neu angelegt. Falls er schon vorhanden ist, wie beim Beispiel "Datenbank1", macht SemTalk Online automatisch Vorschläge, die zur Eingabe passen. Der Benutzer kann also "Datenbank" eingeben und bekommt "Datenbank1" vorgeschlagen. Mit der Enter-Taste lässt sich der Vorschlag übernehmen, so dass das Systemshape nun ebenfalls den Namen "Datenbank1" besitzt.
 
 Der Auswahldialog existiert für alle Modellelemente in SemTalk, die objektbasiert verwendet werden können, so also auch für alle weiter oben genannten Elemente. 
 
 ![objekt2](https://user-images.githubusercontent.com/85345351/198292906-d2755190-a354-4677-a186-dca9badf957c.PNG)
 
-Es gibt nun zweimal die Datenbank1 auf dem Zeichenblatt. Wenn sich herausstellt, dass die Benennung nicht korrekt ist, weil es sich bei der verwendeten Datenbank eigentlich um Datenbank3 handelt, vlt. weil die IT Abteilung die Datenbank umbenannt hat, lassen sich beide Shapes in einem Schritt umbenennen. Dafür muss ein Shape rechts angeklickt und aus dem Kontextmenü "Eigenschaften" geöffnet werden. Dort kann der Name abgeändert werden. Dieser wird dann für beide Instanzen des Datenbank1 Objektes übernommen und das Objekt "Datenbank1" heißt nun "Datenbank3".
+Es gibt nun zweimal die Datenbank1 auf dem Zeichenblatt. Wenn sich herausstellt, dass die Benennung nicht korrekt ist, weil es sich bei der verwendeten Datenbank eigentlich um Datenbank3 handelt, vlt. weil die IT Abteilung die Datenbank umbenannt hat, lassen sich beide Shapes in einem Schritt umbenennen. Dafür muss ein Shape rechts angeklickt und aus dem Kontextmenü "Eigenschaften" geöffnet werden. Dort kann der Name abgeändert werden. Dieser wird dann für beide Instanzen des Objektes "Datenbank1" übernommen, so dass das Objekt "Datenbank1" nun "Datenbank3" heißt.
 
 ![Objekt3](https://user-images.githubusercontent.com/85345351/198295130-ca3caa98-cc67-43ad-98be-93bda1b46455.PNG)
 
@@ -46,7 +46,7 @@ Wenn das Objekt aus der Modelldatei entfernt werden soll, kann ein Shape, welche
 
 ![Objekt6](https://user-images.githubusercontent.com/85345351/198297607-039765d6-d3ac-4742-a55a-70a507012d91.PNG)
 
-Gibt es Objekte, die nicht auf einem Zeichenblatt zu finden sind, kann der Menüpunkt "Explorer" --> "Objekte" genutzt werden. Dieser ist jedoch nur für Benutzer mit Administrationsrolle zugänglich. Dort lassen sich alle Objekte des Modells mittels einer Baumstruktur einsehen. Systeme sind beispielsweise unter Teilnehmer zu finden. Wird Teilnehmer-->Systeme aufgeklappt werden alle System-Objekte angezeigt und können über das 3-Punkte Menü gelöscht werden.
+Gibt es Objekte, die nicht auf einem Zeichenblatt zu finden sind, kann der Menüpunkt "Explorer" --> "Objekte" genutzt werden. Dieser ist jedoch nur für Benutzer mit Administrationsrolle zugänglich. Dort lassen sich alle Objekte des Modells mittels einer Baumstruktur einsehen. Systeme sind beispielsweise unter Teilnehmer zu finden. Wird Teilnehmer-->Systeme aufgeklappt, werden alle System-Objekte angezeigt und können über das 3-Punkte Menü gelöscht werden.
 
 ![Objekt7](https://user-images.githubusercontent.com/85345351/198297855-6de1273a-6f83-4b85-ab34-3a9b7bb9a77f.PNG)
 
