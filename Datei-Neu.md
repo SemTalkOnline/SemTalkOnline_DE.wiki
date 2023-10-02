@@ -1,6 +1,6 @@
 Neue Modelldateien können über den Menüeintrag "Datei" --> "Neu" erstellt werden.
 
-Geöffnete Modelle sollten gespeichert werden bevor ein Neues erstellt wird, um Datenverlust zu vermeiden.
+Geöffnete Modelle sollten gespeichert werden, bevor ein neues Modell erstellt wird, um Datenverlust zu vermeiden.
 
 ![DateiNeu](https://user-images.githubusercontent.com/105418212/194067614-3091690c-ec48-433b-9021-9aa4ed090c62.PNG)
 
