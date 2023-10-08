@@ -4,9 +4,9 @@ Das Hauptmenü besteht aus mehreren Einträgen, die alle jeweils weitere Unterpu
 
 ### Allgemeines Menü (linksausgerichtet, grüner Kasten):
 
-* **Datei**: Fasst alle Funktionalitäten rund um Modelldateien zusammen. Siehe [Wiki Seite: Dateimenü](https://github.com/SemTalkOnline/SemTalkOnline_DE/wiki/File-Menu)
+* **Datei**: Fasst alle Funktionalitäten rund um Modelldateien zusammen. Siehe [Wiki Seite: Menüeintrag Datei](https://github.com/SemTalkOnline/SemTalkOnline_DE/wiki/File-Menu)
 
-* **Start**: Enthält verschiedene Tools und Funktionalitäten um Modellinhalte zu konsumieren oder deren Aussehen zu bearbeiten. Siehe [Wiki Seite: Ansicht](https://github.com/SemTalkOnline/SemTalkOnline_DE/wiki/View)
+* **Start**: Enthält verschiedene Tools und Funktionalitäten um Modellinhalte zu konsumieren oder deren Aussehen zu bearbeiten. Siehe [Wiki Seite: Menüeintrag Start](https://github.com/SemTalkOnline/SemTalkOnline_DE/wiki/View)
 
 * **Symbol**: Enthält Möglichkeiten zur graphischen Bearbeitung eines oder mehrerer selektierter Shapes (Gruppierung, Formatierung etc.) Siehe [Wiki Seite: Menüeintrag Symbol](https://github.com/SemTalkOnline/SemTalkOnline_DE/wiki/Men%C3%BCeintrag-Symbol)
 
