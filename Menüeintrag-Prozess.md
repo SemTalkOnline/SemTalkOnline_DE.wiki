@@ -2,22 +2,23 @@
 ![ProzessMenü](https://user-images.githubusercontent.com/105418212/197216721-eb36119f-fef8-40df-8d50-fb3ddffa6553.PNG)
 
 
-Der Prozess Menüeintrag erlaubt grundsätzliche Arbeiten am Prozess durchzuführen.
+Der Menüeintrag "Prozess" erlaubt es dem Anwender, grundsätzliche Arbeiten am Prozess durchzuführen.
 
-* **Vokabular**: Verwendung der Vokabular Funktionalität. Nachzulesen hier: [Wiki Seite: Vokabular](https://github.com/SemTalkOnline/SemTalkOnline_DE/wiki/Vocabulary)
+* **Vokabular**: Verwendung der Vokabular-Funktionalität. Nachzulesen hier: [Wiki Seite: Vokabular](https://github.com/SemTalkOnline/SemTalkOnline_DE/wiki/Vocabulary)
   
-* **Uncompose**: Besteht ein Objekt aus Vokabularobjekten lässt sich dies mit Uncompose rückgängig machen.
+* **Uncompose**: Ist eine Aufgabe (engl. Task) im Prozess mit Hilfe des Vokabulars beschrieben, lässt sich dies mit "Uncompose" rückgängig machen.
  
-* **Übersetzen**: Das Übersetzen Tool kann hier geöffnet werden. Siehe für weitere Informationen [Wiki Seite: Übersetzen](https://github.com/SemTalkOnline/SemTalkOnline_DE/wiki/%C3%9Cbersetzen)
+* **Übersetzen**: Das Übersetzen-Tool kann hier geöffnet werden. Siehe für weitere Informationen [Wiki Seite: Übersetzen](https://github.com/SemTalkOnline/SemTalkOnline_DE/wiki/%C3%9Cbersetzen)
 
-* **Planner**: Hier gibt es die Möglichkeit eine Verbindung zu Microsoft Planner herzustellen. Dafür muss sich jedoch mit einem bestehenden Microsoft Account welcher eine Planner Lizenz besitzt angemeldet werden. Siehe [Wiki Seite: Microsoft Planner](https://github.com/SemTalkOnline/SemTalkOnline_DE/wiki/Planner)
+* **Planner**: Hier gibt es die Möglichkeit, eine Verbindung zu Microsoft Planner herzustellen. Dafür muss sich jedoch mit einem bestehenden 
+Microsoft-Account, welcher eine Planner-Lizenz besitzt, angemeldet werden. Siehe [Wiki Seite: Microsoft Planner](https://github.com/SemTalkOnline/SemTalkOnline_DE/wiki/Planner)
 
-* **Quick Edit**: Quick Edit öffnet eine Prozesstabelle, in der sehr schnell grundlegende Modellstrukturen textuell eingegeben und am Ende in ein graphisches Modell umgewandelt werden können. Dies kann sehr hilfreich sein wenn viele Prozessschritte schnell mit einem Mal angelegt werden sollen.
+* **Quick Edit**: "Quick Edit" öffnet eine Prozesstabelle, in der sehr schnell grundlegende Modellstrukturen textuell eingegeben und am Ende in ein graphisches Modell umgewandelt werden können. Dies kann sehr hilfreich sein, wenn viele Prozessschritte schnell mit einem Mal angelegt werden sollen.
 
-* **Verfeinerung und Verfeinerung Trennen**: Für selektierte Objekte kann verfeinert werden, in die Verfeinerung gesprungen werden und die Verfeinerung wieder entfernt werden. Zum Thema Verfeinerung gibt es hier detaillierte Informationen: [Wiki Seite: Verfeinerungen](https://github.com/SemTalkOnline/SemTalkOnline_DE/wiki/Refine)
+* **Verfeinerung und Verfeinerung Trennen**: Ein selektiertes Objekt kann verfeinert werden, oder man kann eine bestehende Verfeinerung aufrufen und diese dann wieder entfernen. Zum Thema "Verfeinerung" gibt es hier detaillierte Informationen: [Wiki Seite: Verfeinerungen](https://github.com/SemTalkOnline/SemTalkOnline_DE/wiki/Refine)
 
-* **Swimlane**: Swimlanes sind Elemente aus der BPMN Notation, die Prozessteilnehmer symbolisieren. Über das Menü können Swimlanes erzeugt werden.
+* **Swimlane**: Swimlanes sind Elemente aus der BPMN-Notation, die Prozessteilnehmer darstellen. Über das Menü können Swimlanes erzeugt werden.
 
-* **Indizierung**: SemTalk vergibt Prozessobjekten automatisch Gliederungsnummern, die sich durch die Modellierungsreihenfolge ergeben. Mit der Indizierungsfunktionalität kann eine Neuindizierung vorgenommen werden, falls die Gliederungsnummern im Laufe der Modellierung nicht mehr in der richtigen Reihenfolge sind.
+* **Indizierung**: SemTalkOnline vergibt Prozessobjekten automatisch Gliederungsnummern, die sich durch die Modellierungsreihenfolge ergeben. Mit der Indizierungsfunktionalität kann eine Neuindizierung vorgenommen werden, falls die Gliederungsnummern im Laufe der Modellierung nicht mehr in der richtigen Reihenfolge sind.
 
 
