@@ -2,7 +2,7 @@
  
 ![Menü_Symbol](https://user-images.githubusercontent.com/105418212/198648851-e2071594-990a-4cba-8df0-655c5e9ac252.PNG)
 
-Grundsätzlich ist es notwendig, ein Shape zu selektieren, bevor die Funktionalitäten des Symbol-Menüs genutzt werden können.
+Grundsätzlich ist es notwendig, zuerst ein Shape zu selektieren, bevor die Funktionalitäten des Symbol-Menüs genutzt werden können.
 
 **Neu**: Das Neu-Menü schlägt verfügbare Shapes vor, die im Prozessablauf zum selektierten Shape passen. Durch Anklicken eines dieser Vorschläge wird automatisch ein Shape auf dem Zeichenblatt angelegt und mit dem selektierten Shape verbunden.
 
