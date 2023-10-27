@@ -18,10 +18,9 @@ Folgende Funktionalitäten sind zu finden:
 
 ## Werkzeugleiste aktivieren
 
-Ist die Werkzeugleiste nicht eingeblendet, muss sie in den SemTalk-Optionen aktiviert werden. Die Optionen werden über das Zahnrad rechts oben geöffnet. Dort muss die Checkbox für "Werkzeugleiste anzeigen" aktiviert werden.
-
-![ToolbarOptionen](https://user-images.githubusercontent.com/105418212/196972621-19ad5023-cdbc-4ec2-98f5-2b49c77889cc.PNG)
+Ist die Werkzeugleiste nicht eingeblendet, muss sie in den SemTalk-Optionen aktiviert werden. Die Optionen werden über das Zahnrad rechts oben geöffnet. Dort muss die Checkbox für "Werkzeugleiste anzeigen" unter "Optionen-> Allgemein" aktiviert werden.
 
 
+![Menüeintrag_Toolbar_neu](https://github.com/SemTalkOnline/SemTalkOnline_DE/assets/122447826/9d803e55-15cf-4af8-a187-11b7e1711ad0)
 
   
