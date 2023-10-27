@@ -1,7 +1,8 @@
 Mit der Suchfunktion lassen sich Modellelemente einfach finden und filtern.
 
 Dazu kann über den Menüpunkt "Start" --> "Suchen" ein Dialog geöffnet werden.
-![SucheMenü](https://user-images.githubusercontent.com/105418212/196180778-da7f1135-89a5-4385-8cc6-1a43955b2b75.PNG)
+
+![Menüeintrag_Suche_neu](https://github.com/SemTalkOnline/SemTalkOnline_DE/assets/122447826/c0fc049c-e05e-490b-8243-c76831dd96bd)
 
 Der Suchdialog kann über eine gewählte Metamodellklasse alle Modellobjekte vorfiltern (im Screenshot nach der BPMN-Klasse Aufgabe) und zeigt dann alle Elemente dieser Klasse an. Mittels des Eingabefeldes kann das Suchergebnis auf Begriffe, die spezielle Zeichenfolgen enthalten, weiter eingeschränkt werden.
 
