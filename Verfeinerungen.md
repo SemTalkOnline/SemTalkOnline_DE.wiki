@@ -5,7 +5,8 @@ Dies verbessert die Lesbarkeit von umfangreichen Prozessmodellen und hilft gleic
 
 Interne Verfeinerungen sind Verfeinerungen auf einem Zeichenblatt, welches sich in derselben Modelldatei befindet oder dort neu hinzugefügt werden soll.
 Diese werden angelegt, indem auf eine Prozessaufgabe (welche vorher einen sprechenden Namen erhalten sollte) **rechts geklickt** wird und aus dem Kontextmenü "Verfeinern" ausgewählt wird. 
-![VerfeinerungKontext](https://user-images.githubusercontent.com/105418212/196462351-95690bdd-67de-4a66-a360-f1bb0784b718.PNG)
+
+![Menüeintrag_Verfeinern_neu](https://github.com/SemTalkOnline/SemTalkOnline_DE/assets/122447826/438d3862-bbb4-4483-a5d7-9ff89a2ecff6)
 
 Alternativ kann das Aufgabenshape auch selektiert und **über den Menüeintrag** "Prozess" --> "Verfeinern" ausgewählt werden.
 
