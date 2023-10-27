@@ -21,8 +21,11 @@
 
 * **Auschecken / Einchecken**:  Benutzer können geöffnete Dateien auschecken und somit für die Bearbeitung durch andere Benutzer sperren. Um die Datei wieder freizugeben muss diese wieder eingecheckt werden. Im Datei Öffnen Dialog sind ausgecheckte  Dateien mit einem roten Icon versehen und eingecheckt mit einem grünen.
 
-* **Bild Datei**: Speichert das aktive Diagramn als SVG Datei lokal ab.
+* **Dokumenteigenschaften**: Benutzer können in einem weiteren Dialog frei wählbar Eigenschaften für ein Dokument definieren.
 
-* **Drucken**: Öffnete das aktive Diagramm in einer Druckansicht.
+* **Teilen**: Benutzer können über diese Funktion ein Modell mit anderen teilen. Der Dialog, der sich dann öffnet, erlaubt das Teilen via 
+einer email-Adresse
+
+* **Drucken**: Öffnet das aktive Diagramm in einer Druckansicht.
 
 * **Schließen**: Schließt die Modelldatei.
