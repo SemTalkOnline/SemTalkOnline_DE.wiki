@@ -6,7 +6,8 @@ Ist im Repository eine Übersetzung eingepflegt, wird diese ebenfalls mit angezo
 
 # Das Repository Fenster
 Geöffnet wird das Repository über den Menüeintrag "Start" --> "Repository"
-![RepositoryMenü](https://user-images.githubusercontent.com/105418212/200635201-6aa248e1-8c35-4230-b172-d80aa22b0b46.PNG)
+
+![Menüeintrag_Repository_neu](https://github.com/SemTalkOnline/SemTalkOnline_DE/assets/122447826/6139dd55-9c09-47a5-a481-d08cbdbe37ba)
 
 Der so geöffnete Dialog zeigt alle existierenden Objekte.
 ![RepositoryDialog](https://user-images.githubusercontent.com/105418212/200637233-8c480d9d-bfbd-4635-b208-0a7603da1c17.PNG)
