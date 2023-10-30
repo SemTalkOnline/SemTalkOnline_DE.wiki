@@ -27,6 +27,27 @@ Verfeinerte Aufgaben werden mit einem + Zeichen im Aufgabenshape symbolisiert.
 In den SemTalk Online-Optionen (Zahnrad rechts oben) kann dies auf Unterstreichung des Aufgabennamens umgestellt werden.
 ![VerfeinerungOptionen](https://user-images.githubusercontent.com/105418212/196462556-9065cac7-00d6-4633-bbfe-ec4246927e5c.PNG)
 
+
+# Interne Verfeinerungen und Schnittstellen
+
+Sobald in einem bestehenden Geschäftsprozess eine Aufgabe verfeinert wird, in folgendem Beispiel etwa die Aufgabe "Angebot abstimmen",
+
+![Verfeinerung_Schnittstellen1](https://github.com/SemTalkOnline/SemTalkOnline_DE/assets/122447826/a0c8ee41-7e4f-4087-bf62-c97e4e084d38)
+
+übernimmt SemTalkOnline automatisch den vorherigen Schritt als Startpunkt bzw. den nachfolgenden Schritt als Endpunkt in der Verfeinerung, sofern diese existieren (vgl. das folgende Bild)
+
+![Verfeinerung_Schnittstellen2](https://github.com/SemTalkOnline/SemTalkOnline_DE/assets/122447826/49097c1a-4713-4b46-9df7-23f1ca7c2e1a)
+
+Danach kann der Benutzer wie gewohnt modellieren, um die Verfeinerung zu beschreiben.<BR>
+Die von SemTalkOnline automatisch erzeugten Ereignisse stellen nun logisch die Schnittstellen der Verfeinerung zum übergeordneten Geschäftsprozess dar.
+Die Schnittstellen können über den Eigenschaften-Dialog eines Ereignis (Ereignis -> Schnittstelle) abgefragt werden
+
+![Verfeinerung_Schnittstellen3](https://github.com/SemTalkOnline/SemTalkOnline_DE/assets/122447826/4aae625a-69bb-43b0-b943-022185eabc28)
+
+Im Falle des Startereignis einer Verfeinerung beschreibt die Schnittstelle, von welcher Aufgabe des übergeordneten Geschäftsprozesses die Verfeinerung ausgelöst wird. Handelt es sich um das Endereignis einer Verfeinerung, so gibt die Schnittstelle an, welche Aufgabe im übergeordneten Geschäftsprozess folgt.
+![Verfeinerung_Schnittstellen4](https://github.com/SemTalkOnline/SemTalkOnline_DE/assets/122447826/72be0aa5-cc1b-4aff-91c1-2b37919b25d0)
+
+**Wichtiger Hinweis:** Die Ereignisse sind nun durch die Schnittstellen bezeichnet. Will man den Ereignissen (z.B. durch die Vokabular-Funktion) anders benennen, so werden die Schnittstellen nicht überschrieben. Sollen die Ereignisse nur durch die andere Benennung beschrieben werden, müssen die bestehenden Schnittstellen gelöscht werden.
 # Externe Verfeinerungen anlegen
 
 Eine externe Verfeinerung verlinkt eine andere Modelldatei; d.h. wenn es bereits andere Modelle in der SemTalk Online Datenbank gibt, können diese als externe Verfeinerungen in das aktuell geöffnete Modell eingebunden werden.
