@@ -1,5 +1,5 @@
 # Einführung
-SemTalkOnline erlaubt es dem Anwender, Wissensmodelle in Form von Ontologien zu erstellen. Dazu muß der Anwender bei der Neuanlage eines Modells die Ontologie-Vorlage auswählen. Ontologien können einerseits für sich alleinstehend modelliert werden, oder aber mit bestehenden Geschäftsprozessmodellen verknüpft werden.
+SemTalkOnline erlaubt es dem Anwender, Wissensmodelle in Form von Ontologien zu erstellen. Dazu muß der Anwender bei der Neuanlage eines Modells die Ontologie-Vorlage auswählen. Ontologien können einerseits für sich alleinstehend modelliert werden, oder aber mit bestehenden Geschäftsprozessmodellen verknüpft werden. Auf diese Möglichkeiten wird auch weiter unten im Abschnitt "Neuanlage von Ontologien" eingegangen.
 ## Darstellung
 Zunächst unterscheidet SemTalkOnline zwei Darstellungsarten bezüglich Klassen in Ontologien (vgl. nachstehende Abbildung). Hier sind Klassen als
 weiße Ellipsen dargestellt, während Instanzen durch graue Ellipsen dargestellt werden. 
@@ -17,3 +17,23 @@ Um diese Darstellungsform (UML-Notation) zu erhalten, muß in den allgemeinen Op
 **Hinweis:** Die Standardfarbgebung kann jederzeit durch den Anwender geändert werden.
 
 # Neuanlage von Ontologien
+## Ontologiemodell neu erstellen
+Zum Erstellen eines neuen Ontologiemodells wählt man zunächst die Funktion "Datei -> Neu" aus dem Hauptmenü aus
+
+![Ontologie_Neuanlage](https://github.com/SemTalkOnline/SemTalkOnline_DE/assets/122447826/bb3f7bb0-f146-479c-9321-5d37b3f4727c)
+
+In dem dann erscheinenden Dialog muß die Vorlage "Ontology" ausgewählt und mit "OK" bestätigt werden.
+
+![Ontologie_Neuanlage2](https://github.com/SemTalkOnline/SemTalkOnline_DE/assets/122447826/4ad78ffe-4941-4ec0-b26f-e54e4df9f800)
+
+## Ontologiemodell in Zusammenhang mit Geschäftsprozessmodellen neu erstellen
+Um weiteres Wissen zu einem Geschäftsprozess integriert bereitzustellen, bietet SemTalkOnline dem Anwender die Möglichkeit, zu einem bestehenden Geschäftsprozesmodell in einem weiteren Diagramm bzw. auf einem neuen Zeichenblatt eine Ontologie zu erstellen. Dazu wählt man im Hauptmenü die Funktion
+"Diagramm -> Neu" aus.
+
+![Ontologie_Neuanlage3](https://github.com/SemTalkOnline/SemTalkOnline_DE/assets/122447826/b3345041-1c55-455c-b95e-ed8f0d695aba)
+
+Im anschließenden Dialog wählt man zunächst die Vorlage "Ontologie" aus. SemTalkOnline reagiert darauf sofort und schlägt im obersten Eingabefeld "Name" den Namen "Ontologie-1" vor. Der Anwender kann dann das Ontologie-Diagramm mit einem neuen Namen versehen, bevor der Dialog mit "OK" abgeschlossen wird.
+
+![Ontologie_Neuanlage4](https://github.com/SemTalkOnline/SemTalkOnline_DE/assets/122447826/8f2aff51-9a76-458f-ba08-7e2e6556971d)
+
+
