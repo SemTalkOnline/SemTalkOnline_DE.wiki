@@ -36,4 +36,32 @@ Im anschließenden Dialog wählt man zunächst die Vorlage "Ontologie" aus. SemT
 
 ![Ontologie_Neuanlage4](https://github.com/SemTalkOnline/SemTalkOnline_DE/assets/122447826/8f2aff51-9a76-458f-ba08-7e2e6556971d)
 
+# Arbeiten mit Ontologien
+## Schablone
+Durch die Wahl einer Ontologie als Modell-Vorlage wird auch die Art der Schablone bestimmt, mit Hilfe derer SemTalkOnline dem Anwender Shapes zum Modellieren zur Verfügung stellt. 
 
+![Schablone_Ontologien](https://github.com/SemTalkOnline/SemTalkOnline_DE/assets/122447826/97dee220-b4fa-4328-baf0-33fc7d88a42b)
+
+Per Drag&Drop können die Shapes nun auf die Zeichenfläche bzw. in das Diagramm gezogen werden.<BR>
+Als Editor sieht ein Anwender folgende Shapes
+* Klasse
+* Instanz
+* Kommentar
+* Text
+* Bild
+
+## Die QuickShapes
+SemTalkOnline bietet dem Anwender darüberhinaus die Möglichkeit, direkt an bestehenden Shapes weitere Modellierungen vorzunehmen. Dazu kann der Anwender per "MouseOver" an einem existierenden Shape die so genannten "QuickShape" aufrufen
+
+
+![QuickShapes_Ontologien2](https://github.com/SemTalkOnline/SemTalkOnline_DE/assets/122447826/b4cfbc7b-96e0-488e-aff8-9d6eb52f4f2d)
+
+Aus den QuickShapes können diese Modellierelemente ausgewählt werden
+* Instanz (grauer Kasten) <BR>
+Damit wird eine Instanz der betreffenden Klasse erzeugt
+* Oberklasse (Pfeil)<BR>
+Damit wird die Beziehung der Klasse zu einer Oberklasse hergestellt
+* Relation (gewinkelte Linie)<BR>
+Damit wird eine Beziehung zwischen zwei Klassen hergestellt
+
+## Wechsel zwischen Klassen und Instanzen
