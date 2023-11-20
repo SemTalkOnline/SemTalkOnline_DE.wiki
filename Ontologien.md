@@ -26,6 +26,8 @@ In dem dann erscheinenden Dialog muß die Vorlage "Ontology" ausgewählt und mit
 
 ![Ontologie_Neuanlage2](https://github.com/SemTalkOnline/SemTalkOnline_DE/assets/122447826/4ad78ffe-4941-4ec0-b26f-e54e4df9f800)
 
+SemTalkOnline stellt dann dem Anwender die passende Schablone mit Shapes zur Verfügung, um Ontologien zu modellieren (vgl. Arbeiten mit Ontologien).
+Zu beachten ist noch, daß in einem Ontologiemodell als weitere Diagramme/Zeichenblätter nur Ontologien erstellt werden können. Anders ist das bei Geschäftsprozessmodellen. In diesen können auch Ontologien als weitere Diagramme neben Geschäftsprozessen aufgenommen werden.
 ## Ontologiemodell in Zusammenhang mit Geschäftsprozessmodellen neu erstellen
 Um weiteres Wissen zu einem Geschäftsprozess integriert bereitzustellen, bietet SemTalkOnline dem Anwender die Möglichkeit, zu einem bestehenden Geschäftsprozesmodell in einem weiteren Diagramm bzw. auf einem neuen Zeichenblatt eine Ontologie zu erstellen. Dazu wählt man im Hauptmenü die Funktion
 "Diagramm -> Neu" aus.
