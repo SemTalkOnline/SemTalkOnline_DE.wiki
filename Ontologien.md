@@ -66,4 +66,15 @@ Damit wird die Beziehung der Klasse zu einer Oberklasse hergestellt
 * Relation (gewinkelte Linie)<BR>
 Damit wird eine Beziehung zwischen zwei Klassen hergestellt
 
+## Ein- und Ausblenden von Attributen
+SemTalkOnline ermöglicht die Anzeige der Klassenattribute in Ontologien, sofern Attribute definiert worden sind. Dazu ist es aber erforderlich,
+zunächst die Darstellungsart "UML-Klassen Shape" in den Optionen einzustellen. 
+
+![Beispielklasse_mit_Attribut](https://github.com/SemTalkOnline/SemTalkOnline_DE/assets/122447826/d9040846-3c1b-4829-8075-dc812d83b628)
+
+Der Anwender kann dann per rechter Maustaste auf einer Klasse das Kontextmenü aufrufen, in welchem der Eintrag "Attribute" vorhanden ist. Durch Klick auf "Attribute" können dann die Attributnamen zu einer Klasse ein- bzw. wieder ausgeblendet werden.
+
+![Beispielklasse_mit_Attribut_kontextmenu](https://github.com/SemTalkOnline/SemTalkOnline_DE/assets/122447826/c665527b-b93d-480b-8aed-4f8ef1ceee63)
+
 ## Wechsel zwischen Klassen und Instanzen
+
