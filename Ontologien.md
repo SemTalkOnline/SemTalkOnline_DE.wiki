@@ -77,4 +77,19 @@ Der Anwender kann dann per rechter Maustaste auf einer Klasse das Kontextmenü a
 ![Beispielklasse_mit_Attribut_kontextmenu](https://github.com/SemTalkOnline/SemTalkOnline_DE/assets/122447826/c665527b-b93d-480b-8aed-4f8ef1ceee63)
 
 ## Wechsel zwischen Klassen und Instanzen
+SemTalkOnline bietet die Möglichkeit, in einer Ontologie zwischen Klassen und Instanzen hin und her zu wechseln.
+Startet man mit einer Klasse, so kann man im Kontextmenü die Funktion "Zur Instanz machen" aufrufen.
 
+![Toggle_Class_Instance](https://github.com/SemTalkOnline/SemTalkOnline_DE/assets/122447826/a0ba98a4-ee55-49c9-934c-7d3191be6d00)
+
+Als Ergebnis ist nun die Klasse in eine Instanz (graues Oval) verwandelt worden, die denselben Namen von der Klasse übernommen hat.
+
+
+![toggle_Instance_Class](https://github.com/SemTalkOnline/SemTalkOnline_DE/assets/122447826/09011997-009f-4246-bf5a-c79b0f4ed10d)
+
+Durch erneutes Aufrufen des Kontextmenüs kann man aus der Instanz wieder eine Klasse machen, in dem man die Funktion "Zur Klasse machen" aufruft.
+
+Sollte die Klasse bereits ein oder mehrere Attribute besitzen, so werden diese Attribute beibehalten
+
+
+![toggle_class_instance_attribute_kept](https://github.com/SemTalkOnline/SemTalkOnline_DE/assets/122447826/8571d54d-41d1-437f-afd6-c90a178d5db6)
