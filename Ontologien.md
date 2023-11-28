@@ -93,3 +93,25 @@ Sollte die Klasse bereits ein oder mehrere Attribute besitzen, so werden diese A
 
 
 ![toggle_class_instance_attribute_kept](https://github.com/SemTalkOnline/SemTalkOnline_DE/assets/122447826/8571d54d-41d1-437f-afd6-c90a178d5db6)
+
+## Relationen
+Um eine Beziehung zwischen zwei Klassen in einer Ontologie herzustellen, nutzt man das QuickShape "gewinkelte Linie" (vgl. Abschnitt über QuickShapes,oben). Dazu aktiviert man das QuickShape "Relation" an der Klasse, von der die Relation ausgehen soll, und "zieht" den dann erscheinenden Pfeil zur Klasse, zu der die Relation gebildet werden soll. SemTalkOnline benennt dann die Relation zunächst so, wie der Default eingestellt ist
+(Im Beispiel "besteht aus")
+
+![beispiel_relationen1](https://github.com/SemTalkOnline/SemTalkOnline_DE/assets/122447826/66d6ebb6-2beb-4bd9-931b-d03ca543295a)
+
+Ein Auto besteht also u.a. aus dem Fahrwerk, das wiederum u.a. aus Rädern besteht. Will man nun ausdrücken, daß die Räder den Kontakt zur Fahrbahnherstellen, muß die nun durch eine andere Relation (etwa "hat Kontakt mit") ausgedrückt werden. Dazu stellt man zuerst grundsätzlich eine Relation zwischen einem "Rad" und der "Fahrbahn" her, 
+
+![beispiel_relationen2](https://github.com/SemTalkOnline/SemTalkOnline_DE/assets/122447826/f456dfa5-edea-4cf7-a312-ec32563a8fe6)
+
+muß dann aber noch den Namen der Relation ändern. Dazu klickt man die Relation doppelt an und kann dann den Namen der Relation ändern.
+
+![beispiel_relationen3](https://github.com/SemTalkOnline/SemTalkOnline_DE/assets/122447826/526130d4-2f4d-4104-8ab9-fa3e3d455759)
+
+SemTalkOnline legt dabei die neue Relation im Modell ab, was der Anwender im Explorer (-> Objekte) leicht überprüfen kann (vgl. Screenshot).
+Hier sieht man alle Relationen (Karteireiter "Assoziationen"), die mit der Klasse "Rad" verknüpft sind. Die weitere Relation "hat Kontakt mit" ist
+gelb hervorgehoben.
+
+![beispiel_relationen4](https://github.com/SemTalkOnline/SemTalkOnline_DE/assets/122447826/dd20d435-15dd-45f6-9e27-14da16017974)
+
+**Hinweis:** Relationen sind gerichtet, was man an den Winkeln vor dem Relationsnamen im Karteireiter erkennen kann. In der graphischen Darstellung sind Relationen als Pfeil mit einer Richtung dargestellt.
