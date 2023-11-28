@@ -9,4 +9,4 @@ Im geöffneten Dialog sind alle verfügbaren Notationen bzw. Vorlagen aufgeliste
 
 ![Datei_Neu_Dialog_aktuell](https://github.com/SemTalkOnline/SemTalkOnline_DE/assets/122447826/21971da6-6fa3-4b78-b7ee-755450d71fcd)
 
-Wenn Sie mehr über das Arbeiten mit Ontologien wissen wollen, folgen Sie diesem Link [Webseite](https://www.purasapienza.de)!
+Wenn Sie mehr über das Arbeiten mit Ontologien wissen wollen, folgen Sie diesem Link [Arbeiten mit Ontologien](https://github.com/SemTalkOnline/SemTalkOnline_DE/wiki/Ontologien)!
