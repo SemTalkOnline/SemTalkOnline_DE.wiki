@@ -4,11 +4,11 @@
 
 Attribute werden auf der Registerkarte „Attribute“ im Eigenschaften-Dialog angezeigt. Sie können dort angelegt, geändert und mit Werten
 belegt werden. Ein Attribut besteht dabei aus einem Namen und einem Wert. Beispielweise können Aufgaben in einem BPMN-Prozess über ein Attribut kategorisiert werden oder mit ergänzenden Informationen wie Ansprechpartner, Telefonnummer, URL oder Zeitwerten versehen werden. SemTalk enthält zwar bereits vordefinierte Attribute(systemdefinierte Attribute), da aber weitere Attribute je nach Modellkontext dynamisch hinzugefügt werden können, ist der Art der Information keine Grenze gesetzt(benutzerdefinierte Attribute). Über den Eigenschaften-Dialog können Attribute jedoch nur eingeschränkt neu angelegt werden. Alle neuen Attribute werden dort grundsätzlich mit dem Datentyp "String" angelegt und sind somit einfache Textfelder. Wie andere Datentypen verwendet werden können und welche Konfigurationsmöglichkeiten außerdem noch existieren, können Sie weiter unter auf dieser Wiki-Seite im Abschnitt "Komplexe Attribute erstellen" erfahren.
-![AttributeTab](https://user-images.githubusercontent.com/105418212/193237443-52d69b74-5774-4ace-b353-350882f889b5.PNG)
+![AttributeTab](./images/attributetab.png)
 
-Über den "Werte"-Button ist es möglich, den Attributwert mit einfachen Mitteln zu formatieren, um den Wert für den Leser besonders hervorzuheben.
+Über den "Werte"-Button ist es möglich, den Attributwert mit einfachen Mitteln zu formatieren, um den Wert für den Leser besonders hervorzuheben. Verwenden Sie "Werte" um längere Text einfacher bearbeiten zu können.
 
-![AttributeTabWerte](https://user-images.githubusercontent.com/105418212/193240497-d816fcc5-d64f-469b-a606-d31da1ebafc2.PNG)
+![AttributeTabWerte](./images/attributetabwerte.png)
 
 # Registerkarte für Attribute Ein/Ausblenden
 
