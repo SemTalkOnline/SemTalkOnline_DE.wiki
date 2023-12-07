@@ -115,3 +115,26 @@ gelb hervorgehoben.
 ![beispiel_relationen4](https://github.com/SemTalkOnline/SemTalkOnline_DE/assets/122447826/dd20d435-15dd-45f6-9e27-14da16017974)
 
 **Hinweis:** Relationen sind gerichtet, was man an den Winkeln vor dem Relationsnamen im Karteireiter erkennen kann. In der graphischen Darstellung sind Relationen als Pfeil mit einer Richtung dargestellt.
+
+# Verknüpfung von Ontologien mit Geschäftsprozessmodellen
+## Allgemeine Bemerkungen
+SemTalk Online ermöglicht es, zusätzliches Wissen über Objekte, mit denen im Rahmen von Geschäftsprozessen umgegangen wird, in Form von Ontologien abzuspeichern. Voraussetzung dafür ist allerdings, daß die Objekte in einem Geschäftsprozess vorher mit der Vokabular-Funktion in der Datenbank abgelegt wurden. Man kann das prüfen, in dem man eine Aufgabe in einem Geschäftsprozess auswählt und dann darauf die Vokabular-Funktion anwendet. Sind die Felder des dann erscheinenden Dialogs befüllt, sind Objekt (und Methode) korrekt separat in der Datenbank abgelegt worden. Sind die diesbezüglichen Felder leer, so gibt es keine entsprechenden Einträge für Objekt bzw. Methode. <BR>
+Öffnet man den Objekt-Explorer, so findet man dann auch keine Einträge. <BR>
+**Hinweis:** <BR>
+Die Aufgabe gibt es natürlich schon, ist aber an anderer Stelle im Objekt-Explorer zu finden, nämlich wenn man den Explorer in dieser
+Reihenfolge expandiert: "Flußobjekt" -> "Aktivität" -> "Aufgabe" -> <BR>
+## Auswahl eines existierenden Objekts zur Referenzierung in einer Ontologie
+Stellen Sie zunächst sicher, daß das aktuelle Zeichenblatt/Diagramm zu einer Ontologie gehört. Klicken Sie dann mit der rechten Maustaste irgendwo an einer freien Stelle auf das Zeichenblatt. In dem erscheinenden Kontextmenü wählen die die Funktion "Einfügen"
+
+![einfügen_existierendes_objekt_in_ontologie1](https://github.com/SemTalkOnline/SemTalkOnline_DE/assets/122447826/a50d0aba-93f2-423d-9e2d-89e7e3d9fd5d)
+
+Danach erscheint ein umfangreicher Auswahldialog, aus dem Sie die gewünschten Objekte durch Setzen von Häkchen auswählen
+
+![einfügen_existierendes_objekt_in_ontologie2](https://github.com/SemTalkOnline/SemTalkOnline_DE/assets/122447826/e6349fd2-41b5-4d4c-a18b-c056ff486f6b)
+
+**Hinweis:**<BR>
+Es ist auch möglich, die Auswahlliste nur auf Objekte einzuschränken. Dazu muß man den Filter der Spalte "Metamodell" auf "Objekt" setzen.
+<BR><BR>
+Schließlich werden durch Klick auf "Einfügen" (oben links im Dialog) die ausgewählten Objekte in der Ontologie sichtbar.
+
+![einfügen_existierendes_objekt_in_ontologie3](https://github.com/SemTalkOnline/SemTalkOnline_DE/assets/122447826/14b5e31b-ccd2-45ec-a3ae-961e6b953561)
