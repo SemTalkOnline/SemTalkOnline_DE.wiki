@@ -27,3 +27,13 @@ Alle Aufgaben, die von einer Rolle wahrgenommen werden, werden innerhalb einer s
 zugewiesen, so daß klar erkennbar ist, welche Aufgaben durch welche Rolle erledigt werden.
 
 # Graphisches Beispiel
+
+Die folgende Graphik zeigt ein einfaches Beispiel eines Geschäftsprozesses in der BPMN 2.0 Notation.
+
+
+![einfaches_graph_beispiel_BPMN](https://github.com/SemTalkOnline/SemTalkOnline_DE/assets/122447826/3409c87b-1298-416d-b323-7454fcb1b2d2)
+
+Grundsätzlich liest man Geschäftspozesse von links nach rechts. Demgemäß beginnt ein Prozess immer mit einem Startereignis und endet mit einem Endeereignis. Dazwischen gibt es eine Abfolge von Prozess-Schritten/Aufgaben, die durch die gerichteten Pfeile (Fluss) aufeinander folgen.
+Auf eine Aufgabe kann ein Gateway folgen, das mit einer Abfrage verbunden ist. Je nachdem, wie die Abfrage ausfällt (meistens "Ja" / "Nein"), wird dann
+der Ablauf im Prozess fortgesetzt.<BR>
+Der gesamte Prozessablauf ist in einer so genannten Swimlane eingebettet, damit zum Ausdruck gebracht werden kann, welche Rolle die einzelnen Aufgaben erledigt. Im obigen Beispiel stellen wir uns einen Softwaretester vor, der eine Reihe von Tests durchführen soll.
