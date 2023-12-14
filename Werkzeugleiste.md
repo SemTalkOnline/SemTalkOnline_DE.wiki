@@ -11,7 +11,7 @@ Folgende Funktionalitäten sind zu finden:
   * Hand: Ändert den Modus in einen Verschiebe-Modus, mit dem sich ausschließlich Modellelemente verschieben lassen.
   * Eigenschaften: Öffnet den Eigenschaften-Dialog eines selektierten Elements
   * Formatierung: Öffnet den Formatierungsdialog eines selektierten Elements
-  * Hyperjlinks: Öffnet den Dialog zum Hinzufügen von Hyperlinks zu einem selektierten Element
+  * Hyperlinks: Öffnet den Dialog zum Hinzufügen von Hyperlinks zu einem selektierten Element
 * Orange: Navigationsunterstützung (in Verfeinerung springen, Aufwärts aus der Verfeinerung, Vor/Zurück)
 * Rot: Zoomeinstellungen (Größer, Kleiner, Anpassen auf maximale Größe, Originalgröße)
 * Schwarz: Unterstützung beim Ausrichten mehrerer selektierter Modellelemente. 
