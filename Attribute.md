@@ -1,5 +1,5 @@
 **Attribute** sind system- oder benutzer-definierte Eigenschaften eines SemTalk-Objektes, um dieses besser beschreiben zu können oder zusätzliche Informationen in den Prozess zu integrieren. 
-
+![](https://github.com/SemTalkOnline/SemTalkOnline_DE/wiki/imagesattributetab.png)
 # Attribute im Eigenschaftendialog pflegen
 
 Attribute werden auf der Registerkarte „Attribute“ im Eigenschaften-Dialog angezeigt. Sie können dort angelegt, geändert und mit Werten
