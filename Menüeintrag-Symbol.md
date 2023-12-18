@@ -1,6 +1,6 @@
 **Der Menüeintrag "Symbol"** enthält Funktionalitäten zum Bearbeiten der Darstellungsweise der Shapes.
  
-![Menü_Symbol](https://user-images.githubusercontent.com/105418212/198648851-e2071594-990a-4cba-8df0-655c5e9ac252.PNG)
+![Menüeintrag Symbol](./images/Menueeintrag_symbol.png)
 
 Grundsätzlich ist es notwendig, zuerst ein Shape zu selektieren, bevor die Funktionalitäten des Symbol-Menüs genutzt werden können.
 
