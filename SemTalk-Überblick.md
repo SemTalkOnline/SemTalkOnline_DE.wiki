@@ -41,8 +41,6 @@ Nachdem Sie registriert sind können Sie auf der Anmeldeseite über den MS365 Bu
 
 ## Funktionalitäten vom Viewer sind komplett enthalten. 
 
-**Oberfläche erweitert und Modellierungskomponenten**
-
 ![SemTalk Überblick Oberfläche Editor](./images/SemTalkBPMNStart.PNG)
 
 - Oben am Bildschirmrand sind das Hauptmenü mit allen Funktionalitäten und die Werkzeugleiste (für schnellen Zugriff auf wichtige Funktionen) eingebunden
