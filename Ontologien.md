@@ -4,7 +4,7 @@ SemTalkOnline erlaubt es dem Anwender, Wissensmodelle in Form von Ontologien zu 
 Zunächst unterscheidet SemTalkOnline zwei Darstellungsarten bezüglich Klassen in Ontologien (vgl. nachstehende Abbildung). Hier sind Klassen als
 weiße Ellipsen dargestellt, während Instanzen durch graue Ellipsen dargestellt werden. 
 
-![Ontologie_Beispiel](https://github.com/SemTalkOnline/SemTalkOnline_DE/assets/122447826/9b7368ef-4679-4cb0-a88e-e5e46fe739fa)
+![Ontologie_Beispiel](https://github.com/SemTalkOnline/SemTalkOnline_DEwiki/images/Ontologie_Beispiel.png)
 
 Klassen in Ontologien können aber auch in Anlehnung an den UML-Standard als Rechtecke dargestellt werden, wobei dann auch die Möglichkeit besteht, außer dem Klassennamen auch die zugehörigen Methodennamen zu sehen.
 
