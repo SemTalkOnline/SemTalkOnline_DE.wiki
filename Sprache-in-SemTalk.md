@@ -12,15 +12,15 @@ Ferner gilt es zu beachten, daß nach einer Umstellung der Oberflächensprache u
 richtige Sprache umgestellt.
 
 
-![Menüeintrag_Sprache_neu](https://github.com/SemTalkOnline/SemTalkOnline_DE/assets/122447826/3aa19ec8-0ff8-4ad4-9d32-2b94cbaf6cd9)
+![SemTalk Oberflächensprache](./images/SpracheMenue.png)
 
-* **Aktuelle Sprache:** Die Sprache der Modellinhalte
+* **Aktuelle Modellsprache:** 
 
 SemTalk Online-Modelle unterstützen Mehrsprachigkeit bei der Modellierung. Die Sprache, welche im linksbündigen Hauptmenü ganz rechts sichtbar ist, ist die Sprache, in der momentan modelliert wird, d.h. SemTalk Online weist alle eingegebenen Benennungen der Modellelemente automatisch der eingestellten Sprache zu. Es ist daher empfehlenswert, ein Auge darauf zu haben, wie die Modellsprache gesetzt ist, damit passend zur Spracheinstellung modelliert wird. 
 
 Wird die aktuelle Modellsprache geändert, stellt SemTalk Online automatisch alle modellierten Elemente auf die neue Sprache um, sofern für diese Sprache Übersetzungen existieren. SemTalk Online beachtet dabei sogar die korrekte Wortstellung im Vokabular bzgl. der jeweiligen Sprache (z.B. Substantiv+Verb im Deutschen; Verb+Noun im Englischen)
 
-![SpracheUmstellen](https://user-images.githubusercontent.com/105418212/196147903-f5229e51-ce4c-4b62-b531-ffffbc6699d4.PNG)
+![SemTalk Modellsprache](./images/SpracheModell.png)
 
 # Mehrsprachig modellieren
 
