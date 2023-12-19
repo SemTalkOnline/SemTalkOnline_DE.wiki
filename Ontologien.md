@@ -8,7 +8,7 @@ weiße Ellipsen dargestellt, während Instanzen durch graue Ellipsen dargestellt
 
 Klassen in Ontologien können aber auch in Anlehnung an den UML-Standard als Rechtecke dargestellt werden, wobei dann auch die Möglichkeit besteht, außer dem Klassennamen auch die zugehörigen Methodennamen zu sehen.
 
-![Ontologie_Beispiel_UMLlike](https://github.com/SemTalkOnline/SemTalkOnline_DE/assets/122447826/3e8a4774-2f24-4ac6-b787-05a577f497c8)
+![Ontologie_Beispiel_UMLlike](./images/Ontologien/Ontologie_Beispiel_UMLlike.png)
 
 Um diese Darstellungsform (UML-Notation) zu erhalten, muß in den allgemeinen Optionen das Häkchen bei "UML Klasen Shape in Ontologien" gesetzt sein.
 
