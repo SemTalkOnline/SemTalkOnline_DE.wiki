@@ -2,7 +2,7 @@
 
 Zum Setzen des Zustandes wird die Vokabularfunktionalität genutzt. (Rechtsklick auf ein Shape --> Vokabular. Details: [Wiki Seite: Vokabular](https://github.com/SemTalkOnline/SemTalkOnline_DE/wiki/Vocabulary)) Sind Zustände einmal angelegt, können sie innerhalb der Modelldatei mehrfach verwendet werden. Alle existierenden Zustände werden in der Auswahlbox angeboten. Neue Zustände können aber auch direkt eingegeben werden.
 
-![Zustand](https://user-images.githubusercontent.com/105418212/196995887-db7ea128-0b22-44c3-ad64-46652819eb5a.PNG)
+![Zustand](./images/Zustaende_Vokabular.png)
 
 
 **Beispiele für Zustände können sein**:
