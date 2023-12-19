@@ -1,5 +1,5 @@
 
-![SemTalkOberfläche](https://user-images.githubusercontent.com/105418212/197500542-0c0553e0-3ff0-406b-98ea-c5ab06317e40.PNG)
+![SemTalkOberfläche](./images/SemTalkBenutzerOberflaeche.png)
 
 
 Die SemTalk Online Benutzeroberfläche besteht aus:
