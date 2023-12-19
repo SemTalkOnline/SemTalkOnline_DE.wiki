@@ -21,7 +21,7 @@ Im geöffneten Dialog können die Elemente einer Hintergrundseite angelegt, bear
 
 ![Hintergrundseiten Dialog](./images/Hintergrunddialog.png)
 
-### Bestandteile einer Hintergrundseite
+### Bestandteile und Ändern einer Hintergrundseite
 
 Eine Hintergrundseite besteht aus mehreren Anzeigefeldern, die dynamisch oder durch feste Vorgaben befüllt werden können. 
 Vorhandene Felder werden im geöffneten Dialog tabellenartig aufgelistet.
@@ -47,3 +47,11 @@ Formatierung:
 ![Hintergrundseiten Editier Dialog](./images/HintergrundseiteEdit.png)
 
 Der Editierdialog kann entweder über das Markieren eines bestehenden Eintrages und dann durch klick auf das Schift-Icon im Menü aufgerufen werden oder durch den + Button um einen neuen Eintrag zu erzeugen.
+
+### Übernehmen einer Hintergrundseite für eine Datei
+
+Die Änderungen an einer Hintergrundseite werden direkt auf dem Zeichenblatt angezeigt. Dies ist jedoch nur eine Einstellung in der eigenen Modellierumgebung. Soll die Hintergrundseite für alle Nutzer gelten, die die Datei öffnen, muss im Menüeintrag "Hintergrundseite" einmal "Für Datei übernehmen" durchgeführt werden. Die konfigurierte Hintergrundseite wird dann in die Datei geschrieben und ist für diese fest eingestellt.
+
+![Hintergrundseiten übernehmen](./images/Hintergrundseiteuebernehmen.png)
+
+Im gleichen Menüeintrag lässt sich die Hintergrundseite auch im JSON Format importieren oder exportieren sowie auf den Auslieferungszustand zurücksetzen.
