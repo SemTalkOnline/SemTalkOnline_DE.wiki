@@ -1,6 +1,6 @@
 Der **SemTalk Online Optionen** Dialog enthält zahlreiche Einstellungsmöglichkeiten zum grundsätzlichen Verhalten von SemTalk Online.
 Geöffnet werden die Optionen rechts oben über das Zahnrad.
-![OptionenMenü](https://user-images.githubusercontent.com/105418212/197190029-6800db2a-1c47-4098-9b32-0dc9bd4f0712.PNG)
+![OptionenMenü](./images/SemTalkOptionen_Leiste.png)
 
 
 **Allgemeine SemTalk Optionen**:  Die allgemeinen Optionen bieten Einstellungsmöglichkeiten zur grundlegenden Modellierung.
@@ -20,14 +20,14 @@ Geöffnet werden die Optionen rechts oben über das Zahnrad.
 
 Im Detail sind die Einstellungsmöglichkeiten auf den Wiki-Seiten beschrieben, die sich genauer mit den Themen der jeweiligen Option befassen.
 
-![OptionenAllgemein](https://user-images.githubusercontent.com/105418212/197195459-4556c9ff-3f68-41b7-8b9a-25cea72cfcd4.PNG)
+![OptionenDialog](./images/SemTalkOptionen_Dialog.png)
 
 
 
 * **Thema**: Möglichkeit, die Benutzeroberfläche farblich zu verändern. Siehe [Wiki Seite: Thema](https://github.com/SemTalkOnline/SemTalkOnline_DE/wiki/Theme)
 
 * **Sprache**: Spracheinstellung für die Oberfläche und das Modell
-![SpracheOptionen](https://user-images.githubusercontent.com/105418212/197212308-095408c1-51f0-4777-ac65-38a5499fcced.PNG)
+![SpracheOptionen](./images/SemTalkOptionen_Sprachoptionen.png)
 
 * **MongoDB**: Verbindungseinstellung für die Datenhaltung in einer MongoDB
 
