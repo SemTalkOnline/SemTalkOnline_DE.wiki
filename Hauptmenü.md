@@ -1,6 +1,6 @@
 Das Hauptmenü besteht aus mehreren Einträgen, die alle jeweils weitere Unterpunkte haben, und befindet sich immer am oberen Rand von SemTalk Online. Alle relevanten Funktionalitäten von SemTalk Online sind über dieses Hauptmenü erreichbar. Auf dieser Wiki Seite wird das Standardmenü für einen Benutzer mit Administratorrolle gezeigt und beschrieben. Das Hauptmenü kann jedoch für bestimmte Anforderungen spezifisch angepasst werden und kann sich daher je nach Modellierungsnotation oder Auslieferungsversion unterscheiden.
 
-![Hauptmenü](https://github.com/SemTalkOnline/SemTalkOnline_DE/assets/105418212/669f46fc-21e4-4f54-89bc-495fcc79b3c4)
+![SemTalk Hauptmenü](./images/Hauptmenue.png)
 
 ### Allgemeines Menü (linksausgerichtet, grüner Kasten):
 
