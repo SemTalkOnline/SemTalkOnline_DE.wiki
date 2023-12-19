@@ -31,7 +31,7 @@ zugewiesen, so daß klar erkennbar ist, welche Aufgaben durch welche Rolle erled
 Die folgende Graphik zeigt ein einfaches Beispiel eines Geschäftsprozesses in der BPMN 2.0 Notation.
 
 
-![einfaches_graph_beispiel_BPMN](https://github.com/SemTalkOnline/SemTalkOnline_DE/assets/122447826/3409c87b-1298-416d-b323-7454fcb1b2d2)
+![einfaches_graph_beispiel_BPMN](./images/einfaches_graph_beispiel_BPMN.png)
 
 Grundsätzlich liest man Geschäftspozesse von links nach rechts. Demgemäß beginnt ein Prozess immer mit einem Startereignis und endet mit einem Endeereignis. Dazwischen gibt es eine Abfolge von Prozess-Schritten/Aufgaben, die durch die gerichteten Pfeile (Fluss) aufeinander folgen.
 Auf eine Aufgabe kann ein Gateway folgen, das mit einer Abfrage verbunden ist. Je nachdem, wie die Abfrage ausfällt (meistens "Ja" / "Nein"), wird dann

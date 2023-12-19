@@ -1,6 +1,6 @@
 Um Modelldateien zu speichern, gibt es zum einen das Speichern-Icon in der Werkzeugleiste und zum anderen Einträge im Hauptmenüeintrag "Datei".
 
-![Speichern](https://user-images.githubusercontent.com/105418212/200517852-c52aed04-f7a2-4bf3-b12a-008392447830.PNG)
+![Speichern](./images/datei_speichern_speichern1.png)
 
 Grundsätzlich werden Dateien in der SemTalkOnline Datenbank gespeichert. Es ist jedoch auch möglich, Dateien lokal auf dem Rechner zu speichern und diese später dann auch von dort zu öffnen.
 
@@ -8,7 +8,7 @@ Das einfache "Speichern" speichert dabei die aktuell geöffnete Datei unter dem 
 
 "Speichern Unter" öffnet einen Dialog, der es ermöglicht, einen Namen zu vergeben, den Computer als lokalen Speicherort zu wählen und die Dateiendung einzustellen. Existierende Dateien können aus der Liste selektiert und anschließend überschrieben werden. 
 
-![SpeichernUnter](https://user-images.githubusercontent.com/105418212/200519292-24c8cc36-68d2-4bde-9577-befa9e61ac58.PNG)
+![SpeichernUnter](./images/datei_speichern_speichern2.png)
 
 ## Dateiendungen
 

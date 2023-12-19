@@ -7,14 +7,14 @@ Ist im Repository eine Übersetzung eingepflegt, wird diese ebenfalls mit angezo
 # Das Repository Fenster
 Geöffnet wird das Repository über den Menüeintrag "Start" --> "Repository"
 
-![Menüeintrag_Repository_neu](https://github.com/SemTalkOnline/SemTalkOnline_DE/assets/122447826/6139dd55-9c09-47a5-a481-d08cbdbe37ba)
+![RepositoryMenü](./images/repository/repository_menue.png)
 
 Der so geöffnete Dialog zeigt alle existierenden Objekte.
-![RepositoryDialog](https://user-images.githubusercontent.com/105418212/200637233-8c480d9d-bfbd-4635-b208-0a7603da1c17.PNG)
+![RepositoryTabelle](./images/repository/repository_tabelle.png)
 
 Über das Auswahlfeld in der linken oberen Ecke (Diamant-Symbol) kann die Art der angezeigten Repository-Elemente ausgewählt werden. "Objekte" ist voreingestellt, aber auch Bearbeiter, Systeme, Methoden, Zustände können dargestellt und geändert werden.
 
-![RepositoryAuswahl](https://user-images.githubusercontent.com/105418212/200812995-ea86cfdb-129a-4840-952d-db9872b4841b.PNG)
+![RepositoryObjekte](./images/repository/repository_objekte.png)
 
 Weitere Funktionalitäten:
 * Neues Objekt: So können neue Objekte in das Repository eingepflegt werden.
@@ -30,7 +30,7 @@ Weitere Funktionalitäten:
 
 Für alle Modellelemente, die die Repositorybegriffe verwenden können, gibt es den Auswählen-Dialog. Dieser findet sich im Kontextmenü (Rechtsklick auf ein Element). So führt der Auswählen-Dialog einer Swimlane zur Liste der Bearbeiter oder der eines Systems zur Liste der Systeme. Aus der geöffneten Liste kann dann ein Element ausgewählt werden. Die Spalte "Type" gibt an, ob das Element lokal (Local) aus dem Modell stammt, oder ob es aus dem MongoDB-Repository (Mongo) kommt.
 
-![RepositoryAuswählen](https://user-images.githubusercontent.com/105418212/200839703-d7f73b0a-c09b-477f-9c0b-372af03d3435.PNG)
+![RepositoryAuswählen](./images/repository/repository_auswahl.png)
 
 Für Aufgaben in der EPK oder BPMN-Notation gibt es die Vokabularfunktionalität. Diese setzt ebenfalls auf die Begriffe des Repositories.
 Näheres dazu kann unter der [Wiki Seite: Vokabular](https://github.com/SemTalkOnline/SemTalkOnline_DE/wiki/Vokabular) nachgelesen werden.
@@ -38,5 +38,5 @@ Näheres dazu kann unter der [Wiki Seite: Vokabular](https://github.com/SemTalkO
 
 # Repository konfigurieren
 Eingebunden wird ein Repository mit Hilfe der SemTalk-Optionen im MongoDB-Tab. Die Default-Datenbank besitzt ein Repository, das in der Datenbank "repository" abgelegt ist.
-![RepositoryOptionen](https://user-images.githubusercontent.com/105418212/200634996-db858e86-80c0-4018-829b-ff314029c617.PNG)
+![RepositoryOptionen](./images/repository/repository_optionen.png)
 
