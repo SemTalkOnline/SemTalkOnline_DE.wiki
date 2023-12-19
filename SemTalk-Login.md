@@ -12,7 +12,7 @@ Zusätzlich gibt es unterschiedliche Rollen, die der Benutzer einnehmen kann.
 * **Publikator:** Diese Rolle darf Prozessmodelle für Prozessportale veröffentlichen.
 
 ### Microsoft 365 (MS365 Anmelden)
-- Sowohl bei Login als auch bei Registrierung kann der Vorgang alternativ über einen Microsoft 365 Account durchgeführt werden. Wird der Button geklickt werden Sie aufgefordert sich auf Ihrem MS365 Account anzumelden und werden danach mit diesem Account auf der SemTalk Online Datenbank registriert. SemTalk Online speichert dafür Ihre E-Mail Adresse und den hinterlegten Namen. Ein extras Passwort wird nicht benötigt.
+Sowohl bei Login als auch bei Registrierung kann der Vorgang alternativ über einen Microsoft 365 Account durchgeführt werden. Wird der Button geklickt werden Sie aufgefordert sich auf Ihrem MS365 Account anzumelden und werden danach mit diesem Account auf der SemTalk Online Datenbank registriert. SemTalk Online speichert dafür Ihre E-Mail Adresse und den hinterlegten Namen. Ein extras Passwort wird nicht benötigt.
 Nachdem Sie registriert sind können Sie auf der Anmeldeseite über den MS365 Button den Loginprozess durchführen. Die Authentifizierung läuft auf diese Art ausschließlich über die Authentifizierungsstellen von Microsoft 365. 
 
 
