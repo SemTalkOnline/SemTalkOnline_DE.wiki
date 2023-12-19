@@ -12,7 +12,7 @@ Klassen in Ontologien können aber auch in Anlehnung an den UML-Standard als Rec
 
 Um diese Darstellungsform (UML-Notation) zu erhalten, muß in den allgemeinen Optionen das Häkchen bei "UML Klasen Shape in Ontologien" gesetzt sein.
 
-![Toggle_ClassShape_ontologien](https://github.com/SemTalkOnline/SemTalkOnline_DE/assets/122447826/4ade17c7-331b-4184-b2aa-6ee7d50ec306)
+![Toggle_ClassShape_ontologien](./images/Ontologien/Toggle_ClassShape_ontologien.png)
 
 **Hinweis:** Die Standardfarbgebung kann jederzeit durch den Anwender geändert werden.
 
