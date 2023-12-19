@@ -6,10 +6,10 @@ Unterschieden wird weiterhin in:<BR>
 **Swimlanes**: repräsentieren Bearbeiter. Das können, je nach Detaillierungsgrad Personen, Rollen oder auch kleinere Organisationseinheiten sein.
 
 Ein Pool mit der Organisation "Semtation" umfasst im Beispiel zwei Swimlanes ("IT-Abteilung" und "Einkauf").
-![Pool](https://user-images.githubusercontent.com/105418212/198684477-335367ec-7ba1-4fe0-9cb3-aedea3bdc506.PNG)
+![Pool](./images/Swimlanes_Pool.png)
 
 Eine alleinstehende Swimlane.
-![Swimlane](https://user-images.githubusercontent.com/105418212/198684682-7d5961ac-384e-4e98-a95c-a3626451085f.PNG)
+![Swimlane](./images/Swimlanes_SingleLane.png)
 
 
 **Swimlanes und Pools** können angelegt werden durch:
@@ -29,4 +29,4 @@ Swimlanes lassen sich zu- und aufklappen:
 
 _**Achtung:**_ Wenn eine Swimlane gelöscht wird, werden automatisch alle Shapes mit entfernt, die sich in der Swimlane befunden haben. 
 
-![SwimlaneMenü](https://user-images.githubusercontent.com/105418212/198686241-a4b28f94-9901-4b96-84a4-9de3015c5f91.PNG)
+![SwimlaneMenü](./images/Swimlanes_loeschen.png)
