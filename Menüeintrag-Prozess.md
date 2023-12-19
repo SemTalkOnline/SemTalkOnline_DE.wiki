@@ -1,5 +1,5 @@
 
-![ProzessMenü](https://user-images.githubusercontent.com/105418212/197216721-eb36119f-fef8-40df-8d50-fb3ddffa6553.PNG)
+![Menüeintrag Prozess](./images/Menueeintrag_Prozess.png)
 
 
 Der Menüeintrag "Prozess" erlaubt es dem Anwender, grundsätzliche Arbeiten am Prozess durchzuführen.

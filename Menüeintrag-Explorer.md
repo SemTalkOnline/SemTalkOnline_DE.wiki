@@ -9,7 +9,7 @@ Menüpunkte:
 * Zustände
 * Diagrammtyp
 
-![Explorer](https://user-images.githubusercontent.com/105418212/194061395-ca7013bc-bd04-4eaa-afba-4fbf3d7d8300.PNG)
+![Menüeintrag Explorer](./images/Menueeintrag_Explorer.png)
 
 Allerdings ist für alle Menüpunkte, bis auf Diagramme und Objekte, eine Administratorrolle notwendig, da diese Menüs genutzt werden können, um das Metamodell und die Funktionsweise der jeweiligen Notation anzupassen.
 
