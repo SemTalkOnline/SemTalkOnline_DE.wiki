@@ -64,6 +64,7 @@ An dieser Stelle wird zur Unterstüzung ein kleines Beispiel gegen, wie verschie
 
 Ziel soll folgende Hintergrundseite sein:
 ![Hintergrundseite Beispiel](./images/hintergrund/HintergrundseitebeispielDiagramm.png)
+Im Ansicht Tab der Optionen ist A4 und Querformat eingestellt.
 Die Kopfzeile bleibt in der Auslieferkonfiguration mit Diagrammname und Logo in der rechten Ecken.
 Für die Fußzeile wird die Seitennummer mit beschreibenem Feld eingefügt, das letzte Änderungsdatum und ein Kommentar zum Diagramm.
 
