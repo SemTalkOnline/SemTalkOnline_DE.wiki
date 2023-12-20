@@ -51,6 +51,6 @@ Wenn das Objekt aus der Modelldatei entfernt werden soll, kann ein Shape, welche
 
 ![Objekt6](./images/arbeit_mit_Objekten_objekten_object6.png)
 
-Gibt es Objekte, die nicht auf einem Zeichenblatt zu finden sind, kann der Menüpunkt "Explorer" --> "Objekte" genutzt werden. Dieser ist jedoch nur für Benutzer mit Administrationsrolle zugänglich. Dort lassen sich alle Objekte des Modells mittels einer Baumstruktur einsehen. Systeme sind beispielsweise unter Teilnehmer zu finden. Wird "Teilnehmer"-->"Systeme" aufgeklappt, werden alle System-Objekte angezeigt und können über das 3-Punkte Menü gelöscht werden.
+Gibt es Objekte, die nicht auf einem Zeichenblatt zu finden sind, kann der Menüpunkt "Explorer" --> "Objekte" genutzt werden. Dort lassen sich alle Objekte des Modells mittels einer Baumstruktur einsehen. Systeme sind beispielsweise unter Teilnehmer zu finden. Wird "Teilnehmer"-->"Systeme" aufgeklappt, werden alle System-Objekte angezeigt und können über das 3-Punkte Menü gelöscht werden.
 
 ![Objekt7](./images/arbeit_mit_Objekten_objekten_object7.png)
