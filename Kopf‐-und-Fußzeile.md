@@ -90,7 +90,7 @@ Die 3 markierten Einträge sind diejenigen die für Schritt 4, 5 und 6 gewählt 
 Mit OK wird der Vorgang abgeschlossen.
 ![Hintergrundseite Beispiel Feld: Seitennummer](./images/hintergrund/HintergrundseitebeispielPagenumber.png)
 
-5. Das letzte Änderungsdatum wird analog angelegt. Die X Koordinate muss diesmal auf 150 gesetzt werden, die die beiden vorherigen Felder zusammen auf die Breite von 150 kommen und als Breite kann diesmal wieder 100 gewählt werden. Im Textfeld wird "Document: Geändert" aus gewählt.
+5. Das letzte Änderungsdatum wird analog angelegt. Die X Koordinate muss diesmal auf 150 gesetzt werden, da die beiden vorherigen Felder zusammen auf die Breite von 150 kommen und als Breite kann diesmal wieder 100 gewählt werden. Im Textfeld wird "Document: Geändert" aus gewählt.
 ![Hintergrundseite Beispiel Feld: Geändert](./images/hintergrund/HintergrundseitebeispielModified.png)
 
 Mit OK wird der Vorgang wieder abgeschlossen.
