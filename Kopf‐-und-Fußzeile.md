@@ -74,8 +74,8 @@ Für die Fußzeile wird die Seitennummer mit beschreibenem Feld eingefügt, das 
 2. Die Fußzeile soll kleiner sein als die Kopfzeile. Daher wird die Zeile mit der ID pageFooter markiert und der Stift Button zum editieren gedrückt. Im Feld Höhe wird der Wert auf 40 geändert und mit OK bestätigt.
 3. Es wird ein Feld mit der Beschriftung "Seite" eingefügt. Dafür wird ein neuer Eintrag über "+" angelegt, eine beliebige aber einzigartige ID vergeben und die Position eingestellt. Da das Feld in der Fußzeile links oben sein soll wird auf Fußzeile mit der Orientierung Links eingestellt. 
 Die Felder X und Y könne benutzt werden um exakte Positionierung auf Pixelebene innerhalb der Fußzeile vorzunehmen. Im Falle dieses Feldes sind die Werte 0 und 0. Die Breite sollte je nach Textlänge passend gewählt werden. Im Beispiel sind es 100. Die Höhe wird passend zur Fußzeile auf 40 festgesetzt.
-Das Anlegen wird mit OK abgeschlossen.
 Als Text für das Feld soll das Wort "Seite" fest eingestellt werden. Dafür kann entweder direkt in das Feld text geschrieben werden oder wie im Beispiel aus der Auswahlliste der Textwert "Seite" ausgewählt werden. Dieser existiert bereits in SemTalk Online und ist daher auch mehrsprachig vorhanden und lässt sich auch für die Hintergrundseite wiederverwenden. (Im Feld steht danach die interne Bezeichnung dafür)
+Das Anlegen wird mit OK abgeschlossen.
 
 ![Hintergrundseite Beispiel Text Seite](./images/hintergrund/HintergrundseitebeispielPagenumberText.png)
 
