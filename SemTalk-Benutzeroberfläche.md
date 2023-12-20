@@ -1,5 +1,5 @@
 
-![SemTalkOberfläche](./images/SemTalkBenutzerOberflaeche.png)
+![SemTalk Überblick Oberfläche Editor](./images/SemTalkBPMNStart.PNG)
 
 
 Die SemTalk Online Benutzeroberfläche besteht aus:
@@ -8,10 +8,10 @@ Die SemTalk Online Benutzeroberfläche besteht aus:
 
 **Werkzeugleiste**: Schnellzugriff auf die wichtigsten Funktionen
 
-**Verschiebe- und Zoomfenster**: Ermöglicht übersichtlicheres Arbeiten
+**Verschiebe- und Zoomfenster (Pan & Zoom)**: Ermöglicht übersichtlicheres Arbeiten
 
-**Diagramm**: Das Zeichenblatt, auf dem modelliert wird
+**Diagramm/Zeichenblatt**: Das Zeichenblatt, auf dem modelliert wird
 
 **Schablone mit Shapes**: Alle nutzbaren Shapes zur Modellierung werden angezeigt. 
 
-**Swimlanes mit Prozesselementen**: Shapes, die zum erstellten Modell gehören, werden auf dem Diagramm via drag and drop angeordnet.
+**Prozesselementen**: Shapes, die zum erstellten Modell gehören, werden auf dem Diagramm via drag and drop angeordnet.
