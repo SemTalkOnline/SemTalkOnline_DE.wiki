@@ -80,7 +80,7 @@ Das Anlegen wird mit OK abgeschlossen.
 ![Hintergrundseite Beispiel Text Seite](./images/hintergrund/HintergrundseitebeispielPagenumberText.png)
 
 4. Nun soll die eigentliche Seitennummer eingefügt werden. Es wird wieder ein neuer Eintrag erzeugt und wie auch in Schritt 3 die Positon eingestellt. Diesmal wird jedoch die X Koordinate auf 100 gesetzt, da das erste Feld eine Breite von 100 Pixeln hatte und das neue Feld direkt dahinter platziert werden soll. Bei der Breite vom neuen Feld wird diesmal nur 50 eingestellt, da die Seitennummer weniger Platz benötigt. 
-Um die Seitennummer des jeweiligen Diagramms zu bekommen muss im Auswahlfeld Textfeld "Diagramm: Gliederung" gewählt werden. (falls das nicht vorhanden ist, sind die Seiten noch nicht nummeriert. Kann über den Menüpunkt Diagramm --> Indizierung nachgeholt werden)
+Um die Seitennummer des jeweiligen Diagramms zu bekommen muss im Auswahlfeld Textfeld "Diagramm: Gliederung" gewählt werden. (falls das nicht vorhanden ist, sind die Seiten noch nicht nummeriert. Kann über den Hauotmenüpunkt Diagramm --> Indizierung nachgeholt werden)
 Auch im Textfeld wird der interne Bezeichner stehen. In der Auswahlbox sieht es wie folgt aus:
 
 ![Hintergrundseite Beispiel Textfeldauswahl](./images/hintergrund/HintergrundseitebeispielTextfeldauswahl.png)
