@@ -100,7 +100,7 @@ Mit OK wird der Vorgang wieder abgeschlossen.
 Nun ist die Hintergrundseite fertig. 
 Das Beispiel kann als [als JSON Datei](./Support/HintergrundseiteBeispiel.json) abgerufen werden und im Kopf- und Fußzeilen Dialog importiert werden.
 
-Als Trick für die Positionierung empfiehlt es sich während der Erstellung mit Rändern zu arbeiten. So kann im Feld Formattierung das Attribut strokeColor auf schwarz gesetzt werden (strokeColor=black;) um einen schwarzen Rand um das Feld zu bekommen. Das kann hilfreich sein während einzelne Felder angeordnet werden, um die genaue Größe und Position auch auf dem Zeichenblatt zu sehen.
+Als Trick für die Positionierung empfiehlt es sich während der Erstellung mit Rändern zu arbeiten. So kann im Feld Formattierung das Attribut strokeColor auf schwarz gesetzt werden (strokeColor=black;) um einen schwarzen Rand um das Feld zu bekommen. Das kann hilfreich sein während einzelne Felder angeordnet werden, um die genaue Größe und Position auch auf dem Zeichenblatt zu sehen. Am Ende der Arbeit kann der Rand dann wieder entfernt werden.
 ![Hintergrundseite Beispiel Schwarzer Rand](./images/hintergrund/HintergrundseitebeispielStroke.png)
 ![Hintergrundseite Beispiel Schwarzer Rand sichtbar](./images/hintergrund/HintergrundseiteBeispielStrokeDiagramm.png)
 
