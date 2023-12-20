@@ -67,6 +67,8 @@ Ziel soll folgende Hintergrundseite sein:
 Die Kopfzeile bleibt in der Auslieferkonfiguration mit Diagrammname und Logo in der rechten Ecken.
 Für die Fußzeile wird die Seitennummer mit beschreibenem Feld eingefügt, das letzte Änderungsdatum und ein Kommentar zum Diagramm.
 
+![Hintergrundseite Beispiel](./images/hintergrund/Hintergrundseitebeispiel.png)
+
 1. Grundlage sind immer die Einträge mit der ID pageHeader und pageFooter. Diese sind die Container für alle anderen Felder.
 2. Die Fußzeile soll soll kleiner sein als die Kopfzeile. Daher wird die Zeile mit der ID pageFooter markiert und der Stift Button zum editieren gedrückt. Im Feld Höhe wird der Wert auf 40 geändert und mit OK bestätigt.
 3. Es wird ein Feld mit der Beschriftung "Seite" eingefügt. Dafür wird ein neuer Eintrag über "+" angelegt, eine beliebige aber einzigartige ID vergeben und die Position eingestellt. Da das Feld in der Fußzeile links oben sein soll wird auf Fußzeile mit der Orientierung Links eingestellt. 
