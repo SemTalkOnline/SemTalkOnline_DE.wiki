@@ -102,7 +102,7 @@ Das Beispiel kann als [als JSON Datei](./Support/HintergrundseiteBeispiel.json) 
 
 Als Trick für die Positionierung empfiehlt es sich während der Erstellung mit Rändern zu arbeiten. So kann im Feld Formattierung das Attribut strokeColor auf schwarz gesetzt werden (strokeColor=black;) um einen schwarzen Rand um das Feld zu bekommen. Das kann hilfreich sein während einzelne Felder angeordnet werden, um die genaue Größe und Position auch auf dem Zeichenblatt zu sehen.
 ![Hintergrundseite Beispiel Schwarzer Rand](./images/hintergrund/HintergrundseitebeispielStroke.png)
-![Hintergrundseite Beispiel Feld: Kommentar](./images/hintergrund/HintergrundseitebeispielStrokeDiagramm.png)
+![Hintergrundseite Beispiel Schwarzer Rand sichtbar](./images/hintergrund/HintergrundseiteBeispielStrokeDiagramm.png)
 
 
 
