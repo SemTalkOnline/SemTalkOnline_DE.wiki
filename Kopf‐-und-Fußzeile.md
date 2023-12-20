@@ -71,7 +71,7 @@ Für die Fußzeile wird die Seitennummer mit beschreibenem Feld eingefügt, das 
 ![Hintergrundseite Beispiel](./images/hintergrund/Hintergrundseitebeispiel.png)
 
 1. Grundlage sind immer die Einträge mit der ID pageHeader und pageFooter. Diese sind die Container für alle anderen Felder.
-2. Die Fußzeile soll soll kleiner sein als die Kopfzeile. Daher wird die Zeile mit der ID pageFooter markiert und der Stift Button zum editieren gedrückt. Im Feld Höhe wird der Wert auf 40 geändert und mit OK bestätigt.
+2. Die Fußzeile soll kleiner sein als die Kopfzeile. Daher wird die Zeile mit der ID pageFooter markiert und der Stift Button zum editieren gedrückt. Im Feld Höhe wird der Wert auf 40 geändert und mit OK bestätigt.
 3. Es wird ein Feld mit der Beschriftung "Seite" eingefügt. Dafür wird ein neuer Eintrag über "+" angelegt, eine beliebige aber einzigartige ID vergeben und die Position eingestellt. Da das Feld in der Fußzeile links oben sein soll wird auf Fußzeile mit der Orientierung Links eingestellt. 
 Die Felder X und Y könne benutzt werden um exakte Positionierung auf Pixelebene innerhalb der Fußzeile vorzunehmen. Im Falle dieses Feldes sind die Werte 0 und 0. Die Breite sollte je nach Textlänge passend gewählt werden. Im Beispiel sind es 100. Die Höhe wird passend zur Fußzeile auf 40 festgesetzt.
 Das Anlegen wird mit OK abgeschlossen.
