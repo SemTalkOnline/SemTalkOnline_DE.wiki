@@ -48,7 +48,7 @@ Formatierung:
 
 ![Hintergrundseiten Editier Dialog](./images/hintergrund/HintergrundseiteEdit.png)
 
-Der Editierdialog kann entweder über das Markieren eines bestehenden Eintrages und dann durch Klick auf das Shift-Icon im Menü aufgerufen werden, oder durch den + Button, um einen neuen Eintrag zu erzeugen.
+Der Editierdialog kann entweder über das Markieren eines bestehenden Eintrages und dann durch Klick auf das Stift-Icon im Menü aufgerufen werden, oder durch den + Button, um einen neuen Eintrag zu erzeugen.
 
 ### Übernehmen einer Hintergrundseite für eine Datei
 
