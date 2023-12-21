@@ -3,7 +3,7 @@ SemTalk Online erlaubt das individuelle Gestalten von Kopf- und Fußzeilen für 
 ## Hintergrundseiten einrichten
 
 Da sich die Elemente einer Hintergrundseite an der Zeichenblattgröße orientieren, ist es notwendig, Zeichenblattgröße sowie Ausrichtung einzustellen. 
-Siehe dafür [Wiki Seite: Zeichenblattformat]
+Siehe dafür [Wiki Seite: Zeichenblattformat](https://github.com/SemTalkOnline/SemTalkOnline_DE/wiki/Zeichenblattformat)
 
 Ist ein Zeichenblattformat definiert, kann die Anzeige der Hintergrundseite mit Kopf- und Fußzeile aktiviert werden. Dafür muss die Checkbox "Kopfzeile & Fußzeile" in den SemTalk-Optionen (Zahnrad rechts oben --> Ansicht) gesetzt werden.
 
