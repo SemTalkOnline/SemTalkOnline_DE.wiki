@@ -2,14 +2,14 @@ SemTalk Online erlaubt das individuelle Gestalten von Kopf- und Fußzeilen für 
 
 ## Hintergrundseiten einrichten
 
-Das sich die Elemente eine Hintergrundseite an der Zeichenblattgröße orientieren, ist es notwendig Zeichenblattgröße sowie Ausrichtung einzustellen. 
+Da sich die Elemente einer Hintergrundseite an der Zeichenblattgröße orientieren, ist es notwendig, Zeichenblattgröße sowie Ausrichtung einzustellen. 
 Dafür siehe [Wiki Seite: Zeichenblattformat](./images/Zeichenblattformat.png)
 
-Ist ein Zeichenblattformat definiert, kann die Anzeige der Hintergrundseite mit Kopf- und Fußzeile aktiviert werden. Dafür muss die Checkbox "Kopfzeile & Fußzeile" in dem SemTalk Optionen (Zahnrad rechts oben --> Ansicht) gesetzt werden.
+Ist ein Zeichenblattformat definiert, kann die Anzeige der Hintergrundseite mit Kopf- und Fußzeile aktiviert werden. Dafür muss die Checkbox "Kopfzeile & Fußzeile" in den SemTalk-Optionen (Zahnrad rechts oben --> Ansicht) gesetzt werden.
 
 ![Hintergrundseiten Optionseinstellung](./images/hintergrund/Hintergrundoptionen.png)
 
-SemTalk Online liefert eine Beispielhintergrundseite mit Diagrammname und SemTalk Logo in der Kopfzeile.
+SemTalk Online liefert eine Beispielhintergrundseite mit Diagrammname und SemTalk-Logo in der Kopfzeile.
 
 ## Hintergrundseiten anpassen
 
@@ -26,7 +26,7 @@ Im geöffneten Dialog können die Elemente einer Hintergrundseite angelegt, bear
 Eine Hintergrundseite besteht aus mehreren Anzeigefeldern, die dynamisch oder durch feste Vorgaben befüllt werden können. 
 Vorhandene Felder werden im geöffneten Dialog tabellenartig aufgelistet.
 
-Die wichtigsten Felder sind die Kopf- und Fußzeile (IDs pageHeader und pageFooter). Diese sind bereits vordefiniert und dürfen nicht gelöscht werden, da sie alle weiteren Elemente beinhalten. Sie dürfen jedoch bearbeitet werden um beispielsweise Größe oder Orientierung anzupassen.
+Die wichtigsten Felder sind die Kopf- und Fußzeile (IDs "pageHeader" und "pageFooter"). Diese sind bereits vordefiniert und dürfen nicht gelöscht werden, da sie alle weiteren Elemente beinhalten. Sie dürfen jedoch bearbeitet werden, um beispielsweise Größe oder Orientierung anzupassen.
 
 Jedes Feld einer Hintergrundseite hat eine Reihe von Eigenschaften.
 - ID: Ein eindeutiger Bezeichner des Feldes
