@@ -11,6 +11,8 @@ Ist ein Zeichenblattformat definiert, kann die Anzeige der Hintergrundseite mit 
 
 SemTalk Online liefert dann eine Beispielhintergrundseite mit Diagrammname und SemTalk-Logo in der Kopfzeile.
 
+**Hinweis:** Möglicherweise muß man das pan/zoom - Werkzeug verwenden, um das Logo in der rechten oberen Ecke sichtbar zu machen.
+
 ## Hintergrundseiten anpassen
 
 Um eine Hintergrundseite auf individuelle Bedürfnisse anzupassen, gibt es einen Editor für Kopf- und Fußzeile. Dieser wird über den Menüpunkt "Extras --> Anpassen --> Kopfzeile/Fußzeile" aufgerufen.
