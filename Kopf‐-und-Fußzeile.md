@@ -41,7 +41,7 @@ Jedes Feld einer Hintergrundseite (vgl. Screenshot) hat eine Reihe von Eigenscha
 - text und textL: Spracheinträge, die es in SemTalk Online gibt, können genutzt werden, um Felder mit Inhalt zu füllen, z.B. als Beschriftung von anderen Felder. Dies hat den Vorteil, dass bei Nutzung dieser Einträge auch gleich eine Übersetzung in andere Sprachen integriert ist.
 - Bild: Hier kann ein in das Base64-Format konvertiertes Bild eingetragen werden, welches dann im Feld angezeigt wird. <BR>
 Über einen Konverter wie https://base64.guru/converter/encode/image kann ein Bild in eine Base64-Zeichenfolge umgewandelt und dann in das Feld der Hintergrundseite eingefügt werden.
-<BR>
+
 **Achtung:** für eine erfolgreiche Konvertierung in das base64-Format muß bei Verwendung des o.g. Werkzeugs zwingend darauf geachtet werden, dass die Option "Output Format" auf den Wert "Data URI -- data:content/type;base64" eingestellt wird.
 
 ![base64 output format](./images/hintergrund/Base64-Format.png)
