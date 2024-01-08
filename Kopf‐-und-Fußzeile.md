@@ -43,8 +43,9 @@ Jedes Feld einer Hintergrundseite (vgl. Screenshot) hat eine Reihe von Eigenscha
 Über einen Konverter wie https://base64.guru/converter/encode/image kann ein Bild in eine Base64-Zeichenfolge umgewandelt und dann in das Feld der Hintergrundseite eingefügt werden.
 <BR>
 **Achtung:** für eine erfolgreiche Konvertierung in das base64-Format muß bei Verwendung des o.g. Werkzeugs zwingend darauf geachtet werden, dass die Option "Output Format" auf den Wert "Data URI -- data:content/type;base64" eingestellt wird.
+
 ![base64 output format](./images/hintergrund/Base64-Format.png)
-<BR>
+
 **Formatierung:**
 - Bereich: Bestimmt, ob das Feld in Kopf- oder Fußzeile angezeigt wird.
 - Orientierung: Bestimmt, wie das Feld innerhalb des Bereichs ausgerichtet wird.
