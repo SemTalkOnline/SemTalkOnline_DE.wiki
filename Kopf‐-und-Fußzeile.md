@@ -74,16 +74,16 @@ An dieser Stelle wird zur Unterstützung ein kleines Beispiel gegeben, wie versc
 Das Ziel soll folgende Hintergrundseite sein:
 ![Hintergrundseite Beispiel](./images/hintergrund/HintergrundseitebeispielDiagramm.png)
 Im Ansicht-Tab der Optionen ist "A4" und "Querformat" als Zeichenformat eingestellt.
-Die Kopfzeile bleibt in der Auslieferkonfiguration mit Diagrammname und Logo in der rechten Ecken.
-Für die Fußzeile wird die Seitennummer mit beschriebenem Feld, das letzte Änderungsdatum und ein Kommentar zum Diagramm eingefügt.
+Die Kopfzeile bleibt in der Auslieferkonfiguration mit Diagrammname und Logo in der rechten oberen Ecke.
+Für die Fußzeile wird die aktuelle Seitennummer sowie die Gesamtzahl aller Seiten, das letzte Änderungsdatum und ein Kommentar zum Diagramm eingefügt.
 
 ![Hintergrundseite Beispiel](./images/hintergrund/Hintergrundseitebeispiel.png)
 
 1. Grundlage sind immer die Einträge mit der ID "pageHeader" und "pageFooter". Diese sind die Container für alle anderen Felder.
-2. Die Fußzeile soll kleiner sein als die Kopfzeile. Daher wird die Zeile mit der ID "pageFooter" markiert und der Stift-Button zum Editieren gedrückt. Im Feld Höhe wird der Wert auf 40 geändert und mit OK bestätigt.
+2. Die Fußzeile soll kleiner sein als die Kopfzeile. Dafür wird die Zeile mit der ID "pageFooter" markiert und der Stift-Button zum Editieren gedrückt. Im Feld "Höhe" wird der Wert auf 40 Pixel geändert und mit OK bestätigt.
 3. Es wird ein Feld mit der Beschriftung "Seite" eingefügt. Dafür wird ein neuer Eintrag über "+" angelegt, eine beliebige aber eindeutige ID vergeben und die Position eingestellt. Da sich das Feld in der Fußzeile links oben befinden soll, wird auf Fußzeile mit der Orientierung "Links" eingestellt. 
-Die Felder X und Y können benutzt werden, um eine exakte Positionierung auf Pixelebene innerhalb der Fußzeile vorzunehmen. Im Falle dieses Feldes sind die Werte X=0 und Y=0 voreingestellt. Die Breite sollte je nach Textlänge passend gewählt werden. Im Beispiel ist die Breite 100. Die Höhe wird passend zur Fußzeile auf 40 festgesetzt.
-Als Text für das Feld soll das Wort "Seite" fest eingestellt werden. Dafür kann entweder direkt in das Feld "text" geschrieben werden oder, wie im Beispiel aus der Auswahlliste, der Textwert "Seite" ausgewählt werden. Dieser existiert bereits in SemTalk Online und ist daher auch mehrsprachig vorhanden, so dass er sich auch für die Hintergrundseite wiederverwenden läßt. (Im Feld steht danach die interne Bezeichnung dafür)
+Die Felder X und Y können benutzt werden, um eine exakte Positionierung auf Pixelebene innerhalb der Fußzeile vorzunehmen. Im Falle dieses Feldes sind die Werte X=0 und Y=0 voreingestellt. Die Breite sollte je nach Textlänge passend gewählt werden. Im Beispiel ist die Breite 100 Pixel. Die Höhe wird passend zur Fußzeile auf 40 Pixel festgesetzt.
+Als Text für das Feld soll das Wort "Seite" fest eingestellt werden. Dafür kann entweder direkt in das Feld "text" geschrieben werden oder, wie im Beispiel aus der Auswahlliste, der Textwert "Seite" ausgewählt werden. Dieser existiert bereits in SemTalk Online und ist daher mehrsprachig vorhanden, so dass er sich auch für die Hintergrundseite wiederverwenden läßt. (Im Feld steht danach die interne Bezeichnung dafür)
 Das Anlegen wird mit OK abgeschlossen.
 
 ![Hintergrundseite Beispiel Text Seite](./images/hintergrund/HintergrundseitebeispielPagenumberText.png)
