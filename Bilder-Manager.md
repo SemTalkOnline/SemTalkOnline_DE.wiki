@@ -4,7 +4,7 @@ SemTalk Online erlaubt das Integrieren von Bildern in die Modellseiten zur visue
 
 Dafür haben die meisten Schablonen ein Symbol namens "Bild" was auf dem Zeichenblatt platziert werden kann. Dieses Symbol dient als Container zur Darstellung des Bildes.
 
-![Bildsymbol in der Schablone](./images/bildermanager/bildschablone.png)
+![Bildsymbol in der Schablone](./images/bildermanager/bildschablone.PNG)
 
 Die Integration der eigentlichen Bilddatei kann auf unterschiedliche Arten erfolgen:
 
