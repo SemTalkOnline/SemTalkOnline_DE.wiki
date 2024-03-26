@@ -31,7 +31,7 @@ Mit Enter oder klick an eine andere Stelle wird die Url übernommen und das Bild
 
 Ist ein Bild Symbol auf dem Zeichenblatt platziert, kann mit Rechtsklick --> Formatierung (oder Menü Symbol-->Formatierung) der Formatierungsdialog geöffnet werden. Dieser besitzt den Tab "Bild".
 
-![Formatierung Tab Bild öffnen](./images/bildermanager/bildformatierung.png)
+![Formatierung Tab Bild öffnen](./images/bildermanager/bildformatierung.PNG)
 
 Hier kann entweder ein externer Hyperlink angegeben werden oder eine nach base64 konvertierte Bilddatei eingebettett werden. Dazu lesen Sie bitte wieder den Abschnitt: [Bilder nach base64 konvertieren](./Bilder-Manager#bilder-nach-base64-konvertieren)!
 
@@ -47,7 +47,7 @@ Wird im Feld ID ein Name für das Bild eingetragen ist das angelegte Bild danach
 Über den Menüpunkt Extras --> Anpassen --> Bildermanager wird der Bildermanager geöffnet.
 ![BilderManager öffnen](./images/bildermanager/bildermanager.png)
 
-![BilderManager Oberfläche](./images/bildermanager/bildermanagercontrol.png)
+![BilderManager Oberfläche](./images/bildermanager/bildermanagercontrol.PNG)
 
 Im nun geöffneten Fenster werden dann alle existierenden Bilder der Datei mit Namen, Inhalt, Größe und ob es bereits in der Datei gespeichert ist aufgelistet. 
 Für das Arbeiten mit Bildern bietet die Menüleiste verschiedenste Optionen.
@@ -80,7 +80,7 @@ Werden viele als base64 eingebettete Bilder verwendet gilt es auch ein Auge auf 
 Um ein Bild in einem SemTalk Online Modell einzubetten muss die Datei in eine base64 Zeichenkette umkonvertiert werden.
 SemTalk Online bietet dafür kein eigenes Konvertierungswerkzeug an, sondern verlinkt auf ein freizugängliches unter https://base64.guru/converter/encode/image. Konverter anderer Anbieter können aber ebenso genutzt werden.
 
-![base64 konvertieren](./images/bildermanager/konverter.png)
+![base64 konvertieren](./images/bildermanager/konverter.PNG)
 
 Für die Konvertierung muss das Bild einmal in den Konvertierungsservice hochgeladen werden, das Output Format auf "Data URI -- data:content/type;base64" gestellt werden und dann der Encode Knopf gedrückt werden. 
 Das Ergebnis kann dann nach SemTalk Online in das Feld "Bild" kopiert werden. Hat der Vorgang geklappt zeigt SemTalk Online auch direkt eine Vorschau des Bildes im Dialog an.
