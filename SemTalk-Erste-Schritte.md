@@ -28,7 +28,7 @@ Eine ausführlichere Erklärung zum Registrierungsbildschirm ist hier zu finden:
 
 ![SemTalk Überblick Oberfläche Editor](./images/SemTalkBPMNStart.PNG)
 
-## Schablone und Verschiebe- und- Zoom Fenster
+## Schablone, Verschiebe- und- Zoom Fenster und Weiteres
 
 Wichtige Werkzeuge um Prozessmodelle erfolgreich erstellen zu können, sind die Schablone mit den Modellierungselementen und das Verschiebe- und- Zoomfenster.
 Je nach Grundkonfiguration der Applikation und Vorliebe des Nutzer können diese Werkzeuge jedoch angepasst werden.
@@ -63,9 +63,12 @@ Diese werden auf anderen Wiki Seiten detailiert beschrieben. Folgen Sie den Link
 
 ## Anfänge in der Modellierung
 
+SemTalk Online arbeitet modellbasiert, d.h. über Datei-->Neu werden neue Dateien erzeugt, die der entsprechend gewählten Notation angehören.
+Jede Datei kann mehrere Daigrammseiten beinhalten, welche wiederum mit den eigentlich Modellen gefüllt werden.
+
 ![SemTalk Überblick Modellierung Editor](./images/SemTalkBPMNStartEditor.PNG)
 
-Um ein Prozessmodell aufbauen zu können, sind folgende Vorgehensweise relevant:
+Um ein Prozessmodell aufbauen zu können, sind folgende Vorgehensweisen grundsätzlich relevant:
 
 - Aus der Schablone können Symbole auf das Zeichenblatt gezogen und so Modelle aufgebaut werden
 - Durch Doppelklick auf ein Objekt kann ein Name schnell verändert werden, alternativ über die Objekteigenschaften
@@ -73,8 +76,12 @@ Um ein Prozessmodell aufbauen zu können, sind folgende Vorgehensweise relevant:
   - Alternativ über “Objekt” im Menü-Band
 - Kanten können durch gedrückte-Linke Maustaste von der Mitte des Objektes aus auf weitere Objekte gezogen werden.
 - Wird der Mauszeiger auf ein vorhandenes Symbol bewegt, wird dem Benutzer die sogenannte Schnellschablone rechts neben dem Symbol angezeigt. Durch Klick auf eines der Elemente können sehr schnell weitere Symbole angelegt werden, welche auch direkt mit dem Ausgangselement verknüpft sind.
+- Um einen Unterprozess zu erzeugen, werden in SemTalk Online Verfeinerungen an Aufgaben erzeugt. [Wiki Seite: Verfeinerungen](https://github.com/SemTalkOnline/SemTalkOnline_DE/wiki/Verfeinerungen)
+- Das Aussehen von Symbolen, kann mit zahlreichen Formatierungsoptionen geändert werden. Mehr dazu lässt sich auf einer separaten Seite nachlesen: [Wiki Seite: Formatierung](https://github.com/SemTalkOnline/SemTalkOnline_DE/wiki/Formatierung)
+- Hyperlinks können an den meisten Symbolen erzeugt werden. die verschiedenen Optionen sind auf folgender Seite beschrieben: [Wiki Seite: Hyperlinks](https://github.com/SemTalkOnline/SemTalkOnline_DE/wiki/Hyperlinks)
 - Soll eine Swimlane (in der BPMN) zu einem Pool werden, welcher aus mehreren Swimlanes besteht, wird rechts auf den Kopf des Pools/der Swimlane geklickt und dort im Kontextmenü Swimlane-->Neu ausgewählt. SemTalk Online erzeugt eine neue Swimlane innerhalb des selektierten Pools/der Swimlane. 
 Soll jedoch ein neuer Pool erzeugt werden, muss das Swimlane Symbol auf der Schablone auf das Zeichenblatt geschoben werden.
+Für die Arbeit mit Pools und Swimlanes empfielt es sich zuerst alle Pools und Swimlanes zu erzeugen und grundlegend zu positionieren bevor weitere Inhalte darauf platziert werden, da spätere Umgestaltung oftmals schwierig ist aufgrund der Container Funktionalität der Pools/Swimlanes.
 
 ![SemTalk - Neue Swimlane](./images/swimlaneneu.png)
 
