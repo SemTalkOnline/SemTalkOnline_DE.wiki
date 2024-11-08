@@ -19,7 +19,7 @@ Die Menüleiste im Fenster wird ergänzt durch Icons:
 
 ![Formatierung Tabs](./images/formatierung/FormatTabs.png)
 
-#Formatierung des Symbols
+# Formatierung des Symbols
 
 ![Formatierung Tab:Symbol](./images/formatierung/FormatSymbol.png)
 
