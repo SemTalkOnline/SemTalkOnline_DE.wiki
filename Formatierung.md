@@ -38,7 +38,7 @@ Die Menüleiste im Fenster wird ergänzt durch Icons:
 - Randfarbe: Die Farbe des Randes kann gewählt werden.
 - Breite/Höhe: Die Größe des Symbols kann genau definiert werden.
 
-# Formatierung des Symbols
+# Formatierung des Textes
 
 ![Formatierung Tab: Text](./images/formatierung/FormatText.png)
 
@@ -51,3 +51,8 @@ Checkbox Verschiebbar: Ist die Checkbox aktiviert, wird am Textfeld ein gelber V
 - Ausrichten: Hier wird die Ausrichtung des Textes innerhalb des Textfeldes horizontal wie vertikal eingestellt.
 - Position: Hier kann die Position des Textfeldes auf horizontaler und vertikaler Ebene bestimmt werden.
 - Beschriftung Breite: Die Breite des Textfeldes kann separat angegeben werden. Normalerweise richtet sich die Breite nach der Breite des Symbols.
+
+# Bilder
+
+![Formatierung Tab: Bilder](./images/formatierung/FormatBild.png)
+
