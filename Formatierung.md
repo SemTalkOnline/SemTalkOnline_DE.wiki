@@ -56,3 +56,8 @@ Checkbox Verschiebbar: Ist die Checkbox aktiviert, wird am Textfeld ein gelber V
 
 ![Formatierung Tab: Bilder](./images/formatierung/FormatBild.png)
 
+Symbole können ebenfalls so formatiert werden dass sie als Bild dargestellt werden.
+Dieses Bild kann als externe Quelle, also über einen Hyperlink, eingebunden werden oder direkt als konvertiertes Base64 Format direkt im Modell eingebettet werden.
+Genaueres zur Arbeit mit Bildern ist auf der [Wiki Seite: Bilder-Manager](https://github.com/SemTalkOnline/SemTalkOnline_DE/wiki/Bilder-Manager#bilder-%C3%BCber-den-formatierungsdialog-hinzuf%C3%BCgen) beschrieben. U.a. gibt es dort auch ein Kapitel für das Einfügen von Bilder im Formatieren-Dialog.
+
+
