@@ -25,7 +25,7 @@ Innerhalb einer Modelldatei kann es mehrere Diagramme mit unterschiedlichen Diag
 
 Über den Menüeintrag "Diagramm" --> "Neu" können der Modelldatei weitere Diagramme hinzugefügt werden.
 
-![DiagrammNeu](./images/diagramme/diagramme_anlegen.png)
+![DiagrammNeu](./images/Diagramme/diagramme_anlegen1.png)
 
 SemTalk Online zeigt dann alle möglichen Diagrammtypen an. Per Mausklick kann einer dieser Typen ausgewählt und über den "Neu"-Button erstellt werden. Dabei ist es ratsam, auch immer gleich einen möglichst sprechenden Namen für das Diagramm zu wählen.
 
