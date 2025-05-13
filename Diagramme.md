@@ -51,6 +51,7 @@ Auch Diagramme haben Eigenschaften, die von einem Administrator bearbeitet oder 
 ![DiagrammSeiten](./images/Diagramme/diagramme_bearbeiten1.png)
 
 Der Diagrammname kann dort geändert werden. Aber auch andere Attribute wie Übersetzungen des Diagrammnamens können angelegt werden. Des Weiteren können Audit-Informationen (wer hat das Diagramm angelegt oder bearbeitet) eingesehen werden.
+
 ![DiagrammSeiteAktivieren](./images/Diagramme/diagramme_bearbeiten2.png)
 
 
