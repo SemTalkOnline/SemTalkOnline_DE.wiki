@@ -3,10 +3,15 @@
 # SemTalk Online App als persönlichen Tab in der Microsoft 365 Umgebung
 Benutzer können SemTalk Online als persönlichen Tab in Microsoft Produkten wie Teams oder Outlook Online einrichten. Dafür muss die SemTalk Online App aus dem "weitere Apps" Menü der jeweiligen Microsoft Applikation ausgewählt werden.
 
+Da in diesem Szenario jedoch oft 
+
 
 
 
 # SemTalk Online App als Microsoft Teams Tab
+SemTalk Online kann als Tab in einen Kanal in Microsoft Teams eingefügt werden.
+
+Mit diesem Szenario lässt sich SemTalk Online am optimalsten als gemeinsame Modellierungslösung für eine Gruppe von Personen nutzen, die an zusammen an Projekten arbeiten, da alle berechtigten Benutzer des jeweiligen Teams Zugriff auf dieselbe App mit den selben Einstellungen und Konfigurationen haben. Zusätzlich können alle Funktionalitäten eines Microsoft Teams genutzt werden, um das Erlebnis rund um die Modellierung effizienter und kollaborativer zu gestalten, z.B. Chat-Funktion, Einbinden zugehöriger Bibliotheken und anderer Informationen. Ebenfalls kann die Datenhaltung von SemTalk Online gezielt auf eine Bibliothek im entsprechenden Team eingerichtet werden. Auch andere Einstellungsmöglichkeiten können durch einen SemTalk Online Administrator für alle Nutzer der SemTalk Online Instanz vorgegeben werden.
 
 
 
