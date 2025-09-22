@@ -24,7 +24,9 @@ Dies ist die empfohlene Variante um größere und detaillierte Modelllandschafte
 
 ## Vorgeben von SemTalk Online Einstellungen für alle Benutzer
 
-# Möglichkeiten zur Datenhaltung in der Microsoft Umgebung
+# Möglichkeiten zur Dateihaltung in der Microsoft Umgebung
+
+Über das Dateihaltungskonzept von SemTalk Online kann auf der Seite [Möglichkeiten der Dateihaltung](https://github.com/SemTalkOnline/SemTalkOnline_DE/wiki/SemTalk-Online-M%C3%B6glichkeiten-der-Dateihaltung) nachgelesen werden. Dort lassen sich auch Informationen über die Möglichkeiten in der Microsoft 365 Umgebung finden.
 
 
 
