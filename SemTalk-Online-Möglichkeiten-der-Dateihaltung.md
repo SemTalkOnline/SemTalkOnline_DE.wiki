@@ -45,11 +45,11 @@ Aber auch ein Modus in dem der Dateispeicherort für jeden Dateispeicher- oder D
 
 In den SemTalk Optionen kann deaktiviert werden dass eine feste SharePoint Bibliothek genutzt werden soll.
 
-![SemTalk Optionen: feste Bibliothek deaktivieren](./images/ohnefesteBibliothek.png)
+![SemTalk Optionen: feste Bibliothek deaktivieren](./images/ohnefestebibliothek.png)
 
 Im Öffnen- sowie im Speichern-Dialog muss dann immer eine SharePoint Seite ausgewählt werden. Diese geschieht indem im Suchfenster des Dialogs der Name oder ein Teils des Namens einer SharePoint Seite, auf der der Benutzer Mitglied ist, angegeben wird und dann eine Suche gestartet wird. SemTalk Online zeigt alle passenden SharePoint Seiten des Benutzers an und erlaubt es in den gefunden Seiten zu navigieren und eine spezifische Bibliothek zum abspeichern zu wählen.
 
-![SemTalk Optionen: feste Bibliothek deaktivieren](./images/ohnefesteBibliothek2.png)
+![SemTalk Optionen: feste Bibliothek deaktivieren](./images/ohnefestebibliothekoeffnen.png.png)
 
 
 # Dateien in einer MongoDB ablegen
