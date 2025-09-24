@@ -22,6 +22,9 @@ Aber auch wenn MongoDB oder Microsoft Graph aktiviert sein sollten, können Date
 # Dateien in SharePoint Bibliotheken ablegen
 
 ## Vorteile
+Wenn die Benutzer über Zugriff auf einen SharePoint Server verfügen, können sie die Dateien direkt in SharePoint Bibliotheken ablegen. Das hat den Vorteil dass SemTalk Online stark in die bisherige Dateistruktur des Unternehmens integriert werden kann und auch die Benutzer- und Zugriffsverwaltung über die bestehenden Microsoft 365 Accounts und die entsprechenden Berechtigungen in Teams oder SharePoint organisiert werden kann.
+
+Zusätzlich können alle Funtktionalitäten der SharePointdateiverwaltung ebenflalls für die SemTalk Online Dateien genutzt werden, z.B. Versionierung, Metadatenspalten etc.
 
 
 ## Anmeldevorgang
