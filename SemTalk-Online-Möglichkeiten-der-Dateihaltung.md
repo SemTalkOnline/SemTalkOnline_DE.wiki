@@ -47,7 +47,7 @@ Wird SemTalk Online als Tab in Microsoft Teams sind Bibliotheksname und SharePoi
 
 ## Ohne fest Bibliothek arbeiten
 
-Aber auch ein Modus in dem der Dateispeicherort für jeden Dateispeicher- oder Dateiöffnungsvorgang neu ausgewählt werden kann, ist einstellbar. Dieser kann aktiviert werden, indem "fest eingestellte Bibliothek" in den SemTalk Online Optionen deaktiviert wird. Alle Nutzer können dann frei entscheiden wo sie Dateien ablegen oder von wo diese geöffnet werden. Wird SemTalk Online als persönliche App genutzt, muss dieser zwangsläufig Modus genutzt werden, da es dann keine Möglichkeit gibt vordefiniert Einstellungsinformationen abzulegen da eine persönliche App nicht wie ein Team als SharePoint Struktur existiert und daher keine Bibliotheken oder andere Speicherorte vorhanden sind.
+Aber auch ein Modus in dem der Dateispeicherort für jeden Dateispeicher- oder Dateiöffnungsvorgang neu ausgewählt werden kann, ist einstellbar. Dieser kann aktiviert werden, indem "fest eingestellte Bibliothek" in den SemTalk Online Optionen deaktiviert wird. Alle Nutzer können dann frei entscheiden wo sie Dateien ablegen oder von wo diese geöffnet werden. Wird SemTalk Online als persönliche App genutzt, muss dieser Modus zwangsläufig genutzt werden, da es dann keine Möglichkeit gibt vordefiniert Einstellungsinformationen abzulegen da eine persönliche App nicht wie ein Team als SharePoint Struktur existiert und daher keine Bibliotheken oder andere Speicherorte vorhanden sind.
 
 In den SemTalk Optionen kann deaktiviert werden dass eine feste SharePoint Bibliothek genutzt werden soll.
 

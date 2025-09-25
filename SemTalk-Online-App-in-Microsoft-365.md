@@ -9,24 +9,57 @@ Dieses Szenario eignet sich vor allem für Modellierung durch Einzelpersonen, di
 
 
 
-
 # SemTalk Online App als Microsoft Teams Tab
 SemTalk Online kann als Tab in einen Kanal in Microsoft Teams eingefügt werden.
 
-Mit diesem Szenario lässt sich SemTalk Online am optimalsten als gemeinsame Modellierungslösung für eine Gruppe von Personen nutzen, die an zusammen an Projekten arbeiten. Alle berechtigten Benutzer des jeweiligen Teams haben Zugriff auf dieselbe App mit den selben Einstellungen und Konfigurationen. 
+Mit diesem Szenario lässt sich SemTalk Online am optimalsten als gemeinsame Modellierungslösung für eine Gruppe von Personen nutzen, die an zusammen an Projekten arbeiten. Alle berechtigten Benutzer des jeweiligen Teams haben Zugriff auf die selbe App mit den selben Einstellungen und Konfigurationen. 
 Zusätzlich können alle Funktionalitäten eines Microsoft Teams genutzt werden, um das Erlebnis rund um die Modellierung effizienter und kollaborativer zu gestalten, z.B. Chat-Funktion, Einbinden zugehöriger Bibliotheken und anderer Informationen. Ebenfalls kann die Datenhaltung von SemTalk Online gezielt auf eine Bibliothek im entsprechenden Team eingerichtet werden. Auch andere Einstellungsmöglichkeiten können durch einen SemTalk Online Administrator für alle Nutzer der SemTalk Online Instanz vorgegeben werden.
 
 Dies ist die empfohlene Variante um größere und detaillierte Modelllandschaften mit mehreren Modellierern zu erstellen und auch langfristig zu verwalten.
 
 ## Einrichten der App als Teams Tab
+Die SemTalk Online App kann über die bekannten Mechanismen einem Microsoft Team in einem Kanal als Tab hinzugefügt werden und so allen Mitgliedern des Kanals zur Verfügung gestellt werden.
+
+Beim ersten Einrichten wird der Benutzer aufgefordert die Tab Konfiguration auszufüllen.
 
 ## Konfigurieren des Tabs
+Der Konfigurationsbildschirm der SemTalk Online App gibt dem Benutzer zahlreiche Grundeinstellungsmöglichkeiten um die Applikation für unterschiedliche Verwendungszwecke voreinzustellen.
+Die dort gemachten Einstellungen gelten für alle Benutzer des Tabs, außer die jeweiligen Benutzer ändern ihre indivduellen Einstellungen und überschreiben damit die Grundeinstellungen des Tabs.
 
-## Vorgeben von SemTalk Online Einstellungen für alle Benutzer
+![Tab Konfiguration](./images/Tabconfig1.png)
+
+- Tab Name: Der Name, der im Titel des Tabs angeziegt werden soll.
+- Rolle: Die Rolle in der die App ausgeführt werden soll.
+- SharePointseiten URL: Wenn eine feste Bibliothek für das Speichern der Dateien genutzt werden soll, muss an dieser Stelle die URL der SharePoint Seite angegeben werden.
+
+![Tab Konfiguration](./images/Tabconfig2.png)
+
+- Bibliothek: Der Name der festen Bibliothek. Diese muss sich auf der vorher angegeben SharePoint Seite befinden.
+- Ordner: Falls gewünscht, kann hier noch ein spezifischer Ordner aus der Bibliothek angegeben werden.
+- Freigabebibliothek: Wenn eine Freigabebibliothek als extra Ablageort für freigegebene Prozesse benötigt wird, kann hier eine zusätzliche Bibliothek angegeben werden. Diese muss einen anderen Namen als die normale Modellbibliothek haben.
+- Repository: Wird mit SemTalk Repository modelliert, muss angegeben werden auf welcher SharePoint Seite sich das Repository befindet. Für mehr Informationen über des Repository siehe: [Wiki Seite: Repository](https://github.com/SemTalkOnline/SemTalkOnline_DE/wiki/Repository)
+
+![Tab Konfiguration](./images/Tabconfig3.png)
+
+- Oberflächensprache: Die Sprache, in der die SemTalk Online Oberfläche angezeigt wird.
+- Aktuelle Sprache: Die Sprache in der die Modellinhalte angelegt werden.
+- Microsoft Graph verwenden: Muss aktivert sein, wenn SharePoint Bibliotheken als Dateispeicherort genutzt werden sollen.
+- MongoDB verwenden: Soll eine MongoDb als Modelldatenbank verwendet werden, muss MongDB aktiviert und Microsoft Graph deaktiviert sein.
+- Single Sign On für MongoDB aktivieren: In der MongoDB können Microsoft 365 Accounts registriert werden und dann zur Anmeldung genutzt werden. 
+- MongoDB Token: Wenn MongoDB genutzt wird, wird der Token für die Datenbank benötigt.
+- Einstellungen als Zeichenkette: SemTalk Online erlaubt es alle Einstellungen der SemTalk Online Optionen als JSON Zeichenkette zu exportieren. Diese Zeichenkette kann in diesem Feld eingetragen werden und kann so für alle Benutzer dieselben Voreinstellungen bereitstellen.
+
+![Tab Konfiguration](./images/Tabconfig4.png)
+
+- Aktiviere Portalmodus: SemTalk Online kann zukünftig als Portal genutzt werden. Dies muss hier aktiviert werden.
+- Startdatei: Welche Modelldatei soll der Startpunkt des Portals sein?
+- Startdiagramm: Welches Diagramm soll das Startdiagramm des Portals sein?
+- Subsite Prefix: Jede SemTalk Online App bekommt ein individuelles Prefix. Dieses wird genutzt um die für jede Portalinstanz individuell die Einstellungen für den Benutzer auf dem Rechner zu cachen.
+
 
 # Möglichkeiten zur Dateihaltung in der Microsoft Umgebung
 
-Über das Dateihaltungskonzept von SemTalk Online kann auf der Seite [Möglichkeiten der Dateihaltung](https://github.com/SemTalkOnline/SemTalkOnline_DE/wiki/SemTalk-Online-M%C3%B6glichkeiten-der-Dateihaltung) nachgelesen werden. Dort lassen sich auch Informationen über die Möglichkeiten in der Microsoft 365 Umgebung finden.
+Über das Dateihaltungskonzept von SemTalk Online im Detail kann auf der Seite [Möglichkeiten der Dateihaltung](https://github.com/SemTalkOnline/SemTalkOnline_DE/wiki/SemTalk-Online-M%C3%B6glichkeiten-der-Dateihaltung) nachgelesen werden. Dort lassen sich auch Informationen über die zur Verfügung stehenden Möglichkeiten in der Microsoft 365 Umgebung finden.
 
 
 
