@@ -5,7 +5,8 @@ Benutzer können SemTalk Online als persönlichen Tab in Microsoft Produkten wie
 
 Dieses Szenario eignet sich vor allem für Modellierung durch Einzelpersonen, die keine großen Modellmengen verwalten müssen.
 
-## Einrichten einer persönlichen App
+Für persönliche Apps gibt es in der Teams oder Outlook Umgebung keinen separaten Einstellungsbildschirm, keine SharePoint Seite im Hintergrund und auch kein Caching der persönlichen Einstellungen. Es sollte daher ohne fest Modellbibliothek gearbeitet werden.
+Dazu kann unter [Möglichkeiten der Dateihaltung](https://github.com/SemTalkOnline/SemTalkOnline_DE/wiki/SemTalk-Online-M%C3%B6glichkeiten-der-Dateihaltung#ohne-fest-bibliothek-arbeiten) genaueres gelesen werden.
 
 
 
@@ -30,13 +31,14 @@ Die dort gemachten Einstellungen gelten für alle Benutzer des Tabs, außer die 
 
 - Tab Name: Der Name, der im Titel des Tabs angeziegt werden soll.
 - Rolle: Die Rolle in der die App ausgeführt werden soll.
-- SharePointseiten URL: Wenn eine feste Bibliothek für das Speichern der Dateien genutzt werden soll, muss an dieser Stelle die URL der SharePoint Seite angegeben werden.
+- fest eingestellte Dokumentenbibliothek: Setzt SemTalk Online in einen Modus, in dem alle Benutzer auf dieselbe Dokumentenbilbiothek zugreifen. Diese Dokumentenbibliothek muss explizit eingestellt werden. Dafür werden die 4 nachfolgenden Felder genutzt. Im Modus ohne feste Bibliothek sind die Felder ausgebelendet.
+- SharePointseiten URL: Wenn eine feste Bibliothek für das Speichern der Dateien genutzt werden soll, muss an dieser Stelle die URL der SharePoint Seite angegeben werden. (nur für fest eingestellte Dokumentenbibliothek)
 
 ![Tab Konfiguration](./images/Tabconfig2.png)
 
-- Bibliothek: Der Name der festen Bibliothek. Diese muss sich auf der vorher angegeben SharePoint Seite befinden.
-- Ordner: Falls gewünscht, kann hier noch ein spezifischer Ordner aus der Bibliothek angegeben werden.
-- Freigabebibliothek: Wenn eine Freigabebibliothek als extra Ablageort für freigegebene Prozesse benötigt wird, kann hier eine zusätzliche Bibliothek angegeben werden. Diese muss einen anderen Namen als die normale Modellbibliothek haben.
+- Bibliothek: Der Name der festen Bibliothek. Diese muss sich auf der vorher angegeben SharePoint Seite befinden. (nur für fest eingestellte Dokumentenbibliothek)
+- Ordner: Falls gewünscht, kann hier noch ein spezifischer Ordner aus der Bibliothek angegeben werden. (nur für fest eingestellte Dokumentenbibliothek)
+- Freigabebibliothek: Wenn eine Freigabebibliothek als extra Ablageort für freigegebene Prozesse benötigt wird, kann hier eine zusätzliche Bibliothek angegeben werden. Diese muss einen anderen Namen als die normale Modellbibliothek haben. (nur für fest eingestellte Dokumentenbibliothek)
 - Repository: Wird mit SemTalk Repository modelliert, muss angegeben werden auf welcher SharePoint Seite sich das Repository befindet. Für mehr Informationen über des Repository siehe: [Wiki Seite: Repository](https://github.com/SemTalkOnline/SemTalkOnline_DE/wiki/Repository)
 
 ![Tab Konfiguration](./images/Tabconfig3.png)
