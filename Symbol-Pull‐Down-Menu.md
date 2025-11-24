@@ -1,1 +1,0 @@
-Symbol Pull-Down Menu
