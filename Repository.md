@@ -1,11 +1,11 @@
 Das Repository ist eine Datenbank, in der alle SemTalk-Objekte, -Methoden, -Zustände, -Attribute, -Bearbeiter zentral abgelegt werden und somit Modelldatei-übergreifend genutzt werden können.
 
 Objekte aus dem Repository können über den "Auswählen"-Eintrag im Kontextmenü verschiedenster Modellierungselemente benutzt werden. Dies gilt z.B. für Bearbeiter oder Datenobjekte.
-Für das Vokabular für Aufgaben und Ereignisse gilt dasselbe. Hier werden alle Objekte vorgeschlagen und dazu die jeweils existierenden Methoden oder Zustände angeboten.
-Ist im Repository eine Übersetzung oder andere Attribute eingepflegt, wird diese ebenfalls mit angezogen. Auf diese Weise können z.B. mehrsprachige Modelle schnell erstellt und die Arbeit auch auf andere Modelldateien übertragen werden.
+Für das Vokabular gilt dasselbe. Hier werden alle Objekte vorgeschlagen und dazu die jeweils existierenden Methoden oder Zustände angeboten.
+Ist im Repository eine Übersetzung eingepflegt, wird diese ebenfalls mit angezogen. Auf diese Weise können mehrsprachige Modelle schnell erstellt und die Arbeit auch auf andere Modelldateien übertragen werden.
 
-# Das Repository verwalten
-Geöffnet wird das Repository Fenster über den Menüeintrag "Start" --> "Repository"
+# Das Repository Fenster
+Geöffnet wird das Repository über den Menüeintrag "Start" --> "Repository"
 
 ![RepositoryMenü](./images/repository/repository_menue.png)
 
@@ -39,6 +39,4 @@ Näheres dazu kann unter der [Wiki Seite: Vokabular](https://github.com/SemTalkO
 # Repository konfigurieren
 Eingebunden wird ein Repository mit Hilfe der SemTalk-Optionen im MongoDB-Tab. Die Default-Datenbank besitzt ein Repository, das in der Datenbank "repository" abgelegt ist.
 ![RepositoryOptionen](./images/repository/repository_optionen.png)
-
-Falls eine Änderung notwendig ist, sollte diese Einstellung allerdings direkt nach Installation von SemTalk Online gesetzt werden, bevorzugt von einem Administrator, welcher weiß wie man dies für alle Nutzer geltend macht.
 
