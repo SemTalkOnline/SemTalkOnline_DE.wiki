@@ -21,7 +21,7 @@ SemTalk Online ist die browser-basierte Variante des Modellierungswerkzeugs SemT
 
 ## Registrierung
 
-![Registrierung Bildschirm](images/signupScreen.png)
+![Registrierung Bildschirm](images/signupbildschirm.png)
 
 - Zieldatenbank für die Registrierung
 - UserID = E-Mail
