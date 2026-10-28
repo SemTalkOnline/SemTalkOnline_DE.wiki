@@ -66,7 +66,7 @@ Diese werden auf anderen Wiki Seiten detailiert beschrieben. Folgen Sie den Link
 
 ## Modellierung
 
-![SemTalk Überblick Modellierung Editor](images/SemTalkBPMNStartEditor.png)
+![SemTalk Überblick Modellierung Editor](images/SemTalkBPMNStartEditor.PNG)
 
 - Aus der Schablone können Symbole auf das Zeichenblatt gezogen und so Modelle aufgebaut werden
 - Durch Doppelklick auf ein Objekt kann ein Name schnell verändert werden, alternativ über die Objekteigenschaften
@@ -78,7 +78,7 @@ Diese werden auf anderen Wiki Seiten detailiert beschrieben. Folgen Sie den Link
 
 ## Objekteigenschaften
 
-![SemTalk Überblick Eigenschaften](images/SemTalkBPMNStartEigenschaften.png)
+![SemTalk Überblick Eigenschaften](images/SemTalkBPMNStartEigenschaften.PNG)
 
 - Jedes SemTalk Element hat gurndlegende Eigenschaften, die über den Eigenschaften Dialog gesteuert werden
 - Zum öffnen: 
@@ -116,7 +116,7 @@ Der Lesermodus eignet sich hervorragend um Modelle zu teilen und auch Nicht-Mode
 
 ## Oberfläche 
 
-![SemTalk Überblick Lesermodus](images/SemTalkBPMNStartViewer.png)
+![SemTalk Überblick Lesermodus](images/SemTalkBPMNStartViewer.PNG)
 
 - Wenn mehrere Diagramme im Modell enthalten sind, wird über dem “Pan & Zoom” Fenster ein Auswahlfeld angezeigt. (Rechts)
 
