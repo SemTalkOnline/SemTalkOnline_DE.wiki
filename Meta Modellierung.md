@@ -22,10 +22,14 @@ Damit die neue Klasse als Semtalk Systemklasse erkannt wird, muss die Klasse üb
 
 Anschließend wird dem Symbol der Name der neuen Klasse gegeben.
 
-### Die Klasse in das Metamodell integireren
- Die neue Klasse muss nun in das bestehende Metamodell integriert werden. Dafür muss sie mit zwei bestehenden Metamodell-Klassen verbunden werden. 
+### Die Klasse in das Metamodell integrieren
+ Die neue Klasse muss nun in das bestehende Metamodell integriert werden. Dafür muss sie mit zwei bestimmten Metamodell-Klassen verbunden werden. 
  Diese Klassen werden über das Diagramm Symbol dargestellt. Es wird daher das Diagram Symbol aus der Schablone auf das Zeichenblatt gezogen und dann mit Rechtsklick --> Auswählen ein Dialog geöffnet, welcher die bestehenden Klassen anzeigt. 
-* Verknüpfen mit der "Flußobjekt" Klasse: Es wird "Flußobjekt" ausgewählt. Das Diagramm Symbol hat nun diesen Namen. Anschließend wird eine Verbindung von der neuen Klasse zur Flußobjekt Klasse gezogen. Die Verbindung sollte automatisch als Oberklasse angelegt werden. Mit Rechtsklick auf den Verbinder und dort im Kontextmenü Eigenschaften kann überpürft werden um welche Art Verbindung es sich handelt. Falls es sich nicht um Oberklasse handelt muss die Verbindung geändert werden (Auswählen auf dem Verbinder).
+* Verknüpfen mit der "Flußobjekt" Klasse: Es wird "Flußobjekt" ausgewählt. Das Diagramm Symbol hat nun diesen Namen. Anschließend wird eine Verbindung von der neuen Klasse zur Flußobjekt Klasse gezogen. Die Verbindung sollte automatisch als Oberklasse angelegt werden. Mit Rechtsklick auf den Verbinder und dort im Kontextmenü Eigenschaften kann überpürft werden um welche Art Verbindung es sich handelt. Falls es sich nicht um eine Oberklasse handelt muss die Verbindung geändert werden (Auswählen auf dem Verbinder).
+
+Hinweis: Evtl. ist es notwendig zuerst in den Optionen des Einfügen Dialogs die Anzeige für Metamodell Klassen zu aktivieren, damit diese eingefügt werden können.
+![Optionsmenü](./images/metamodellierung/expandOption.png)
+![Metamodellklassen anzeigen](./images/metamodellierung/expandOption2.png)
 
 ![Klasse auswählen](./images/metamodellierung/ClassBPMNElement.png)
 
