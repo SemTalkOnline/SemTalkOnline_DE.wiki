@@ -28,7 +28,9 @@ Anschließend wird dem Symbol der Name der neuen Klasse gegeben.
 * Verknüpfen mit der "Flußobjekt" Klasse: Es wird "Flußobjekt" ausgewählt. Das Diagramm Symbol hat nun diesen Namen. Anschließend wird eine Verbindung von der neuen Klasse zur Flußobjekt Klasse gezogen. Die Verbindung sollte automatisch als Oberklasse angelegt werden. Mit Rechtsklick auf den Verbinder und dort im Kontextmenü Eigenschaften kann überpürft werden um welche Art Verbindung es sich handelt. Falls es sich nicht um eine Oberklasse handelt muss die Verbindung geändert werden (Auswählen auf dem Verbinder).
 
 Hinweis: Evtl. ist es notwendig zuerst in den Optionen des Einfügen Dialogs die Anzeige für Metamodell Klassen zu aktivieren, damit diese eingefügt werden können.
+
 ![Optionsmenü](./images/metamodellierung/expandOption.png)
+
 ![Metamodellklassen anzeigen](./images/metamodellierung/expandOption2.png)
 
 ![Klasse auswählen](./images/metamodellierung/ClassBPMNElement.png)
